@@ -1,0 +1,7 @@
+/.lab/
+/.venv/
+/.env
+/.env.*
+/models/
+__pycache__/
+*.py[cod]

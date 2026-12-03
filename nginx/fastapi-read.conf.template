@@ -1,0 +1,26 @@
+location = /api/trademarks {
+    error_page 401 405 = @php_trademarks;
+
+    if ($request_method != GET) {
+        return 405;
+    }
+    if ($request_uri !~ "^/api/trademarks([?]|$)") {
+        return 405;
+    }
+
+    auth_request /_lab/session-check;
+    proxy_pass http://127.0.0.1:@FASTAPI_PORT@;
+    proxy_set_header Host $http_host;
+    proxy_set_header Connection close;
+    proxy_set_header Cookie "";
+    proxy_set_header Authorization "";
+    proxy_set_header X-Lab-Gateway-Token "@GATEWAY_TOKEN@";
+    add_header X-Lab-Upstream $upstream_addr always;
+}
+
+location @php_trademarks {
+    proxy_pass http://127.0.0.1:@BACKEND_PORT@;
+    proxy_set_header Host $http_host;
+    proxy_set_header Connection close;
+    add_header X-Lab-Upstream $upstream_addr always;
+}
