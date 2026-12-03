@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#142a2b">
+    <title>상표 분석실 · Trademark Intelligence Lab</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="/lab.js" type="module"></script>
+</head>
+<body>
+<main class="workspace" data-csrf="@LAB_CSRF@">
+    <section class="local-file-help panel">
+        <h1>로컬 서버에서 열기</h1>
+        <p>로컬 서버를 <code>--with-lab</code> 옵션으로 시작한 뒤 터미널에 표시된 주소에서 로그인하세요.</p>
+        <a class="button" href="http://127.0.0.1:18080/">서버 열기</a>
+    </section>
+
+    <a class="skip-link" href="#home-view">본문 바로가기</a>
+    <div class="app-bar">
+        <a class="wordmark" href="#home" aria-label="Trademark Intelligence Lab 홈"><span class="brand-icon" aria-hidden="true"></span>Trademark Intelligence Lab</a>
+        <nav aria-label="작업 메뉴">
+            <a href="#home" aria-current="page">홈</a>
+            <a href="#shapes">도형 분석</a>
+            <a href="#objects">사진 분석</a>
+            <a href="#search">상표 검색</a>
+            <a href="#editor">편집</a>
+            <a href="#review">공동 검토</a>
+            <a href="/">등록부</a>
+        </nav>
+    </div>
+
+    <header class="workspace-heading">
+        <div>
+            <h1 id="view-title">상표 분석실</h1>
+            <p id="view-description" hidden></p>
+        </div>
+        <p id="capabilities" class="capability" role="status">검색 준비 중…</p>
+    </header>
+    <p id="session-warning" class="message error" role="alert" hidden>세션이 만료되었습니다. <a href="/">다시 로그인</a>.</p>
+
+    <section id="home-view" class="launchpad" aria-label="분석 업무" hidden>
+        <article class="launch-feature">
+            <div class="launch-copy">
+                <h2>상표 도형 분석</h2>
+                <p>단색 도안에서 기본 도형의 이름과 겹친 윤곽을 추정합니다.</p>
+                <div class="button-row"><label class="file-button" for="launch-file">도안 파일 분석<input id="launch-file" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="launch-format"></label>
+                    <button type="button" class="secondary" id="launch-sample">예제 분석</button></div>
+                <small id="launch-format">PNG, JPEG, WebP · 최대 3 MiB</small>
+            </div>
+            <div class="launch-art"><img src="/shape-study.webp" alt="고리, 마름모, 별의 분해 예시"></div>
+        </article>
+        <div class="launch-options">
+            <section class="desk-search" aria-labelledby="desk-search-title">
+                <h2 id="desk-search-title">등록 상표 검색</h2>
+                <form id="home-name-form" class="field-row"><label for="home-name">상표명
+                    <input id="home-name" type="search" maxlength="100" required></label><button>검색</button></form>
+                <a href="#search">이미지·구성요소 검색</a>
+            </section>
+            <a href="#objects" class="launch-option"><div><h2>사진 객체 분석</h2><p>사진 속 사람·차량 등의 위치와 분류</p></div><span aria-hidden="true">→</span></a>
+        </div>
+        <section class="desk-library" aria-labelledby="desk-library-title">
+            <div class="panel-heading"><h2 id="desk-library-title">이미지 검색이 가능한 상표</h2><a href="/">전체 등록부</a></div>
+            <p id="desk-library-status" class="status" role="status">목록 불러오는 중…</p>
+            <table id="desk-table" hidden><thead><tr><th scope="col">등록 코드</th><th scope="col">상표명</th><th scope="col">작업</th></tr></thead>
+                <tbody id="desk-records"></tbody></table>
+        </section>
+    </section>
+    <section id="shapes-view" class="workspace-columns shape-layout" aria-label="도형 분석" hidden>
+        <div class="panel shape-work"><div class="panel-heading"><h2 id="shape-filename">예제 도안</h2>
+            <label class="file-button">파일 열기<input id="shape-file" type="file" accept="image/png,image/jpeg,image/webp"></label></div>
+            <div class="shape-stage"><div id="shape-frame" class="image-frame"><img id="shape-image" src="/mono-demo.png" alt="분석할 단색 도안">
+                <img id="shape-mask" alt="" hidden></div></div>
+            <div class="shape-tools"><button type="button" id="shape-run">도형 분석</button>
+            <button type="button" class="text-button" id="shape-sample">예제 불러오기</button></div>
+        </div>
+        <aside class="panel shape-results"><h2>도형 후보</h2><p id="shape-status" class="status" role="status">분석 후 후보별 이름과 윤곽이 표시됩니다.</p>
+            <ol id="shape-list" class="object-list" aria-label="찾은 도형"></ol>
+            <button type="button" id="shape-find" hidden>선택 영역으로 상표 검색</button>
+            <button type="button" class="secondary" id="shape-name-search" hidden>이 도형 이름으로 검색</button>
+        </aside>
+    </section>
+
+    <div class="workspace-columns search-layout" id="search-view" hidden>
+            <section id="search-controls" class="panel" aria-labelledby="search-title">
+                <h2 id="search-title">검색 방법</h2>
+                <div class="segmented" role="group" aria-label="검색 방법">
+                    <button type="button" id="tab-name" aria-pressed="true" aria-controls="name-search" disabled>이름</button>
+                    <button type="button" id="tab-image" aria-pressed="false" aria-controls="image-search" disabled>이미지</button>
+                    <button type="button" id="tab-component" aria-pressed="false" aria-controls="component-search" disabled>구성요소</button>
+                </div>
+
+                <form id="name-search" class="field-row">
+                    <label for="name-query">상표 이름
+                        <input id="name-query" type="search" maxlength="100" placeholder="예: Orbit Triangle" required>
+                    </label>
+                    <button type="submit">찾기</button>
+                </form>
+
+                <form id="component-search" class="stack" hidden>
+                    <label>구성요소 이름<input id="component-query" type="search" maxlength="64" placeholder="예: 삼각형" required></label>
+                    <details id="component-pair" class="stack">
+                        <summary>두 구성요소의 배치로 찾기</summary>
+                        <div class="field-row">
+                            <label>두 번째 구성요소<input id="component-with" type="search" maxlength="64"></label>
+                            <label>첫 구성요소의 위치
+                                <select id="component-relation">
+                                    <option value="any">같은 상표에 있음</option>
+                                    <option value="left">두 번째의 왼쪽</option>
+                                    <option value="right">두 번째의 오른쪽</option>
+                                    <option value="above">두 번째의 위</option>
+                                    <option value="below">두 번째의 아래</option>
+                                    <option value="overlap">두 영역이 겹침</option>
+                                </select>
+                            </label>
+                        </div>
+                    </details>
+                    <div class="button-row"><button type="submit">찾기</button></div>
+                </form>
+                <form id="image-search" class="stack" hidden>
+                    <label for="image-mode">비교 방법
+                        <select id="image-mode" disabled>
+                            <option value="hash">동일·유사 파일</option>
+                            <option value="global">전체 이미지 유사도</option>
+                            <option value="wordmark">문자와 도형 함께</option>
+                            <option value="region">선택 영역 유사도</option>
+                        </select>
+                    </label>
+                    <fieldset class="source-choice">
+                        <legend>이미지 가져오기</legend>
+                        <label><input type="radio" name="image-source" value="upload" checked> 파일 업로드</label>
+                        <label><input type="radio" name="image-source" value="code"> 등록 코드 입력</label>
+                    </fieldset>
+                    <div id="upload-source">
+                        <label for="image-file">검색할 이미지
+                            <input id="image-file" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="image-help image-source-status" required>
+                        </label>
+                        <p id="image-help" class="hint">PNG, JPEG, WebP · 최대 3 MiB</p>
+                    </div>
+                    <div id="indexed-source" class="field-row" hidden>
+                        <label for="image-code">등록 코드
+                            <input id="image-code" maxlength="32" placeholder="예: SYN-01" pattern="[A-Za-z0-9][A-Za-z0-9\-]{0,31}" autocapitalize="characters" aria-describedby="image-source-status" disabled required>
+                        </label>
+                        <button type="button" id="load-image" class="secondary">불러오기</button>
+                    </div>
+                    <p id="image-source-status" class="status" role="status" hidden></p>
+
+                    <div id="query-stage" class="image-stage" hidden>
+                        <div class="image-frame">
+                            <img id="query-image" alt="검색에 사용할 상표 이미지">
+                            <span id="query-outline" class="image-outline" hidden></span>
+                            <span id="query-point" class="image-point" hidden></span>
+                        </div>
+                    </div>
+
+                    <div id="region-controls" class="region-controls stack" hidden>
+                        <p id="region-guide" class="hint">이미지에서 영역의 두 모서리를 누르거나 좌표를 입력하세요.</p>
+                        <div class="field-row">
+                            <label for="image-roi">영역 좌표(픽셀)
+                                <input id="image-roi" placeholder="x1, y1, x2, y2" aria-describedby="region-guide region-status" disabled required>
+                            </label>
+                            <button type="button" id="clear-region" class="secondary">지우기</button>
+                        </div>
+                        <div class="button-row">
+                            <button type="button" id="suggest-regions" class="secondary">영역 추천</button>
+                            <button type="button" id="detect-objects" class="secondary" hidden>사진 객체 찾기</button>
+                            <p id="region-status" class="status" role="status" hidden></p>
+                        </div>
+                        <p class="hint">겹치거나 색이 비슷한 영역은 검색 전에 확인하세요.</p>
+                        <p id="photo-guide" class="hint" hidden>사람·자동차 등 사진 속 객체를 찾습니다. 원하는 객체를 선택해 상표를 검색하세요.</p>
+                        <div id="suggested" class="button-row" role="group" aria-label="추천 영역" hidden></div>
+                    </div>
+                    <div class="button-row">
+                        <button id="image-submit" type="submit" disabled>검색</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="panel results-panel" aria-labelledby="results-title">
+                <div class="panel-heading">
+                    <h2 id="results-title">검색 결과</h2>
+                    <span id="result-context" class="meta"></span>
+                </div>
+                <div class="result-summary">
+                    <p id="search-status" class="status" role="status">이름을 입력하거나 이미지를 선택하세요.</p>
+                </div>
+                <figure id="preview" class="match-preview" tabindex="-1" aria-labelledby="preview-caption" hidden>
+                    <div class="preview-comparison" id="preview-comparison">
+                        <div id="comparison-query" hidden>
+                            <p class="meta">검색에 쓴 영역</p>
+                            <div class="image-stage">
+                                <div class="image-frame">
+                                    <img alt="선택 영역이 표시된 검색 이미지" id="comparison-image">
+                                    <span id="comparison-outline" class="image-outline" hidden></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="meta">일치한 상표</p>
+                            <div class="image-stage">
+                                <div class="image-frame">
+                                    <img alt="검색 결과의 상표 이미지" id="preview-image">
+                                    <span id="preview-outline" class="image-outline" hidden></span>
+                                    <span id="preview-related" class="image-outline related-outline" hidden></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <figcaption id="preview-caption"></figcaption>
+                    <a class="button secondary" id="preview-edit" href="#editor">이 상표 편집</a>
+                    <button type="button" class="secondary" id="close-preview">미리보기 닫기</button>
+                </figure>
+                <ol id="matches" class="matches" aria-label="유사도순 상표 검색 결과" hidden></ol>
+                <div id="library" hidden>
+                    <h3>등록된 예제 상표</h3>
+                    <div id="library-items" class="library-grid"></div>
+                </div>
+            </section>
+    </div>
+
+    <section id="objects-view" class="workspace-columns photo-layout" aria-labelledby="view-title" hidden>
+        <div class="panel photo-card">
+            <div class="panel-heading"><h2>분석할 사진</h2>
+                <label class="file-button" for="scene-file">사진 파일 분석<input id="scene-file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+            </div>
+            <div class="scene-stage"><div class="image-frame" id="scene-frame">
+                <img id="scene-image" alt="자전거 폴로 선수와 관중" src="/bikepolo.jpg" loading="lazy">
+                <img id="scene-mask" alt="" hidden>
+                <div id="scene-boxes" aria-hidden="true"></div>
+            </div></div>
+            <div class="scene-footer"><div class="button-row">
+                <label id="scene-detail-control" hidden>분석 정밀도<select id="scene-detail"><option value="standard">기본</option><option value="crowded">혼잡 장면 · 640픽셀</option></select></label>
+                <button type="button" id="scene-run" disabled>예제 사진 분석</button>
+                <label id="show-all-control" class="inline-check" hidden><input type="checkbox" id="scene-show-all" checked> 모든 영역 표시</label>
+                <label id="scene-review-control" class="inline-check" hidden><input type="checkbox" id="scene-review"> 낮은 점수 후보 포함 <span id="scene-extra"></span></label>
+            </div>
+                <small id="scene-credit">“bikepolo” by <a href="https://www.flickr.com/photos/radekkolakowski/9121544854">Radek Kołakowski</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small>
+            </div>
+        </div>
+        <div class="panel scene-results">
+            <div class="panel-heading"><h2>찾은 객체</h2><span id="scene-count" class="meta"></span></div>
+            <p id="scene-status" class="status" role="status">예제 사진을 분석하거나 내 사진을 선택하세요.</p>
+            <ol id="scene-list" class="object-list" aria-label="사진에서 찾은 객체"></ol>
+            <button type="button" id="scene-search" hidden>선택 객체로 상표 검색</button>
+        </div>
+    </section>
+
+    <section id="editor-view" class="editor-workbench" aria-labelledby="view-title" hidden>
+        <div class="editor-bar">
+            <form id="editor-open" class="field-row">
+                <label>상표 코드<input id="index-code" maxlength="32" placeholder="예: SYN-01" pattern="[A-Za-z0-9][A-Za-z0-9\-]{0,31}" autocapitalize="characters" required></label>
+                <button id="editor-load" type="submit" class="secondary">상표 열기</button>
+            </form>
+            <p id="editor-current" class="meta">코드를 모르시면 등록부에서 상표 이름을 눌러 편집하세요.</p>
+            <a href="/">등록부에서 상표 선택</a>
+            <label>화면 배율<select id="editor-scale" disabled><option value="fit">화면에 맞춤</option><option value="native">원본 크기</option></select></label>
+        </div>
+        <div class="editor-body">
+            <section class="editor-canvas" aria-label="이미지 편집 캔버스">
+                <p id="editor-empty">상표를 열면 이미지가 표시됩니다.</p>
+                <div class="image-frame" id="editor-frame" hidden>
+                    <img id="editor-image" alt="편집 중인 상표 이미지" data-selecting>
+                    <div id="editor-boxes" aria-hidden="true"></div>
+                    <span id="editor-proposal" class="image-outline" hidden></span>
+                    <span id="editor-point" class="image-point" hidden></span>
+                </div>
+            </section>
+            <section class="editor-inspector" aria-labelledby="properties-title">
+                <h2 id="properties-title">이미지 속성</h2>
+                <form id="index-form"><fieldset id="editor-fields" class="stack" disabled>
+                    <legend class="screen-reader-only">이미지와 검색 영역</legend>
+                    <label>이미지 교체<input id="index-file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+                    <div><h3>검색 영역</h3><p class="hint">캔버스에서 두 모서리를 누르거나 아래 좌표를 입력하세요.</p></div>
+                    <ol class="region-list" id="editor-regions"></ol>
+                    <button type="button" class="secondary" id="editor-suggest" hidden>사진 객체 후보 찾기</button>
+                    <button type="button" class="secondary" id="editor-shapes">단색 도형 후보 찾기</button>
+                    <label id="editor-candidate-field" hidden>추가할 후보 선택<select id="editor-candidate"></select></label>
+                    <button type="button" class="secondary" id="editor-accept" hidden>선택한 후보 추가</button>
+                    <label>선택한 도형 이름<input id="editor-label" maxlength="64" placeholder="예: 왕관" disabled></label>
+                    <label>영역 좌표(픽셀)<input id="editor-roi" placeholder="x1, y1, x2, y2"></label>
+                    <div class="button-row"><button type="button" class="secondary" id="editor-add">영역 추가</button>
+                    <button type="button" class="secondary" id="editor-update" disabled>선택 영역 수정</button>
+                    <button type="button" class="text-button" id="editor-remove" disabled>선택 영역 삭제</button></div>
+                    <button id="editor-save" type="submit">변경 저장</button>
+                </fieldset></form>
+                <p id="index-status" class="status" role="status"></p>
+            </section>
+        </div>
+    </section>
+
+    <div id="review-view" class="workspace-columns review-layout" hidden>
+            <section id="review-controls" class="panel" aria-labelledby="review-title">
+                <h2 id="review-title">공동 검토</h2>
+                <form id="join-room" class="field-row">
+                    <label for="room-name">검토방 이름
+                        <input id="room-name" value="general" pattern="[a-z0-9][a-z0-9\-]{0,31}" maxlength="32" required>
+                    </label>
+                    <button type="submit" class="secondary">방 참여</button>
+                </form>
+                <div id="room-switch" class="message" hidden>
+                    <p>방을 옮기면 현재 방에 저장하지 않은 초안이 사라집니다.</p>
+                    <div class="button-row">
+                        <button type="button" id="confirm-room" class="secondary">초안 버리고 이동</button>
+                        <button type="button" id="cancel-room" class="text-button">현재 방 유지</button>
+                    </div>
+                </div>
+                <p id="room-status" class="presence status" role="status">연결 중…</p>
+                <div id="review-surface" class="review-surface" role="group" aria-label="공유 커서 영역">
+                    <span>이곳에서 포인터를 움직이면 참여자에게 표시됩니다.</span>
+                </div>
+                <form id="review-form">
+                    <fieldset id="review-fields" class="stack" disabled>
+                        <legend class="screen-reader-only">Review details</legend>
+                        <label for="review-state">검토 상태
+                            <select id="review-state"><option value="open">검토 전</option><option value="in-review">검토 중</option><option value="done">검토 완료</option></select>
+                        </label>
+                        <label for="review-note">검토 메모
+                            <textarea id="review-note" rows="4" maxlength="600" placeholder="검토할 내용이나 결정을 기록하세요."></textarea>
+                        </label>
+                        <div class="button-row">
+                            <button id="save-review" type="submit">검토 저장</button>
+                            <button type="button" id="reload-review" class="secondary">다시 불러오기</button>
+                        </div>
+                    </fieldset>
+                </form>
+                <p id="review-status" class="status" role="status">검토 내용 불러오는 중…</p>
+                <div id="review-conflict" class="message" hidden>
+                    <p id="conflict-text"></p>
+                    <div class="button-row">
+                        <button type="button" id="use-latest" class="secondary">최신 버전 사용</button>
+                        <button type="button" id="keep-draft" class="text-button">내 초안 유지</button>
+                    </div>
+                </div>
+                <div id="review-discard" class="message" hidden>
+                    <p>다시 불러오면 저장되지 않은 초안이 사라집니다.</p>
+                    <div class="button-row">
+                        <button type="button" id="confirm-reload" class="secondary">초안 버리고 불러오기</button>
+                        <button type="button" id="cancel-reload" class="text-button">계속 작성</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="activity-panel" class="panel" aria-labelledby="activity-title">
+                <div class="panel-heading">
+                    <h2 id="activity-title">가져오기 기록</h2>
+                    <button type="button" id="activity-refresh" class="text-button">새로 고침</button>
+                </div>
+                <p id="activity-status" class="status" role="status">기록 불러오는 중…</p>
+                <ul id="activity" class="activity-list" hidden></ul>
+            </section>
+    </div>
+</main>
+</body>
+</html>

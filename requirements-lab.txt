@@ -1,0 +1,5 @@
+-r requirements-read-api.txt
+numpy==2.5.5
+Pillow==13.0.0
+rapidfuzz==3.14.7
+websockets==17.4

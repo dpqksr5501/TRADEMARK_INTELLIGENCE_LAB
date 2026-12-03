@@ -1,0 +1,2 @@
+-r requirements-vision.txt
+opencv-python-headless==5.1.0.95
