@@ -2,9 +2,15 @@
 
 [한국어](README.md) · **English**
 
-A Windows-first lab for migrating a PHP and MongoDB trademark application, experimenting with image retrieval, and reviewing results. Nginx provides a single browser address for the source and target PHP deployments. The existing PHP session authorizes `GET /api/trademarks` when that endpoint is routed to FastAPI.
+An independent learning project for building trademark ingestion, retrieval, and review workflows, and comparing design choices with reproducible experiments. The Windows-first lab uses Nginx to provide a single browser address for the source and target PHP deployments. The existing PHP session authorizes `GET /api/trademarks` when that endpoint is routed to FastAPI.
 
 The optional workspace supports name, image, region, wordmark and symbol, and component-layout search. It can import approved publication files, compare new images with registered watch targets, and surface review alerts.
+
+## Project notes
+
+- [Project context and learning goals](docs/PROJECT_CONTEXT.md) outlines the multi-jurisdiction publication, retrieval, monitoring, and review workflow and its implementation status.
+- [Engineering log](docs/ENGINEERING_LOG.md) records the alternatives tested, the trade-offs of the selected approaches, observed failures, and the remaining validation work.
+- [Project handoff](docs/HANDOFF.md) points to the current runtime, local model setup, and evidence for resuming the work. The detailed notes are in Korean.
 
 ## Quick start
 
