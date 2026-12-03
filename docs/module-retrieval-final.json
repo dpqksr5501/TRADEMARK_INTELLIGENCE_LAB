@@ -1,0 +1,5474 @@
+{
+  "cncf-final": {
+    "summary": {
+      "stacked": {
+        "whole": {
+          "top1": 33,
+          "top5": 35
+        },
+        "emblem": {
+          "top1": 34,
+          "top5": 35
+        },
+        "paired": {
+          "top1": 34,
+          "top5": 35
+        },
+        "both": {
+          "top1": 34,
+          "top5": 35
+        },
+        "n": 35
+      },
+      "icon": {
+        "whole": {
+          "top1": 12,
+          "top5": 23
+        },
+        "emblem": {
+          "top1": 29,
+          "top5": 32
+        },
+        "paired": {
+          "top1": 12,
+          "top5": 23
+        },
+        "both": {
+          "top1": 29,
+          "top5": 32
+        },
+        "n": 35
+      },
+      "absent": {
+        "whole": 2,
+        "emblem": 2,
+        "paired": 2,
+        "both": 2,
+        "n": 8
+      }
+    },
+    "queries": [
+      {
+        "id": "helm-stacked.png",
+        "name": "helm",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "건",
+            "confidence": 0.0606,
+            "box": [
+              235,
+              320,
+              246,
+              331
+            ]
+          }
+        ],
+        "box": [
+          45,
+          5,
+          592,
+          637
+        ],
+        "exact_gallery_pixels": true,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          },
+          "paired": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          },
+          "both": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "helm-icon.png",
+        "name": "helm",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "건",
+            "confidence": 0.0606,
+            "box": [
+              235,
+              320,
+              246,
+              331
+            ]
+          }
+        ],
+        "box": [
+          45,
+          5,
+          592,
+          637
+        ],
+        "exact_gallery_pixels": true,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          },
+          "paired": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          },
+          "both": {
+            "rank": 1,
+            "top": "helm-horizontal.png",
+            "score": 1.0
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "armada-stacked.png",
+        "name": "armada",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "A R M A D A",
+            "confidence": 0.9841,
+            "box": [
+              98,
+              479,
+              507,
+              535
+            ]
+          }
+        ],
+        "box": [
+          82,
+          72,
+          518,
+          528
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "armada-horizontal.png",
+            "score": 0.87919
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "armada-horizontal.png",
+            "score": 0.89011
+          },
+          "paired": {
+            "rank": 1,
+            "top": "armada-horizontal.png",
+            "score": 0.87919
+          },
+          "both": {
+            "rank": 1,
+            "top": "armada-horizontal.png",
+            "score": 0.89011
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "armada-icon.png",
+        "name": "armada",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          81,
+          72,
+          519,
+          457
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 18,
+            "top": "bfe-horizontal.png",
+            "score": 0.64827
+          },
+          "emblem": {
+            "rank": 10,
+            "top": "istio-horizontal.png",
+            "score": 0.71794
+          },
+          "paired": {
+            "rank": 18,
+            "top": "bfe-horizontal.png",
+            "score": 0.64827
+          },
+          "both": {
+            "rank": 10,
+            "top": "istio-horizontal.png",
+            "score": 0.71794
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "longhorn-stacked.png",
+        "name": "longhorn",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "'",
+            "confidence": 0.286,
+            "box": [
+              280,
+              86,
+              352,
+              166
+            ]
+          },
+          {
+            "text": "LONGHORN",
+            "confidence": 0.9992,
+            "box": [
+              4,
+              223,
+              637,
+              324
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.97484
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.97484
+          },
+          "paired": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.97484
+          },
+          "both": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.97484
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "longhorn-icon.png",
+        "name": "longhorn",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "건",
+            "confidence": 0.0581,
+            "box": [
+              438,
+              304,
+              581,
+              451
+            ]
+          },
+          {
+            "text": "1",
+            "confidence": 0.0768,
+            "box": [
+              324,
+              318,
+              339,
+              341
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.252,
+            "box": [
+              78,
+              333,
+              188,
+              427
+            ]
+          }
+        ],
+        "box": [
+          11,
+          11,
+          629,
+          517
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.58706
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.95561
+          },
+          "paired": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.58706
+          },
+          "both": {
+            "rank": 1,
+            "top": "longhorn-horizontal.png",
+            "score": 0.95561
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bootc-stacked.png",
+        "name": "bootc",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "bootc",
+            "confidence": 0.9994,
+            "box": [
+              91,
+              473,
+              493,
+              607
+            ]
+          }
+        ],
+        "box": [
+          85,
+          53,
+          489,
+          587
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.91085
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.95404
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.91085
+          },
+          "both": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.95404
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bootc-icon.png",
+        "name": "bootc",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          83,
+          69,
+          557,
+          525
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.61067
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.95859
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.61067
+          },
+          "both": {
+            "rank": 1,
+            "top": "bootc-horizontal.png",
+            "score": 0.95859
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kitops-stacked.png",
+        "name": "kitops",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "ITOPS",
+            "confidence": 0.9974,
+            "box": [
+              62,
+              366,
+              473,
+              468
+            ]
+          }
+        ],
+        "box": [
+          51,
+          59,
+          462,
+          457
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kitops-horizontal.png",
+            "score": 0.93812
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kitops-horizontal.png",
+            "score": 0.93812
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kitops-horizontal.png",
+            "score": 0.93812
+          },
+          "both": {
+            "rank": 1,
+            "top": "kitops-horizontal.png",
+            "score": 0.93812
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kitops-icon.png",
+        "name": "kitops",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          16,
+          2,
+          167,
+          187
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.65773
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kitops-horizontal.png",
+            "score": 0.96375
+          },
+          "paired": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.65773
+          },
+          "both": {
+            "rank": 1,
+            "top": "kitops-horizontal.png",
+            "score": 0.96375
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "spire-stacked.png",
+        "name": "spire",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "SPIRE",
+            "confidence": 0.9993,
+            "box": [
+              0,
+              506,
+              424,
+              640
+            ]
+          }
+        ],
+        "box": [
+          2,
+          3,
+          418,
+          635
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.91301
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.97856
+          },
+          "paired": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.91301
+          },
+          "both": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.97856
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "spire-icon.png",
+        "name": "spire",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          90,
+          5,
+          547,
+          635
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.57996
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.96575
+          },
+          "paired": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.57996
+          },
+          "both": {
+            "rank": 1,
+            "top": "spire-horizontal.png",
+            "score": 0.96575
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cozystack-stacked.png",
+        "name": "cozystack",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "COZYSTACK",
+            "confidence": 0.9962,
+            "box": [
+              68,
+              214,
+              576,
+              299
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cozystack-horizontal.png",
+            "score": 0.98386
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cozystack-horizontal.png",
+            "score": 0.98386
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cozystack-horizontal.png",
+            "score": 0.98386
+          },
+          "both": {
+            "rank": 1,
+            "top": "cozystack-horizontal.png",
+            "score": 0.98386
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cozystack-icon.png",
+        "name": "cozystack",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          75,
+          50,
+          326,
+          350
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 9,
+            "top": "bfe-horizontal.png",
+            "score": 0.72645
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cozystack-horizontal.png",
+            "score": 0.94458
+          },
+          "paired": {
+            "rank": 9,
+            "top": "bfe-horizontal.png",
+            "score": 0.72645
+          },
+          "both": {
+            "rank": 1,
+            "top": "cozystack-horizontal.png",
+            "score": 0.94458
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "apicurio-registry-stacked.png",
+        "name": "apicurio-registry",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "APICURIO REGISTRY",
+            "confidence": 0.9808,
+            "box": [
+              1,
+              127,
+              636,
+              199
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "apicurio-registry-horizontal.png",
+            "score": 0.98736
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "apicurio-registry-horizontal.png",
+            "score": 0.98736
+          },
+          "paired": {
+            "rank": 1,
+            "top": "apicurio-registry-horizontal.png",
+            "score": 0.98736
+          },
+          "both": {
+            "rank": 1,
+            "top": "apicurio-registry-horizontal.png",
+            "score": 0.98736
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "apicurio-registry-icon.png",
+        "name": "apicurio-registry",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          32,
+          11,
+          605,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 34,
+            "top": "helm-horizontal.png",
+            "score": 0.51966
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "apicurio-registry-horizontal.png",
+            "score": 0.8896
+          },
+          "paired": {
+            "rank": 34,
+            "top": "helm-horizontal.png",
+            "score": 0.51966
+          },
+          "both": {
+            "rank": 1,
+            "top": "apicurio-registry-horizontal.png",
+            "score": 0.8896
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "submariner-stacked.png",
+        "name": "submariner",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "-",
+            "confidence": 0.9624,
+            "box": [
+              237,
+              89,
+              303,
+              137
+            ]
+          },
+          {
+            "text": "SUBMARINER",
+            "confidence": 0.9979,
+            "box": [
+              4,
+              260,
+              636,
+              332
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "submariner-horizontal.png",
+            "score": 0.97291
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "submariner-horizontal.png",
+            "score": 0.97291
+          },
+          "paired": {
+            "rank": 1,
+            "top": "submariner-horizontal.png",
+            "score": 0.97291
+          },
+          "both": {
+            "rank": 1,
+            "top": "submariner-horizontal.png",
+            "score": 0.97291
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "submariner-icon.png",
+        "name": "submariner",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          8,
+          67,
+          627,
+          574
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 18,
+            "top": "bfe-horizontal.png",
+            "score": 0.81681
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "submariner-horizontal.png",
+            "score": 0.96101
+          },
+          "paired": {
+            "rank": 18,
+            "top": "bfe-horizontal.png",
+            "score": 0.81681
+          },
+          "both": {
+            "rank": 1,
+            "top": "submariner-horizontal.png",
+            "score": 0.96101
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "strimzi-stacked.png",
+        "name": "strimzi",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "STRIMZI",
+            "confidence": 0.9952,
+            "box": [
+              7,
+              430,
+              638,
+              561
+            ]
+          }
+        ],
+        "box": [
+          5,
+          16,
+          635,
+          552
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "strimzi-horizontal.png",
+            "score": 0.95385
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "strimzi-horizontal.png",
+            "score": 0.95385
+          },
+          "paired": {
+            "rank": 1,
+            "top": "strimzi-horizontal.png",
+            "score": 0.95385
+          },
+          "both": {
+            "rank": 1,
+            "top": "strimzi-horizontal.png",
+            "score": 0.95385
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "strimzi-icon.png",
+        "name": "strimzi",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          80,
+          8,
+          562,
+          563
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "bfe-horizontal.png",
+            "score": 0.7419
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "strimzi-horizontal.png",
+            "score": 0.96067
+          },
+          "paired": {
+            "rank": 5,
+            "top": "bfe-horizontal.png",
+            "score": 0.7419
+          },
+          "both": {
+            "rank": 1,
+            "top": "strimzi-horizontal.png",
+            "score": 0.96067
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "crossplane-stacked.png",
+        "name": "crossplane",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Crossplane",
+            "confidence": 0.9957,
+            "box": [
+              39,
+              485,
+              603,
+              612
+            ]
+          }
+        ],
+        "box": [
+          51,
+          30,
+          589,
+          605
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "crossplane-horizontal.png",
+            "score": 0.89443
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "crossplane-horizontal.png",
+            "score": 0.96662
+          },
+          "paired": {
+            "rank": 1,
+            "top": "crossplane-horizontal.png",
+            "score": 0.89443
+          },
+          "both": {
+            "rank": 1,
+            "top": "crossplane-horizontal.png",
+            "score": 0.96662
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "crossplane-icon.png",
+        "name": "crossplane",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "7",
+            "confidence": 0.1965,
+            "box": [
+              128,
+              0,
+              444,
+              305
+            ]
+          },
+          {
+            "text": "+",
+            "confidence": 0.469,
+            "box": [
+              141,
+              68,
+              519,
+              454
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 7,
+            "top": "bfe-horizontal.png",
+            "score": 0.53413
+          },
+          "emblem": {
+            "rank": 7,
+            "top": "bfe-horizontal.png",
+            "score": 0.53413
+          },
+          "paired": {
+            "rank": 7,
+            "top": "bfe-horizontal.png",
+            "score": 0.53413
+          },
+          "both": {
+            "rank": 7,
+            "top": "bfe-horizontal.png",
+            "score": 0.53413
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "containerd-stacked.png",
+        "name": "containerd",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "ㄷ",
+            "confidence": 0.2068,
+            "box": [
+              311,
+              564,
+              375,
+              632
+            ]
+          },
+          {
+            "text": "container",
+            "confidence": 0.9637,
+            "box": [
+              4,
+              567,
+              304,
+              631
+            ]
+          }
+        ],
+        "box": [
+          6,
+          10,
+          375,
+          632
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "containerd-horizontal.png",
+            "score": 0.90342
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "containerd-horizontal.png",
+            "score": 0.96471
+          },
+          "paired": {
+            "rank": 1,
+            "top": "containerd-horizontal.png",
+            "score": 0.90342
+          },
+          "both": {
+            "rank": 1,
+            "top": "containerd-horizontal.png",
+            "score": 0.96471
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "containerd-icon.png",
+        "name": "containerd",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          104,
+          11,
+          534,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.7269
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "containerd-horizontal.png",
+            "score": 0.92307
+          },
+          "paired": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.7269
+          },
+          "both": {
+            "rank": 1,
+            "top": "containerd-horizontal.png",
+            "score": 0.92307
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "opentofu-stacked.png",
+        "name": "opentofu",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.5395,
+            "box": [
+              131,
+              272,
+              186,
+              318
+            ]
+          },
+          {
+            "text": "•",
+            "confidence": 0.7054,
+            "box": [
+              194,
+              307,
+              250,
+              355
+            ]
+          },
+          {
+            "text": "OpenTofu",
+            "confidence": 0.9986,
+            "box": [
+              0,
+              497,
+              612,
+              640
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          612,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "opentofu-horizontal.png",
+            "score": 0.87522
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "opentofu-horizontal.png",
+            "score": 0.93599
+          },
+          "paired": {
+            "rank": 1,
+            "top": "opentofu-horizontal.png",
+            "score": 0.87522
+          },
+          "both": {
+            "rank": 1,
+            "top": "opentofu-horizontal.png",
+            "score": 0.93599
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "opentofu-icon.png",
+        "name": "opentofu",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          153,
+          165
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 18,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.66941
+          },
+          "emblem": {
+            "rank": 2,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.72632
+          },
+          "paired": {
+            "rank": 18,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.66941
+          },
+          "both": {
+            "rank": 2,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.72632
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bpfman-stacked.png",
+        "name": "bpfman",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "L",
+            "confidence": 0.1364,
+            "box": [
+              193,
+              233,
+              201,
+              247
+            ]
+          },
+          {
+            "text": "bpf",
+            "confidence": 0.9995,
+            "box": [
+              37,
+              375,
+              237,
+              492
+            ]
+          },
+          {
+            "text": "man",
+            "confidence": 0.9992,
+            "box": [
+              233,
+              395,
+              473,
+              470
+            ]
+          }
+        ],
+        "box": [
+          45,
+          31,
+          467,
+          481
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "bfe-horizontal.png",
+            "score": 0.80222
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bpfman-horizontal.png",
+            "score": 0.91834
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bpfman-horizontal.png",
+            "score": 0.87598
+          },
+          "both": {
+            "rank": 1,
+            "top": "bpfman-horizontal.png",
+            "score": 0.95399
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bpfman-icon.png",
+        "name": "bpfman",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 21,
+            "top": "helm-horizontal.png",
+            "score": 0.59179
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bpfman-horizontal.png",
+            "score": 0.96135
+          },
+          "paired": {
+            "rank": 21,
+            "top": "helm-horizontal.png",
+            "score": 0.59179
+          },
+          "both": {
+            "rank": 1,
+            "top": "bpfman-horizontal.png",
+            "score": 0.96135
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "interlink-stacked.png",
+        "name": "interlink",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": ".",
+            "confidence": 0.4394,
+            "box": [
+              382,
+              156,
+              429,
+              193
+            ]
+          },
+          {
+            "text": "interLink",
+            "confidence": 0.9996,
+            "box": [
+              0,
+              294,
+              627,
+              437
+            ]
+          }
+        ],
+        "box": [
+          8,
+          0,
+          624,
+          417
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "interlink-horizontal.png",
+            "score": 0.94612
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "interlink-horizontal.png",
+            "score": 0.94612
+          },
+          "paired": {
+            "rank": 1,
+            "top": "interlink-horizontal.png",
+            "score": 0.94612
+          },
+          "both": {
+            "rank": 1,
+            "top": "interlink-horizontal.png",
+            "score": 0.94612
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "interlink-icon.png",
+        "name": "interlink",
+        "variant": "icon",
+        "words": [],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.72265
+          },
+          "emblem": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.72265
+          },
+          "paired": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.72265
+          },
+          "both": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.72265
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "spiffe-stacked.png",
+        "name": "spiffe",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "20",
+            "confidence": 0.4801,
+            "box": [
+              278,
+              174,
+              286,
+              180
+            ]
+          }
+        ],
+        "box": [
+          13,
+          11,
+          594,
+          627
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "spiffe-horizontal.png",
+            "score": 0.85934
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "spiffe-horizontal.png",
+            "score": 0.85934
+          },
+          "paired": {
+            "rank": 1,
+            "top": "spiffe-horizontal.png",
+            "score": 0.85934
+          },
+          "both": {
+            "rank": 1,
+            "top": "spiffe-horizontal.png",
+            "score": 0.85934
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "spiffe-icon.png",
+        "name": "spiffe",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          13,
+          16,
+          626,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.6923
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "spiffe-horizontal.png",
+            "score": 0.96376
+          },
+          "paired": {
+            "rank": 5,
+            "top": "kudo-horizontal.png",
+            "score": 0.6923
+          },
+          "both": {
+            "rank": 1,
+            "top": "spiffe-horizontal.png",
+            "score": 0.96376
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "schema-driven-configuration-stacked.png",
+        "name": "schema-driven-configuration",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "SDC",
+            "confidence": 0.998,
+            "box": [
+              113,
+              494,
+              394,
+              637
+            ]
+          }
+        ],
+        "box": [
+          30,
+          18,
+          480,
+          616
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.79426
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.89526
+          },
+          "paired": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.93759
+          },
+          "both": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.96823
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "schema-driven-configuration-icon.png",
+        "name": "schema-driven-configuration",
+        "variant": "icon",
+        "words": [
+          {
+            "text": ".",
+            "confidence": 0.436,
+            "box": [
+              335,
+              355,
+              384,
+              404
+            ]
+          }
+        ],
+        "box": [
+          38,
+          22,
+          606,
+          590
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.70524
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.96742
+          },
+          "paired": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.70524
+          },
+          "both": {
+            "rank": 1,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.96742
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cdk8s-stacked.png",
+        "name": "cdk8s",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "K",
+            "confidence": 0.2183,
+            "box": [
+              196,
+              37,
+              315,
+              76
+            ]
+          },
+          {
+            "text": "–",
+            "confidence": 0.2164,
+            "box": [
+              226,
+              165,
+              241,
+              173
+            ]
+          },
+          {
+            "text": "—",
+            "confidence": 0.3938,
+            "box": [
+              252,
+              165,
+              280,
+              173
+            ]
+          },
+          {
+            "text": "CDK8S",
+            "confidence": 0.9348,
+            "box": [
+              1,
+              337,
+              500,
+              487
+            ]
+          }
+        ],
+        "box": [
+          11,
+          15,
+          489,
+          471
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.92825
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.94815
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.92825
+          },
+          "both": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.94815
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cdk8s-icon.png",
+        "name": "cdk8s",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          10,
+          7,
+          290,
+          293
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.52808
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.96598
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.52808
+          },
+          "both": {
+            "rank": 1,
+            "top": "cdk8s-horizontal.png",
+            "score": 0.96598
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bfe-stacked.png",
+        "name": "bfe",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "BF",
+            "confidence": 0.999,
+            "box": [
+              0,
+              488,
+              325,
+              640
+            ]
+          },
+          {
+            "text": "E",
+            "confidence": 0.6624,
+            "box": [
+              268,
+              501,
+              427,
+              621
+            ]
+          }
+        ],
+        "box": [
+          6,
+          6,
+          432,
+          630
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.96942
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.96942
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.96942
+          },
+          "both": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.96942
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bfe-icon.png",
+        "name": "bfe",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          51,
+          10,
+          584,
+          627
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.80719
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.96949
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.80719
+          },
+          "both": {
+            "rank": 1,
+            "top": "bfe-horizontal.png",
+            "score": 0.96949
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cloudevents-stacked.png",
+        "name": "cloudevents",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "ce.",
+            "confidence": 0.6967,
+            "box": [
+              116,
+              78,
+              504,
+              284
+            ]
+          },
+          {
+            "text": "cloudevents",
+            "confidence": 0.9997,
+            "box": [
+              0,
+              319,
+              640,
+              432
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cloudevents-horizontal.png",
+            "score": 0.95057
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cloudevents-horizontal.png",
+            "score": 0.95057
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cloudevents-horizontal.png",
+            "score": 0.95057
+          },
+          "both": {
+            "rank": 1,
+            "top": "cloudevents-horizontal.png",
+            "score": 0.95057
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cloudevents-icon.png",
+        "name": "cloudevents",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          8,
+          109,
+          634,
+          522
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 18,
+            "top": "etcd-horizontal.png",
+            "score": 0.77683
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cloudevents-horizontal.png",
+            "score": 0.96439
+          },
+          "paired": {
+            "rank": 18,
+            "top": "etcd-horizontal.png",
+            "score": 0.77683
+          },
+          "both": {
+            "rank": 1,
+            "top": "cloudevents-horizontal.png",
+            "score": 0.96439
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "chaosmesh-stacked.png",
+        "name": "chaosmesh",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Chaos",
+            "confidence": 0.9974,
+            "box": [
+              3,
+              376,
+              341,
+              474
+            ]
+          },
+          {
+            "text": "Mesh",
+            "confidence": 0.9991,
+            "box": [
+              354,
+              376,
+              640,
+              474
+            ]
+          }
+        ],
+        "box": [
+          10,
+          5,
+          630,
+          466
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "chaosmesh-horizontal.png",
+            "score": 0.86174
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "chaosmesh-horizontal.png",
+            "score": 0.9074
+          },
+          "paired": {
+            "rank": 1,
+            "top": "chaosmesh-horizontal.png",
+            "score": 0.91699
+          },
+          "both": {
+            "rank": 1,
+            "top": "chaosmesh-horizontal.png",
+            "score": 0.9444
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "chaosmesh-icon.png",
+        "name": "chaosmesh",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "ㅇ",
+            "confidence": 0.601,
+            "box": [
+              252,
+              147,
+              320,
+              213
+            ]
+          }
+        ],
+        "box": [
+          13,
+          8,
+          627,
+          632
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "helm-horizontal.png",
+            "score": 0.44963
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "chaosmesh-horizontal.png",
+            "score": 0.95888
+          },
+          "paired": {
+            "rank": 2,
+            "top": "helm-horizontal.png",
+            "score": 0.44963
+          },
+          "both": {
+            "rank": 1,
+            "top": "chaosmesh-horizontal.png",
+            "score": 0.95888
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "crio-stacked.png",
+        "name": "crio",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "C",
+            "confidence": 0.9989,
+            "box": [
+              9,
+              466,
+              196,
+              634
+            ]
+          },
+          {
+            "text": "o",
+            "confidence": 0.4277,
+            "box": [
+              453,
+              467,
+              640,
+              629
+            ]
+          }
+        ],
+        "box": [
+          8,
+          8,
+          632,
+          634
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.85718
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.85718
+          },
+          "paired": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.85718
+          },
+          "both": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.85718
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "crio-icon.png",
+        "name": "crio",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          3,
+          10,
+          637,
+          630
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.585
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.96792
+          },
+          "paired": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.585
+          },
+          "both": {
+            "rank": 1,
+            "top": "crio-horizontal.png",
+            "score": 0.96792
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kube-ovn-stacked.png",
+        "name": "kube-ovn",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "°°",
+            "confidence": 0.7762,
+            "box": [
+              50,
+              89,
+              82,
+              107
+            ]
+          },
+          {
+            "text": "Kube-OVN",
+            "confidence": 0.99,
+            "box": [
+              0,
+              142,
+              140,
+              171
+            ]
+          }
+        ],
+        "box": [
+          1,
+          70,
+          139,
+          167
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.9847
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.9847
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.9847
+          },
+          "both": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.9847
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kube-ovn-icon.png",
+        "name": "kube-ovn",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.9275,
+            "box": [
+              171,
+              176,
+              183,
+              186
+            ]
+          }
+        ],
+        "box": [
+          0,
+          52,
+          432,
+          384
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.69075
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.69075
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.69075
+          },
+          "both": {
+            "rank": 1,
+            "top": "kube-ovn-horizontal.png",
+            "score": 0.69075
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "xregistry-stacked.png",
+        "name": "xregistry",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "R=GISTR",
+            "confidence": 0.8855,
+            "box": [
+              35,
+              404,
+              540,
+              511
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          511
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "xregistry-horizontal.png",
+            "score": 0.91897
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "xregistry-horizontal.png",
+            "score": 0.91897
+          },
+          "paired": {
+            "rank": 1,
+            "top": "xregistry-horizontal.png",
+            "score": 0.91897
+          },
+          "both": {
+            "rank": 1,
+            "top": "xregistry-horizontal.png",
+            "score": 0.91897
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "xregistry-icon.png",
+        "name": "xregistry",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          530,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 13,
+            "top": "bfe-horizontal.png",
+            "score": 0.74943
+          },
+          "emblem": {
+            "rank": 21,
+            "top": "armada-horizontal.png",
+            "score": 0.81337
+          },
+          "paired": {
+            "rank": 13,
+            "top": "bfe-horizontal.png",
+            "score": 0.74943
+          },
+          "both": {
+            "rank": 21,
+            "top": "armada-horizontal.png",
+            "score": 0.81337
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "dalec-stacked.png",
+        "name": "dalec",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "이이",
+            "confidence": 0.3387,
+            "box": [
+              116,
+              203,
+              301,
+              299
+            ]
+          },
+          {
+            "text": "2",
+            "confidence": 0.1758,
+            "box": [
+              179,
+              237,
+              194,
+              245
+            ]
+          },
+          {
+            "text": "Eog",
+            "confidence": 0.2986,
+            "box": [
+              105,
+              322,
+              315,
+              396
+            ]
+          },
+          {
+            "text": "영",
+            "confidence": 0.5078,
+            "box": [
+              137,
+              381,
+              306,
+              469
+            ]
+          },
+          {
+            "text": "Dalec",
+            "confidence": 0.9971,
+            "box": [
+              0,
+              491,
+              447,
+              640
+            ]
+          }
+        ],
+        "box": [
+          11,
+          11,
+          436,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "dalec-horizontal.png",
+            "score": 0.9073
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "dalec-horizontal.png",
+            "score": 0.96522
+          },
+          "paired": {
+            "rank": 1,
+            "top": "dalec-horizontal.png",
+            "score": 0.9073
+          },
+          "both": {
+            "rank": 1,
+            "top": "dalec-horizontal.png",
+            "score": 0.96522
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "dalec-icon.png",
+        "name": "dalec",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "A8OS",
+            "confidence": 0.3934,
+            "box": [
+              87,
+              441,
+              358,
+              531
+            ]
+          },
+          {
+            "text": "경",
+            "confidence": 0.3025,
+            "box": [
+              125,
+              519,
+              352,
+              637
+            ]
+          }
+        ],
+        "box": [
+          13,
+          11,
+          470,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "opcr-horizontal.png",
+            "score": 0.60463
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "dalec-horizontal.png",
+            "score": 0.96696
+          },
+          "paired": {
+            "rank": 2,
+            "top": "opcr-horizontal.png",
+            "score": 0.60463
+          },
+          "both": {
+            "rank": 1,
+            "top": "dalec-horizontal.png",
+            "score": 0.96696
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "etcd-stacked.png",
+        "name": "etcd",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "1",
+            "confidence": 0.1433,
+            "box": [
+              117,
+              16,
+              450,
+              373
+            ]
+          },
+          {
+            "text": "L",
+            "confidence": 0.2074,
+            "box": [
+              240,
+              195,
+              250,
+              206
+            ]
+          },
+          {
+            "text": "e1",
+            "confidence": 0.9563,
+            "box": [
+              32,
+              462,
+              189,
+              614
+            ]
+          }
+        ],
+        "box": [
+          6,
+          8,
+          553,
+          634
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "etcd-horizontal.png",
+            "score": 0.85629
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "etcd-horizontal.png",
+            "score": 0.85629
+          },
+          "paired": {
+            "rank": 1,
+            "top": "etcd-horizontal.png",
+            "score": 0.85629
+          },
+          "both": {
+            "rank": 1,
+            "top": "etcd-horizontal.png",
+            "score": 0.85629
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "etcd-icon.png",
+        "name": "etcd",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "20",
+            "confidence": 0.4486,
+            "box": [
+              405,
+              261,
+              419,
+              270
+            ]
+          }
+        ],
+        "box": [
+          5,
+          18,
+          634,
+          626
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 4,
+            "top": "helm-horizontal.png",
+            "score": 0.6911
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "etcd-horizontal.png",
+            "score": 0.96355
+          },
+          "paired": {
+            "rank": 4,
+            "top": "helm-horizontal.png",
+            "score": 0.6911
+          },
+          "both": {
+            "rank": 1,
+            "top": "etcd-horizontal.png",
+            "score": 0.96355
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "istio-stacked.png",
+        "name": "istio",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "|",
+            "confidence": 0.5867,
+            "box": [
+              140,
+              51,
+              303,
+              238
+            ]
+          },
+          {
+            "text": "lstio",
+            "confidence": 0.9562,
+            "box": [
+              46,
+              432,
+              436,
+              620
+            ]
+          }
+        ],
+        "box": [
+          64,
+          34,
+          420,
+          598
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.96233
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.96233
+          },
+          "paired": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.96233
+          },
+          "both": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.96233
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "istio-icon.png",
+        "name": "istio",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.4411,
+            "box": [
+              74,
+              128,
+              430,
+              557
+            ]
+          }
+        ],
+        "box": [
+          46,
+          29,
+          438,
+          611
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.77164
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.96881
+          },
+          "paired": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.77164
+          },
+          "both": {
+            "rank": 1,
+            "top": "istio-horizontal.png",
+            "score": 0.96881
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "capsule-stacked.png",
+        "name": "capsule",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "capsule",
+            "confidence": 0.9991,
+            "box": [
+              62,
+              296,
+              576,
+              459
+            ]
+          }
+        ],
+        "box": [
+          83,
+          34,
+          557,
+          436
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.93489
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.95737
+          },
+          "paired": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.93489
+          },
+          "both": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.95737
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "capsule-icon.png",
+        "name": "capsule",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "–",
+            "confidence": 0.4109,
+            "box": [
+              214,
+              128,
+              269,
+              162
+            ]
+          },
+          {
+            "text": "2",
+            "confidence": 0.0899,
+            "box": [
+              229,
+              180,
+              240,
+              190
+            ]
+          },
+          {
+            "text": "'",
+            "confidence": 0.1418,
+            "box": [
+              426,
+              182,
+              435,
+              197
+            ]
+          },
+          {
+            "text": "2",
+            "confidence": 0.1075,
+            "box": [
+              321,
+              184,
+              332,
+              194
+            ]
+          },
+          {
+            "text": "–",
+            "confidence": 0.1644,
+            "box": [
+              392,
+              184,
+              420,
+              193
+            ]
+          },
+          {
+            "text": "’",
+            "confidence": 0.4463,
+            "box": [
+              224,
+              185,
+              252,
+              194
+            ]
+          }
+        ],
+        "box": [
+          78,
+          22,
+          560,
+          448
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.53487
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.95978
+          },
+          "paired": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.53487
+          },
+          "both": {
+            "rank": 1,
+            "top": "capsule-horizontal.png",
+            "score": 0.95978
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "confidential-containers-stacked.png",
+        "name": "confidential-containers",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "CONFIDENTIAL",
+            "confidence": 0.9983,
+            "box": [
+              31,
+              403,
+              505,
+              459
+            ]
+          },
+          {
+            "text": "CONTAINERS",
+            "confidence": 0.9988,
+            "box": [
+              62,
+              464,
+              474,
+              521
+            ]
+          }
+        ],
+        "box": [
+          34,
+          34,
+          502,
+          515
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.89743
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.93273
+          },
+          "paired": {
+            "rank": 1,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.93895
+          },
+          "both": {
+            "rank": 1,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.95996
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "confidential-containers-icon.png",
+        "name": "confidential-containers",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "~",
+            "confidence": 0.2187,
+            "box": [
+              128,
+              194,
+              467,
+              488
+            ]
+          }
+        ],
+        "box": [
+          54,
+          54,
+          537,
+          586
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.69314
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.96677
+          },
+          "paired": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.69314
+          },
+          "both": {
+            "rank": 1,
+            "top": "confidential-containers-horizontal.png",
+            "score": 0.96677
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "podman-desktop-stacked.png",
+        "name": "podman-desktop",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "11",
+            "confidence": 0.4336,
+            "box": [
+              228,
+              226,
+              359,
+              299
+            ]
+          },
+          {
+            "text": "‒",
+            "confidence": 0.2196,
+            "box": [
+              288,
+              245,
+              312,
+              253
+            ]
+          },
+          {
+            "text": "podman desktop",
+            "confidence": 0.9976,
+            "box": [
+              54,
+              496,
+              571,
+              577
+            ]
+          }
+        ],
+        "box": [
+          62,
+          78,
+          565,
+          568
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "podman-desktop-horizontal.png",
+            "score": 0.90793
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "podman-desktop-horizontal.png",
+            "score": 0.97795
+          },
+          "paired": {
+            "rank": 1,
+            "top": "podman-desktop-horizontal.png",
+            "score": 0.90793
+          },
+          "both": {
+            "rank": 1,
+            "top": "podman-desktop-horizontal.png",
+            "score": 0.97795
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "podman-desktop-icon.png",
+        "name": "podman-desktop",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "Ⅲ",
+            "confidence": 0.2672,
+            "box": [
+              192,
+              243,
+              387,
+              358
+            ]
+          }
+        ],
+        "box": [
+          99,
+          90,
+          541,
+          533
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 21,
+            "top": "bfe-horizontal.png",
+            "score": 0.75624
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "podman-desktop-horizontal.png",
+            "score": 0.95281
+          },
+          "paired": {
+            "rank": 21,
+            "top": "bfe-horizontal.png",
+            "score": 0.75624
+          },
+          "both": {
+            "rank": 1,
+            "top": "podman-desktop-horizontal.png",
+            "score": 0.95281
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "spinkube-stacked.png",
+        "name": "spinkube",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "4",
+            "confidence": 0.4992,
+            "box": [
+              140,
+              183,
+              385,
+              402
+            ]
+          },
+          {
+            "text": "SpinKube",
+            "confidence": 0.9452,
+            "box": [
+              45,
+              491,
+              514,
+              592
+            ]
+          }
+        ],
+        "box": [
+          53,
+          56,
+          505,
+          586
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "spinkube-horizontal.png",
+            "score": 0.90436
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "spinkube-horizontal.png",
+            "score": 0.97133
+          },
+          "paired": {
+            "rank": 1,
+            "top": "spinkube-horizontal.png",
+            "score": 0.90436
+          },
+          "both": {
+            "rank": 1,
+            "top": "spinkube-horizontal.png",
+            "score": 0.97133
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "spinkube-icon.png",
+        "name": "spinkube",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "①",
+            "confidence": 0.5528,
+            "box": [
+              45,
+              58,
+              430,
+              440
+            ]
+          }
+        ],
+        "box": [
+          58,
+          58,
+          425,
+          413
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 6,
+            "top": "helm-horizontal.png",
+            "score": 0.73945
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "spinkube-horizontal.png",
+            "score": 0.96701
+          },
+          "paired": {
+            "rank": 6,
+            "top": "helm-horizontal.png",
+            "score": 0.73945
+          },
+          "both": {
+            "rank": 1,
+            "top": "spinkube-horizontal.png",
+            "score": 0.96701
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ovn-kubernetes-stacked.png",
+        "name": "ovn-kubernetes",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "’",
+            "confidence": 0.4263,
+            "box": [
+              273,
+              237,
+              286,
+              245
+            ]
+          },
+          {
+            "text": "·",
+            "confidence": 0.0868,
+            "box": [
+              213,
+              269,
+              224,
+              280
+            ]
+          },
+          {
+            "text": "ovn-kubernetes",
+            "confidence": 0.9993,
+            "box": [
+              43,
+              448,
+              471,
+              499
+            ]
+          }
+        ],
+        "box": [
+          44,
+          31,
+          468,
+          492
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.8339
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.9761
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.8339
+          },
+          "both": {
+            "rank": 1,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.9761
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ovn-kubernetes-icon.png",
+        "name": "ovn-kubernetes",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "2",
+            "confidence": 0.5254,
+            "box": [
+              182,
+              194,
+              195,
+              201
+            ]
+          },
+          {
+            "text": "—",
+            "confidence": 0.2888,
+            "box": [
+              207,
+              214,
+              226,
+              224
+            ]
+          }
+        ],
+        "box": [
+          29,
+          36,
+          486,
+          477
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 33,
+            "top": "helm-horizontal.png",
+            "score": 0.69366
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.9343
+          },
+          "paired": {
+            "rank": 33,
+            "top": "helm-horizontal.png",
+            "score": 0.69366
+          },
+          "both": {
+            "rank": 1,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.9343
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "operatorframework-stacked.png",
+        "name": "operatorframework",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "4",
+            "confidence": 0.8831,
+            "box": [
+              209,
+              0,
+              434,
+              227
+            ]
+          },
+          {
+            "text": "OPERATOR",
+            "confidence": 0.9989,
+            "box": [
+              125,
+              259,
+              517,
+              332
+            ]
+          },
+          {
+            "text": "FRAMEWORK",
+            "confidence": 0.9986,
+            "box": [
+              10,
+              330,
+              625,
+              419
+            ]
+          }
+        ],
+        "box": [
+          18,
+          5,
+          621,
+          416
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "operatorframework-horizontal.png",
+            "score": 0.96229
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "operatorframework-horizontal.png",
+            "score": 0.96229
+          },
+          "paired": {
+            "rank": 1,
+            "top": "operatorframework-horizontal.png",
+            "score": 0.97798
+          },
+          "both": {
+            "rank": 1,
+            "top": "operatorframework-horizontal.png",
+            "score": 0.97798
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "operatorframework-icon.png",
+        "name": "operatorframework",
+        "variant": "icon",
+        "words": [
+          {
+            "text": ".",
+            "confidence": 0.7246,
+            "box": [
+              473,
+              295,
+              495,
+              303
+            ]
+          },
+          {
+            "text": "·’",
+            "confidence": 0.3304,
+            "box": [
+              161,
+              311,
+              179,
+              319
+            ]
+          },
+          {
+            "text": "’",
+            "confidence": 0.2548,
+            "box": [
+              161,
+              315,
+              179,
+              323
+            ]
+          },
+          {
+            "text": "–",
+            "confidence": 0.1704,
+            "box": [
+              429,
+              385,
+              455,
+              393
+            ]
+          },
+          {
+            "text": "’",
+            "confidence": 0.1232,
+            "box": [
+              425,
+              389,
+              455,
+              397
+            ]
+          }
+        ],
+        "box": [
+          10,
+          10,
+          627,
+          627
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "istio-horizontal.png",
+            "score": 0.72547
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "operatorframework-horizontal.png",
+            "score": 0.96344
+          },
+          "paired": {
+            "rank": 2,
+            "top": "istio-horizontal.png",
+            "score": 0.72547
+          },
+          "both": {
+            "rank": 1,
+            "top": "operatorframework-horizontal.png",
+            "score": 0.96344
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "opcr-stacked.png",
+        "name": "opcr",
+        "variant": "stacked",
+        "words": [],
+        "box": [
+          166,
+          0,
+          474,
+          249
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.96257
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.96884
+          },
+          "paired": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.96257
+          },
+          "both": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.96884
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "opcr-icon.png",
+        "name": "opcr",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "20",
+            "confidence": 0.2391,
+            "box": [
+              447,
+              210,
+              459,
+              222
+            ]
+          },
+          {
+            "text": ".",
+            "confidence": 0.3565,
+            "box": [
+              402,
+              361,
+              441,
+              395
+            ]
+          },
+          {
+            "text": "-",
+            "confidence": 0.6727,
+            "box": [
+              203,
+              363,
+              239,
+              397
+            ]
+          },
+          {
+            "text": "-",
+            "confidence": 0.1245,
+            "box": [
+              349,
+              431,
+              391,
+              464
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          519
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.91565
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.9694
+          },
+          "paired": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.91565
+          },
+          "both": {
+            "rank": 1,
+            "top": "opcr-horizontal.png",
+            "score": 0.9694
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kudo-stacked.png",
+        "name": "kudo",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "L0",
+            "confidence": 0.3527,
+            "box": [
+              113,
+              517,
+              123,
+              527
+            ]
+          },
+          {
+            "text": "——",
+            "confidence": 0.7909,
+            "box": [
+              98,
+              546,
+              169,
+              554
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.72714
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.76526
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.72714
+          },
+          "both": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.76526
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kudo-icon.png",
+        "name": "kudo",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "L0",
+            "confidence": 0.3527,
+            "box": [
+              113,
+              517,
+              123,
+              527
+            ]
+          },
+          {
+            "text": "——",
+            "confidence": 0.7909,
+            "box": [
+              98,
+              546,
+              169,
+              554
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.72714
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.76526
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.72714
+          },
+          "both": {
+            "rank": 1,
+            "top": "kudo-horizontal.png",
+            "score": 0.76526
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "volcano-stacked.png",
+        "name": "volcano",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.1085,
+            "box": [
+              395,
+              269,
+              445,
+              318
+            ]
+          },
+          {
+            "text": ".",
+            "confidence": 0.3163,
+            "box": [
+              296,
+              270,
+              344,
+              316
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1426,
+            "box": [
+              496,
+              270,
+              544,
+              317
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1765,
+            "box": [
+              96,
+              271,
+              143,
+              317
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1364,
+            "box": [
+              197,
+              271,
+              243,
+              317
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1214,
+            "box": [
+              596,
+              271,
+              640,
+              318
+            ]
+          },
+          {
+            "text": "YOLCANO",
+            "confidence": 0.6684,
+            "box": [
+              28,
+              375,
+              618,
+              431
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          437
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "bfe-horizontal.png",
+            "score": 0.77935
+          },
+          "emblem": {
+            "rank": 2,
+            "top": "bfe-horizontal.png",
+            "score": 0.77935
+          },
+          "paired": {
+            "rank": 2,
+            "top": "bfe-horizontal.png",
+            "score": 0.77935
+          },
+          "both": {
+            "rank": 2,
+            "top": "bfe-horizontal.png",
+            "score": 0.77935
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "volcano-icon.png",
+        "name": "volcano",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.1781,
+            "box": [
+              6,
+              422,
+              53,
+              469
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.2095,
+            "box": [
+              299,
+              422,
+              345,
+              467
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.143,
+            "box": [
+              590,
+              422,
+              637,
+              469
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1828,
+            "box": [
+              106,
+              423,
+              150,
+              467
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1999,
+            "box": [
+              203,
+              423,
+              247,
+              467
+            ]
+          },
+          {
+            "text": "!",
+            "confidence": 0.1581,
+            "box": [
+              494,
+              423,
+              539,
+              468
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.69777
+          },
+          "emblem": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.69777
+          },
+          "paired": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.69777
+          },
+          "both": {
+            "rank": 3,
+            "top": "bfe-horizontal.png",
+            "score": 0.69777
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "score-stacked.png",
+        "name": "score",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "<>",
+            "confidence": 0.8151,
+            "box": [
+              139,
+              28,
+              498,
+              317
+            ]
+          },
+          {
+            "text": "-",
+            "confidence": 0.2509,
+            "box": [
+              217,
+              124,
+              230,
+              131
+            ]
+          },
+          {
+            "text": "score",
+            "confidence": 0.8964,
+            "box": [
+              39,
+              372,
+              602,
+              538
+            ]
+          }
+        ],
+        "box": [
+          51,
+          51,
+          589,
+          517
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.86744
+          },
+          "emblem": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.86744
+          },
+          "paired": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.86744
+          },
+          "both": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.86744
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "openchoreo-stacked.png",
+        "name": "openchoreo",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "OpenChoreo",
+            "confidence": 0.9975,
+            "box": [
+              40,
+              551,
+              463,
+              629
+            ]
+          }
+        ],
+        "box": [
+          8,
+          3,
+          493,
+          624
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "istio-horizontal.png",
+            "score": 0.69718
+          },
+          "emblem": {
+            "rank": null,
+            "top": "istio-horizontal.png",
+            "score": 0.69718
+          },
+          "paired": {
+            "rank": null,
+            "top": "istio-horizontal.png",
+            "score": 0.69718
+          },
+          "both": {
+            "rank": null,
+            "top": "istio-horizontal.png",
+            "score": 0.69718
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "flatcar-stacked.png",
+        "name": "flatcar",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "FLA'",
+            "confidence": 0.8588,
+            "box": [
+              87,
+              5,
+              461,
+              160
+            ]
+          },
+          {
+            "text": "Container",
+            "confidence": 0.9995,
+            "box": [
+              221,
+              457,
+              475,
+              495
+            ]
+          },
+          {
+            "text": "Flatcar",
+            "confidence": 0.9977,
+            "box": [
+              2,
+              458,
+              193,
+              495
+            ]
+          },
+          {
+            "text": "Linux",
+            "confidence": 0.9881,
+            "box": [
+              498,
+              458,
+              635,
+              495
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          495
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "containerd-horizontal.png",
+            "score": 0.93337
+          },
+          "emblem": {
+            "rank": null,
+            "top": "containerd-horizontal.png",
+            "score": 0.93337
+          },
+          "paired": {
+            "rank": null,
+            "top": "containerd-horizontal.png",
+            "score": 0.93337
+          },
+          "both": {
+            "rank": null,
+            "top": "containerd-horizontal.png",
+            "score": 0.93337
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "grpc-stacked.png",
+        "name": "grpc",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "←",
+            "confidence": 0.5336,
+            "box": [
+              0,
+              0,
+              101,
+              101
+            ]
+          },
+          {
+            "text": "RPC",
+            "confidence": 0.9992,
+            "box": [
+              188,
+              10,
+              640,
+              244
+            ]
+          },
+          {
+            "text": "→",
+            "confidence": 0.9573,
+            "box": [
+              136,
+              14,
+              200,
+              81
+            ]
+          },
+          {
+            "text": "9",
+            "confidence": 0.8884,
+            "box": [
+              51,
+              79,
+              236,
+              259
+            ]
+          }
+        ],
+        "box": [
+          5,
+          5,
+          192,
+          262
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.91429
+          },
+          "emblem": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.91429
+          },
+          "paired": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.91429
+          },
+          "both": {
+            "rank": null,
+            "top": "etcd-horizontal.png",
+            "score": 0.91429
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "knative-stacked.png",
+        "name": "knative",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "\"",
+            "confidence": 0.5106,
+            "box": [
+              335,
+              33,
+              569,
+              262
+            ]
+          },
+          {
+            "text": "Knative",
+            "confidence": 0.9998,
+            "box": [
+              50,
+              517,
+              542,
+              640
+            ]
+          }
+        ],
+        "box": [
+          11,
+          11,
+          581,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "crio-horizontal.png",
+            "score": 0.7954
+          },
+          "emblem": {
+            "rank": null,
+            "top": "crio-horizontal.png",
+            "score": 0.7954
+          },
+          "paired": {
+            "rank": null,
+            "top": "crio-horizontal.png",
+            "score": 0.7954
+          },
+          "both": {
+            "rank": null,
+            "top": "crio-horizontal.png",
+            "score": 0.7954
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "tokenetes-stacked.png",
+        "name": "tokenetes",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Tokenetes",
+            "confidence": 0.9998,
+            "box": [
+              147,
+              456,
+              501,
+              530
+            ]
+          }
+        ],
+        "box": [
+          146,
+          120,
+          493,
+          520
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.78782
+          },
+          "emblem": {
+            "rank": null,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.78782
+          },
+          "paired": {
+            "rank": null,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.78782
+          },
+          "both": {
+            "rank": null,
+            "top": "ovn-kubernetes-horizontal.png",
+            "score": 0.78782
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "carvel-stacked.png",
+        "name": "carvel",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "CARVEL",
+            "confidence": 0.9988,
+            "box": [
+              3,
+              358,
+              626,
+              493
+            ]
+          }
+        ],
+        "box": [
+          11,
+          11,
+          624,
+          484
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.79033
+          },
+          "emblem": {
+            "rank": null,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.79033
+          },
+          "paired": {
+            "rank": null,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.79033
+          },
+          "both": {
+            "rank": null,
+            "top": "schema-driven-configuration-horizontal.png",
+            "score": 0.79033
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "akri-stacked.png",
+        "name": "akri",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "1F",
+            "confidence": 0.6875,
+            "box": [
+              78,
+              62,
+              470,
+              491
+            ]
+          },
+          {
+            "text": "Akri",
+            "confidence": 0.9988,
+            "box": [
+              175,
+              490,
+              369,
+              580
+            ]
+          }
+        ],
+        "box": [
+          115,
+          90,
+          429,
+          568
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "bfe-horizontal.png",
+            "score": 0.8174
+          },
+          "emblem": {
+            "rank": null,
+            "top": "bfe-horizontal.png",
+            "score": 0.8174
+          },
+          "paired": {
+            "rank": null,
+            "top": "bfe-horizontal.png",
+            "score": 0.8174
+          },
+          "both": {
+            "rank": null,
+            "top": "bfe-horizontal.png",
+            "score": 0.8174
+          }
+        },
+        "absent": true
+      }
+    ],
+    "gallery": [
+      "helm-horizontal.png",
+      "armada-horizontal.png",
+      "longhorn-horizontal.png",
+      "bootc-horizontal.png",
+      "kitops-horizontal.png",
+      "spire-horizontal.png",
+      "cozystack-horizontal.png",
+      "apicurio-registry-horizontal.png",
+      "submariner-horizontal.png",
+      "strimzi-horizontal.png",
+      "crossplane-horizontal.png",
+      "containerd-horizontal.png",
+      "opentofu-horizontal.png",
+      "bpfman-horizontal.png",
+      "interlink-horizontal.png",
+      "spiffe-horizontal.png",
+      "schema-driven-configuration-horizontal.png",
+      "cdk8s-horizontal.png",
+      "bfe-horizontal.png",
+      "cloudevents-horizontal.png",
+      "chaosmesh-horizontal.png",
+      "crio-horizontal.png",
+      "kube-ovn-horizontal.png",
+      "xregistry-horizontal.png",
+      "dalec-horizontal.png",
+      "etcd-horizontal.png",
+      "istio-horizontal.png",
+      "capsule-horizontal.png",
+      "confidential-containers-horizontal.png",
+      "podman-desktop-horizontal.png",
+      "spinkube-horizontal.png",
+      "ovn-kubernetes-horizontal.png",
+      "operatorframework-horizontal.png",
+      "opcr-horizontal.png",
+      "kudo-horizontal.png",
+      "volcano-horizontal.png"
+    ],
+    "sources": [
+      {
+        "id": "helm-horizontal.png",
+        "file": "helm-horizontal.png",
+        "name": "helm",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/helm/horizontal/color/helm-horizontal-color.png",
+        "raw_sha": "ee57b695313832a8ecc4f16ac398e4f47205def8507738b67c857f76643d4d00",
+        "pixels": "b850d2c7829c48e8d2824f7c6bebe8e17216d631da72455e5f0b4adadca412aa"
+      },
+      {
+        "id": "armada-horizontal.png",
+        "file": "armada-horizontal.png",
+        "name": "armada",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/armada/horizontal/color/armada-horizontal-color.png",
+        "raw_sha": "fe4199a51ee4a771dec1d8fc1f0ad098ebc5e82ffa702ee35ce37c93971d5686",
+        "pixels": "34628afe78cb28bce6cb0386ffaabb778fa0a00c084ba070090a542f3ab841e7"
+      },
+      {
+        "id": "longhorn-horizontal.png",
+        "file": "longhorn-horizontal.png",
+        "name": "longhorn",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/longhorn/horizontal/color/longhorn-horizontal-color.png",
+        "raw_sha": "4f811dd406465b403065192786d1244efbc9283e3153fb022b626e468eb1cae7",
+        "pixels": "b936e7b197a96e959a2b4f911bdc9884dfbaab0fbb429025a16284ef0d6230ae"
+      },
+      {
+        "id": "bootc-horizontal.png",
+        "file": "bootc-horizontal.png",
+        "name": "bootc",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bootc/horizontal/color/bootc-horizontal-color.png",
+        "raw_sha": "52b6f82d7750978408009daa853609365492626d0a69fd2c2d38adad8f421350",
+        "pixels": "814a985ef4f1279c1487b112802a6ea2675e653b921a4d38690671ca42666076"
+      },
+      {
+        "id": "kitops-horizontal.png",
+        "file": "kitops-horizontal.png",
+        "name": "kitops",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kitops/horizontal/color/kitops-horizontal-color.png",
+        "raw_sha": "adfbbbc70863d5ff4b9789d9ae4f9dbd74083c0041cd9fa3db778152d06f9bba",
+        "pixels": "caa9bdc5b6cda2d448c76a0bcd638ab274e31c8730adc4c5e552e1c45254192e"
+      },
+      {
+        "id": "spire-horizontal.png",
+        "file": "spire-horizontal.png",
+        "name": "spire",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spire/horizontal/color/spire-horizontal-color.png",
+        "raw_sha": "9bf9fc126a4c21b7c0122718c117594fca9808760dd05aa9662b6ed9e81e5e76",
+        "pixels": "e5ff77c8450429ff8b2ebdd8d07116649bc99c64898563c615e8cdf74ccb772d"
+      },
+      {
+        "id": "cozystack-horizontal.png",
+        "file": "cozystack-horizontal.png",
+        "name": "cozystack",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cozystack/horizontal/color/cozystack-horizontal-color.png",
+        "raw_sha": "be5d12683bc6939402e3d4d07a8681f5d859464d7e0dc2389ef1241d94fa1a02",
+        "pixels": "2765588210914ab47442b2ac889bd3e30290d29073ee9355aa49372f60dc0ddd"
+      },
+      {
+        "id": "apicurio-registry-horizontal.png",
+        "file": "apicurio-registry-horizontal.png",
+        "name": "apicurio-registry",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/apicurio-registry/horizontal/color/apicurio-registry-horizontal-color.png",
+        "raw_sha": "8b89661bab1f8632fc02b36eb489f7821321493fa37c82d370819493f10c6376",
+        "pixels": "bc1739531b556db1a86435d04f6786f2566041a33e39e7f8ee32f1430fa76075"
+      },
+      {
+        "id": "submariner-horizontal.png",
+        "file": "submariner-horizontal.png",
+        "name": "submariner",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/submariner/horizontal/color/submariner-horizontal-color.png",
+        "raw_sha": "72288ac171eaa8e307ec393dfbd767bab2ef9ee0798054d6026cb2e6077e9273",
+        "pixels": "fbb8efbfe04c0f46289cefe7730a5cf7917315a01001068664afa68902165e3f"
+      },
+      {
+        "id": "strimzi-horizontal.png",
+        "file": "strimzi-horizontal.png",
+        "name": "strimzi",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/strimzi/horizontal/color/strimzi-horizontal-color.png",
+        "raw_sha": "d8bee919b2e3defa2ed2eef192ff0a9f38e284475ef10d2acf11ad6f25232a2b",
+        "pixels": "2c34240f65b14c6ad3c9c6724c4b7cefb61a62a020b7120e4e163da025408d98"
+      },
+      {
+        "id": "crossplane-horizontal.png",
+        "file": "crossplane-horizontal.png",
+        "name": "crossplane",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/crossplane/horizontal/color/crossplane-horizontal-color.png",
+        "raw_sha": "9e77f83ef5c263abc489f8f2fc77cd4df16b42e45b74cf542eebfe5ee01febe6",
+        "pixels": "124f6e26bbf08936393a3e478b4bd4a381f7172074361d6ef501c7214e4afc2b"
+      },
+      {
+        "id": "containerd-horizontal.png",
+        "file": "containerd-horizontal.png",
+        "name": "containerd",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/containerd/horizontal/color/containerd-horizontal-color.png",
+        "raw_sha": "2709fc2397e97f42de3fc879810eb6ed1f21a3e89876f7f9d1048b5267cae9f6",
+        "pixels": "10b0344299d56feb9fb23fe56ebbf184bdf565582284292e1b9c41628f42d36f"
+      },
+      {
+        "id": "opentofu-horizontal.png",
+        "file": "opentofu-horizontal.png",
+        "name": "opentofu",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opentofu/horizontal/color/opentofu-horizontal-color.png",
+        "raw_sha": "cecafc43912e5912d6437b6127df33e9e3c2ce5eeb200616b87182999d4369fd",
+        "pixels": "5fa05624e6789478d2257e152fe150d834ebfaf194dd85d9405756f6a0863f35"
+      },
+      {
+        "id": "bpfman-horizontal.png",
+        "file": "bpfman-horizontal.png",
+        "name": "bpfman",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bpfman/horizontal/color/bpfman-horizontal-color.png",
+        "raw_sha": "8fad7625940d8d47145b527fd38121b0aff0d253eff35e6c34580b6cbf8368e4",
+        "pixels": "5397e6091d6623f64f8a0fa27d0e0ead7425b0dd1e08165b933d54665e204ddd"
+      },
+      {
+        "id": "interlink-horizontal.png",
+        "file": "interlink-horizontal.png",
+        "name": "interlink",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/interlink/horizontal/color/interlink-horizontal-color.png",
+        "raw_sha": "496521205788c2b68568678509252a5a18aa8f2ebde09da1ce971afe881809b0",
+        "pixels": "31ed34026b1bad58bfd1ef41b3a4edacc4024d7240fd5e9a504191f6621087e0"
+      },
+      {
+        "id": "spiffe-horizontal.png",
+        "file": "spiffe-horizontal.png",
+        "name": "spiffe",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spiffe/horizontal/color/spiffe-horizontal-color.png",
+        "raw_sha": "a38390916711d45f2f8bfc369c31eae5b7aade922d0dab9cc65a400147aa1003",
+        "pixels": "24e709c8a3390cfcf2d8eef01693fa6f60c2e2465eb646f3be5c923ea5570cf8"
+      },
+      {
+        "id": "schema-driven-configuration-horizontal.png",
+        "file": "schema-driven-configuration-horizontal.png",
+        "name": "schema-driven-configuration",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/schema-driven-configuration/horizontal/color/schema-driven-configuration-horizontal-color.png",
+        "raw_sha": "92851ad8bf32142ef12d2f35f967279108a0a22f72e902dc3d630f406de66b89",
+        "pixels": "ecd71a44555d0aeef9cc28a654c4baca7777058950aa9356d39cefcb6ad36cb5"
+      },
+      {
+        "id": "cdk8s-horizontal.png",
+        "file": "cdk8s-horizontal.png",
+        "name": "cdk8s",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cdk8s/horizontal/color/cdk8s-horizontal-color.png",
+        "raw_sha": "10c84a025cb73afd10daeef3f2e5895642c07b0cfbed45339ab972c8a43679d4",
+        "pixels": "a01ce87ddf6167e925efe91c50ab4b6cb0283ee94c93fdbe579630c6f7e1165c"
+      },
+      {
+        "id": "bfe-horizontal.png",
+        "file": "bfe-horizontal.png",
+        "name": "bfe",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bfe/horizontal/color/bfe-horizontal-color.png",
+        "raw_sha": "3a92ca52a3c9f07a211e589e83df19afa0162f34a7605f4949796233bdba7da9",
+        "pixels": "b98231e7f6df43789b7f3b6493aed57eeb8aea6a7cf1e343dadcf5445b55b9a9"
+      },
+      {
+        "id": "cloudevents-horizontal.png",
+        "file": "cloudevents-horizontal.png",
+        "name": "cloudevents",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cloudevents/horizontal/color/cloudevents-horizontal-color.png",
+        "raw_sha": "c340aa996f6ffa2cbeb9cd21a3ea391b7e0ca0f0e2c3c7fe0337209ff701630c",
+        "pixels": "34fdf185751853ff9a621fbbb952d8d97e44af09002eaccc2944dc5003f8b2d6"
+      },
+      {
+        "id": "chaosmesh-horizontal.png",
+        "file": "chaosmesh-horizontal.png",
+        "name": "chaosmesh",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/chaosmesh/horizontal/color/chaosmesh-horizontal-color.png",
+        "raw_sha": "139c5410c7ea52706365b34a5fde8dae7350cd667b1808b536593af330fb1ad8",
+        "pixels": "1b862336e9929ff3c660aa2645f8959609a76b2f39a05d2e4d889108b99f8a7d"
+      },
+      {
+        "id": "crio-horizontal.png",
+        "file": "crio-horizontal.png",
+        "name": "crio",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/crio/horizontal/color/crio-horizontal-color.png",
+        "raw_sha": "6b21fe9b1b24594fad6cf5b5be873b6bdacb0ae527052db9f9aca83b3fe61064",
+        "pixels": "4f8667e0fe881490d287661e91500db0869dce5e783a3f8583b321af018e950b"
+      },
+      {
+        "id": "kube-ovn-horizontal.png",
+        "file": "kube-ovn-horizontal.png",
+        "name": "kube-ovn",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kube-ovn/horizontal/color/kube-ovn-horizontal-color.png",
+        "raw_sha": "bf6964e0a1d0b701b76e58b077abd0ba05b9da376df39afa56761ad59ec03ae0",
+        "pixels": "b7812ca8fcccd2b2990c0f0662ada89de41508e6faa9a95adfc6e76016b6e9ad"
+      },
+      {
+        "id": "xregistry-horizontal.png",
+        "file": "xregistry-horizontal.png",
+        "name": "xregistry",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/xregistry/horizontal/color/xregistry-horizontal-color.png",
+        "raw_sha": "15f844417e45a42cdae366b94106ac018f84add93517f95c516d8c7b0d77c0cd",
+        "pixels": "794088e627e511ddc649eb8864c2b8878202dd34d312f8fb695c884e6f4d7127"
+      },
+      {
+        "id": "dalec-horizontal.png",
+        "file": "dalec-horizontal.png",
+        "name": "dalec",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/dalec/horizontal/color/dalec-horizontal-color.png",
+        "raw_sha": "7c2c4f8622d2be24f331715c87aacd910a7f384084885256bcf059bc4e3de824",
+        "pixels": "090526da4b007bd52e3f83d85bf3fbcf8e4e3ae68f70e6ae176f3ca386b67d8b"
+      },
+      {
+        "id": "etcd-horizontal.png",
+        "file": "etcd-horizontal.png",
+        "name": "etcd",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/etcd/horizontal/color/etcd-horizontal-color.png",
+        "raw_sha": "0a4b102f8ad390aee88bd3708a9c4b389377dfabe52ab751ea7bfd13b39149f8",
+        "pixels": "5bc9643777065be99053e5658103a8a7a80000406e66dbf967492ce35099a9ca"
+      },
+      {
+        "id": "istio-horizontal.png",
+        "file": "istio-horizontal.png",
+        "name": "istio",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/istio/horizontal/color/istio-horizontal-color.png",
+        "raw_sha": "83cea10275f58736c4b3d50a19a0bf375fb8f4eadedec39a0c4d129aae192242",
+        "pixels": "6271d534099bd12090902b0d7f349d9d34b5e70998eef99b5744db9c9ce3a9fa"
+      },
+      {
+        "id": "capsule-horizontal.png",
+        "file": "capsule-horizontal.png",
+        "name": "capsule",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/capsule/horizontal/color/capsule-horizontal-color.png",
+        "raw_sha": "12ba4f679c0c1305cb42a3676a4dc8694764cc5f29138b3c223b4e8e126bc21e",
+        "pixels": "5b2bf335d407995d69232aaa43fe7ef87bb0a5591b38320e79905829dee42bab"
+      },
+      {
+        "id": "confidential-containers-horizontal.png",
+        "file": "confidential-containers-horizontal.png",
+        "name": "confidential-containers",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/confidential-containers/horizontal/color/confidential-containers-horizontal-color.png",
+        "raw_sha": "e5e28354f9c272b4c7bfda5baa832a8cd5f3ef2d74c10962fa4b53d35bd214e0",
+        "pixels": "9417286dbe363271468bb93e167d75c3d8ee088229561962e504ab0bea8a8fcc"
+      },
+      {
+        "id": "podman-desktop-horizontal.png",
+        "file": "podman-desktop-horizontal.png",
+        "name": "podman-desktop",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/podman-desktop/horizontal/color/podman-desktop-horizontal-color.png",
+        "raw_sha": "b1c45dab61f7e0810adf5988fb3a8ba27f238c063bfc986e32fa096721285823",
+        "pixels": "ba4264298a2d3a92405d8ee2b1b803ea326972d5677c088f8400abc03877c57e"
+      },
+      {
+        "id": "spinkube-horizontal.png",
+        "file": "spinkube-horizontal.png",
+        "name": "spinkube",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spinkube/horizontal/color/spinkube-horizontal-color.png",
+        "raw_sha": "7669f09baba9ce0071bf2a5f84f7b42d746b544a9843611542f539dc14841437",
+        "pixels": "1b6f7c248a681a4b19fbf15b94a161ab11501d736f3d641d0ac34b35e7b35bbd"
+      },
+      {
+        "id": "ovn-kubernetes-horizontal.png",
+        "file": "ovn-kubernetes-horizontal.png",
+        "name": "ovn-kubernetes",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/ovn-kubernetes/horizontal/color/ovn-kubernetes-horizontal-color.png",
+        "raw_sha": "ef5d6f66bfa57e81a401ba67159d2303759444bc7cf81cdb4d157279aea37710",
+        "pixels": "069b5c611c8b524c1346f00bc3d18312e9b4430eb521bf011e733b8208bbab99"
+      },
+      {
+        "id": "operatorframework-horizontal.png",
+        "file": "operatorframework-horizontal.png",
+        "name": "operatorframework",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/operatorframework/horizontal/color/operatorframework-horizontal-color.png",
+        "raw_sha": "555e5befd411ba2126fcb9cb1cb9d91f7a3225fd296b013a37d22d2ed5cad26d",
+        "pixels": "6d1af4bb510c4200d8b33065a1e2b3cd72d242f348d2b2a2eca69e2336de1086"
+      },
+      {
+        "id": "opcr-horizontal.png",
+        "file": "opcr-horizontal.png",
+        "name": "opcr",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opcr/horizontal/color/opcr-horizontal-color.png",
+        "raw_sha": "9c94c82fc2b275aa286b565dd1497d17f21792782529c2bd8922f3afdf81fae6",
+        "pixels": "6db05361cdccad51c5e0d20eb14222cdb5d8d19c86301ce975899d8b8edbd607"
+      },
+      {
+        "id": "kudo-horizontal.png",
+        "file": "kudo-horizontal.png",
+        "name": "kudo",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kudo/horizontal/color/kudo-horizontal-color.png",
+        "raw_sha": "009d6ee24e69e84e941cda6eb87e782b7ca1992526fc7d2a8cd5e787cb3fcfa0",
+        "pixels": "721ea2b904e53d712fe496cad366ee3bda963511d1b5c962455412615a4af40d"
+      },
+      {
+        "id": "volcano-horizontal.png",
+        "file": "volcano-horizontal.png",
+        "name": "volcano",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/volcano/horizontal/color/volcano-horizontal-color.png",
+        "raw_sha": "6ba4d4907d3dc44c44eb7187ea8ca309d022295ff5999704e9da4307447cc3c1",
+        "pixels": "e8f523bb81d191e3a24f270feb10b1563d191346ddb96fb1a150c257a3f2c76e"
+      },
+      {
+        "id": "helm-stacked.png",
+        "file": "helm-stacked.png",
+        "name": "helm",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/helm/stacked/color/helm-stacked-color.png",
+        "raw_sha": "ee57b695313832a8ecc4f16ac398e4f47205def8507738b67c857f76643d4d00",
+        "pixels": "b850d2c7829c48e8d2824f7c6bebe8e17216d631da72455e5f0b4adadca412aa"
+      },
+      {
+        "id": "helm-icon.png",
+        "file": "helm-icon.png",
+        "name": "helm",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/helm/icon/color/helm-icon-color.png",
+        "raw_sha": "ee57b695313832a8ecc4f16ac398e4f47205def8507738b67c857f76643d4d00",
+        "pixels": "b850d2c7829c48e8d2824f7c6bebe8e17216d631da72455e5f0b4adadca412aa"
+      },
+      {
+        "id": "armada-stacked.png",
+        "file": "armada-stacked.png",
+        "name": "armada",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/armada/stacked/color/armada-stacked-color.png",
+        "raw_sha": "b14cb1dd0e229ec549d0e5679df7a5936799841ff255d4d5c0b178a4268c359e",
+        "pixels": "6de8e318dbc8658a6528d570cd2a412ea6ae964bd7fd33f68fdee081e8963f1b"
+      },
+      {
+        "id": "armada-icon.png",
+        "file": "armada-icon.png",
+        "name": "armada",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/armada/icon/color/armada-icon-color.png",
+        "raw_sha": "0969851658c1e9bb3a4638b1c21012d0f0f0a9c1369354420d7232fb84eb0d89",
+        "pixels": "bbc4159c0220f2e2800f436ab65dac2700dbf6367e0da2c77204ad6688c6d279"
+      },
+      {
+        "id": "longhorn-stacked.png",
+        "file": "longhorn-stacked.png",
+        "name": "longhorn",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/longhorn/stacked/color/longhorn-stacked-color.png",
+        "raw_sha": "6d96d603e042012cfbfadfbb21b3451e80794dd4e0db114dac4274e8c85aa510",
+        "pixels": "5db2b542186bc60a84068459b2b3273aa0ffebe99fd379df1ceea1f4ae4463ed"
+      },
+      {
+        "id": "longhorn-icon.png",
+        "file": "longhorn-icon.png",
+        "name": "longhorn",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/longhorn/icon/color/longhorn-icon-color.png",
+        "raw_sha": "e0f77c5d310ccc2e0d0c5e082946167550f4d8a7699f25ca3221d70447348d7d",
+        "pixels": "cd1c83e439f0d8e31248becfb7d263525d86e55d26a9c38143689f15a50714c6"
+      },
+      {
+        "id": "bootc-stacked.png",
+        "file": "bootc-stacked.png",
+        "name": "bootc",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bootc/stacked/color/bootc-stacked-color.png",
+        "raw_sha": "1beccc722c7e0ecbd29228ff0e508213665c11f1a214179b39621baf3200dea3",
+        "pixels": "62b706ff9285fb98013c01caaa862982d5fdeed4402f92a70e4fa3a2f9885e32"
+      },
+      {
+        "id": "bootc-icon.png",
+        "file": "bootc-icon.png",
+        "name": "bootc",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bootc/icon/color/bootc-icon-color.png",
+        "raw_sha": "77a17d1b978cace3e8dd8ceebb2791362858859719034a33a9e19e4ef2b1851e",
+        "pixels": "03af6c64e9783a511ff2d115eeb75f36ae8e4cc2bc73022f2eb80a31f8ef8a48"
+      },
+      {
+        "id": "kitops-stacked.png",
+        "file": "kitops-stacked.png",
+        "name": "kitops",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kitops/stacked/color/kitops-stacked-color.png",
+        "raw_sha": "a2a92c6b9a6f91252cbc316e8297719fe2cf2c1c5e5e0d796f615aa1258748bc",
+        "pixels": "cab8e73b3c04c5d203229e4a63b7c4ac5fdf9815dde011b2e2955244072276c5"
+      },
+      {
+        "id": "kitops-icon.png",
+        "file": "kitops-icon.png",
+        "name": "kitops",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kitops/icon/color/kitops-icon-color.png",
+        "raw_sha": "d8aad6710cf278dd76affa9545fd2d0e9e7922b5d176b0571b15e3eae7054dfb",
+        "pixels": "5d7b4012195e77724a6d2c97ecf6e967f7a861208c383c21b7de3386660d3bf0"
+      },
+      {
+        "id": "spire-stacked.png",
+        "file": "spire-stacked.png",
+        "name": "spire",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spire/stacked/color/spire-stacked-color.png",
+        "raw_sha": "474c1dc56d85f7f58c9523b1f13dd447380aee767650a85da6f2786ac0969e6d",
+        "pixels": "b42ac1e0442eaf38dbfc2b77fe6f3aae9423cfccafa5d5b3bbb9b99148dbe5e3"
+      },
+      {
+        "id": "spire-icon.png",
+        "file": "spire-icon.png",
+        "name": "spire",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spire/icon/color/spire-icon-color.png",
+        "raw_sha": "990935561a578475af57889e334b17de1b9e3fd935434a9449fc4f19f632fbf9",
+        "pixels": "3a5cbb6afefad0f77344b438fa138a016c881ed8b4888336994f65636a2264e2"
+      },
+      {
+        "id": "cozystack-stacked.png",
+        "file": "cozystack-stacked.png",
+        "name": "cozystack",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cozystack/stacked/color/cozystack-stacked-color.png",
+        "raw_sha": "161079906458c660a24f5b6dfe1980b56204cf40934ac3c0261d31851b3fb3a4",
+        "pixels": "8d008888c99e661f9c942e9cb7f5d1adf3959893f24e33adc9af47923fc6fe6f"
+      },
+      {
+        "id": "cozystack-icon.png",
+        "file": "cozystack-icon.png",
+        "name": "cozystack",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cozystack/icon/color/cozystack-icon-color.png",
+        "raw_sha": "3aef46bb41e0da12cb678aab7b9352d3f17252bb53f34597562bc5c416932312",
+        "pixels": "6050a9609dea50ce9301e5be061531ac1b023f69acd859b37c6ffbf93f12b86b"
+      },
+      {
+        "id": "apicurio-registry-stacked.png",
+        "file": "apicurio-registry-stacked.png",
+        "name": "apicurio-registry",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/apicurio-registry/stacked/color/apicurio-registry-stacked-color.png",
+        "raw_sha": "bcb965f31e1af790e7d38c0a19cf35373c8884d5ac98a220c10cb63c018e11e6",
+        "pixels": "4929123f7d8ac94176ca0b1a4c581d18edce4ebc208247523ecfcd5840d6843d"
+      },
+      {
+        "id": "apicurio-registry-icon.png",
+        "file": "apicurio-registry-icon.png",
+        "name": "apicurio-registry",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/apicurio-registry/icon/color/apicurio-registry-icon-color.png",
+        "raw_sha": "be155831b75fbfe3ea58b85a5f490ff46e0f6dd6d2e9d2b468380fcbe05062ef",
+        "pixels": "797fceab93a1b7df7ca9142a6e3b2988904ed6d17d1e1cce275d391204e49aa7"
+      },
+      {
+        "id": "submariner-stacked.png",
+        "file": "submariner-stacked.png",
+        "name": "submariner",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/submariner/stacked/color/submariner-stacked-color.png",
+        "raw_sha": "8c3944af4d587364312db78ecb157210bcdac66a0aca4768efc568cd94bb1d40",
+        "pixels": "e2c9e80d5e6fe20aac0b486a9bdb1635367bd24bb6b00c357ea69f5fedf8808c"
+      },
+      {
+        "id": "submariner-icon.png",
+        "file": "submariner-icon.png",
+        "name": "submariner",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/submariner/icon/color/submariner-icon-color.png",
+        "raw_sha": "085a4e9e322438011c586e3767d083d01876838e36e08c6ac81ae43748137b20",
+        "pixels": "6556b73e1da19d6a8756b328b33c9f390acaabff0980164039a5c336fea2c789"
+      },
+      {
+        "id": "strimzi-stacked.png",
+        "file": "strimzi-stacked.png",
+        "name": "strimzi",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/strimzi/stacked/color/strimzi-stacked-color.png",
+        "raw_sha": "ba60615e1396406bdd6c82a7a1454aaa38544d06b633a66061ecfaf4031947a9",
+        "pixels": "6d41ab7cd7e20c1e62f01ad8ca3fd79a61162a6936e401cd76ddba50618ac7f3"
+      },
+      {
+        "id": "strimzi-icon.png",
+        "file": "strimzi-icon.png",
+        "name": "strimzi",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/strimzi/icon/color/strimzi-icon-color.png",
+        "raw_sha": "3b7b4a260e94bbe53a81d365689f8da5c5785e773d044430d48909eac99080b7",
+        "pixels": "445ee2fb084a180f257187463b97059c93bbeb33aae877e3ab17567beca1486f"
+      },
+      {
+        "id": "crossplane-stacked.png",
+        "file": "crossplane-stacked.png",
+        "name": "crossplane",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/crossplane/stacked/color/crossplane-stacked-color.png",
+        "raw_sha": "362042e0b85edb1aa06b1b4fc8edb3b56c8a4ebf9ca93e1419af2544deeb3a65",
+        "pixels": "dfa7884ca9d3a8a258fcbb470c403e1561325dc4f20c72b82e6653ce146a97a5"
+      },
+      {
+        "id": "crossplane-icon.png",
+        "file": "crossplane-icon.png",
+        "name": "crossplane",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/crossplane/icon/color/crossplane-icon-color.png",
+        "raw_sha": "9e4f39f3a95bb0e80d8e76df591f9dc5e5563adef85d6165f4524a03dbc6e8f2",
+        "pixels": "29e097285e4455d479adf726e166b2817dae24d27c473f62af4dd2e06b2b7203"
+      },
+      {
+        "id": "containerd-stacked.png",
+        "file": "containerd-stacked.png",
+        "name": "containerd",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/containerd/stacked/color/containerd-stacked-color.png",
+        "raw_sha": "755aaada70b7f27212e627a476fd4512798e2b32d257de170691ad5a95ff0517",
+        "pixels": "1c2144fe2d024aead4d3412cb2ea192e8dd124c6ecf16d68346fda90e0d6ab97"
+      },
+      {
+        "id": "containerd-icon.png",
+        "file": "containerd-icon.png",
+        "name": "containerd",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/containerd/icon/color/containerd-icon-color.png",
+        "raw_sha": "f7a385ed671fb875851a5251cc0b6455230df41b78df2ed933e5d1615ea5f63e",
+        "pixels": "83e8bc1a8713d622799c86ac88299edcca18780f7c8c47eb552f869d8fe7f255"
+      },
+      {
+        "id": "opentofu-stacked.png",
+        "file": "opentofu-stacked.png",
+        "name": "opentofu",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opentofu/stacked/color/opentofu-stacked-color.png",
+        "raw_sha": "21394f193f5e571d170ad0f609ec427857c451006ea4fd767e624601e3b41930",
+        "pixels": "02a5442872492c5c2e05571ce8db7799f4a41d0fae70f0e349c4eb433fc9222d"
+      },
+      {
+        "id": "opentofu-icon.png",
+        "file": "opentofu-icon.png",
+        "name": "opentofu",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opentofu/icon/color/opentofu-icon-color.png",
+        "raw_sha": "4e49af238efde3cd964c99f250c163dfbf231b59626acd83dfd8f12bbc9658cb",
+        "pixels": "2f08161b3785fe54f5cb29e2a956e04c381edd3c2a02e2ef3264e024be80be53"
+      },
+      {
+        "id": "bpfman-stacked.png",
+        "file": "bpfman-stacked.png",
+        "name": "bpfman",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bpfman/stacked/color/bpfman-stacked-color.png",
+        "raw_sha": "c73c5ccb221a6a63f65cb1c40ac6c6e7e7be96c60313184a90ab6227d5caceff",
+        "pixels": "3e0e7954d5bfbb97ee02e59205206bc538bded3a51819d4c752c2dffa013aa8a"
+      },
+      {
+        "id": "bpfman-icon.png",
+        "file": "bpfman-icon.png",
+        "name": "bpfman",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bpfman/icon/color/bpfman-icon-color.png",
+        "raw_sha": "8ae4dab2b0ac24f195f522a049d143f52cd5e5e755770c08ac748d101f8d8ded",
+        "pixels": "4f0935638fe4ae97dd4fd59669cf02cd257ebba5a91e885781caeea1ffb80c28"
+      },
+      {
+        "id": "interlink-stacked.png",
+        "file": "interlink-stacked.png",
+        "name": "interlink",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/interlink/stacked/color/interlink-stacked-color.png",
+        "raw_sha": "dc7ce355a9630b28a3dd4eb5146055ab3f760ed93a118eb1c1b7649db0cea44b",
+        "pixels": "a8c031dafb5fb625726ab81f1bc1669297c0aeda9486c749a212f31e6cabb13c"
+      },
+      {
+        "id": "interlink-icon.png",
+        "file": "interlink-icon.png",
+        "name": "interlink",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/interlink/icon/color/interlink-icon-color.png",
+        "raw_sha": "e167365b0636fa3964e0461eba69574dc8a8ab266d5bbd49c3cd3e3a1aa87a90",
+        "pixels": "783b4c64ae202eb0d5652387f7895ed5e9e86b69df3669338998a700d4f24f7e"
+      },
+      {
+        "id": "spiffe-stacked.png",
+        "file": "spiffe-stacked.png",
+        "name": "spiffe",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spiffe/stacked/color/spiffe-stacked-color.png",
+        "raw_sha": "ee8f4e1372b0e064bf4b807ec87b6d5db3bf33a29aa4413a1a2a6943afbd6a63",
+        "pixels": "5c634c1348ba3185dfcf8bbf1f6ad72ee9ec6ea261da171b9df2b77092555519"
+      },
+      {
+        "id": "spiffe-icon.png",
+        "file": "spiffe-icon.png",
+        "name": "spiffe",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spiffe/icon/color/spiffe-icon-color.png",
+        "raw_sha": "da82fac17e414af161e1c983a98c75636f2ffffce552783a0b006c9c32046029",
+        "pixels": "7c03050e2dbcf094400ff9c5ca4fd2c160b3daf937007c25ce553301e0a72eb5"
+      },
+      {
+        "id": "schema-driven-configuration-stacked.png",
+        "file": "schema-driven-configuration-stacked.png",
+        "name": "schema-driven-configuration",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/schema-driven-configuration/stacked/color/schema-driven-configuration-stacked-color.png",
+        "raw_sha": "193cd5beac258cdc38682a5af8a6ea97616d6f52a490a33fa461c2f6cde14e1a",
+        "pixels": "84dce7ee1d0f9fbc5501750fc36805d3b6d22ba76382b251274b8dfc6d2c058a"
+      },
+      {
+        "id": "schema-driven-configuration-icon.png",
+        "file": "schema-driven-configuration-icon.png",
+        "name": "schema-driven-configuration",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/schema-driven-configuration/icon/color/schema-driven-configuration-icon-color.png",
+        "raw_sha": "d2dca24bee7b30de872d689003e88f1a6685b1f7594601fcea2c300bf8d9f573",
+        "pixels": "495fb1203ba00443ad1d6ab8c62326117f2361acf8321680ad13ee31659722c4"
+      },
+      {
+        "id": "cdk8s-stacked.png",
+        "file": "cdk8s-stacked.png",
+        "name": "cdk8s",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cdk8s/stacked/color/cdk8s-stacked-color.png",
+        "raw_sha": "9fca2134ebbb4451f1978a585a21e0ea9a326e372a5d14737fd020673f6d0c72",
+        "pixels": "f50a8af72656d54bd736d793924cebf31507d969f50a2dbf96c5e520fd05ed6d"
+      },
+      {
+        "id": "cdk8s-icon.png",
+        "file": "cdk8s-icon.png",
+        "name": "cdk8s",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cdk8s/icon/color/cdk8s-icon-color.png",
+        "raw_sha": "9a59eeb9c20160794a3982c3e7618abce55fb5e7f30e9da0bbf5771fc6bd11b8",
+        "pixels": "c256000649f3600da3b2266f2f83076a91e49f989d0b2b86494926b58800b433"
+      },
+      {
+        "id": "bfe-stacked.png",
+        "file": "bfe-stacked.png",
+        "name": "bfe",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bfe/stacked/color/bfe-stacked-color.png",
+        "raw_sha": "70d04f26f9f0b7e0a22674295a84cb63672b0476635fe8742270548af29868fd",
+        "pixels": "6a42dc0c6094a57a02e9ec2724ce3027c3bae7640f96d13f73e828b1cef0c79e"
+      },
+      {
+        "id": "bfe-icon.png",
+        "file": "bfe-icon.png",
+        "name": "bfe",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/bfe/icon/color/bfe-icon-color.png",
+        "raw_sha": "5eef5d34d1934cd3c831d233440a3aa1d533501f8e001caaabe5724f9be9998f",
+        "pixels": "42d724587b13161935891093c350618feb7c2cf8e4abddc368e1f3727ef272b0"
+      },
+      {
+        "id": "cloudevents-stacked.png",
+        "file": "cloudevents-stacked.png",
+        "name": "cloudevents",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cloudevents/stacked/color/cloudevents-stacked-color.png",
+        "raw_sha": "05d61e661ce7d27b5153920e3907f5204bb3f95022ac33c20319e15aed3e9055",
+        "pixels": "13a765909dc5ba1d9b321a5c078faeed596d8d83cf1835e12e1ba10f224a2e87"
+      },
+      {
+        "id": "cloudevents-icon.png",
+        "file": "cloudevents-icon.png",
+        "name": "cloudevents",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cloudevents/icon/color/cloudevents-icon-color.png",
+        "raw_sha": "070260c7f01361d6e6c6f173e345986868f7cfac71a75679f77a66ae10fa8a1c",
+        "pixels": "d14d228c241253e72e64b1b5d4b67f50f86563fc56a1cee1022dae1e76f64988"
+      },
+      {
+        "id": "chaosmesh-stacked.png",
+        "file": "chaosmesh-stacked.png",
+        "name": "chaosmesh",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/chaosmesh/stacked/color/chaosmesh-stacked-color.png",
+        "raw_sha": "695c564acdab2173dba5e6dbf48f32a4ffb6fdc1983fdd866ff4e5d30056aad1",
+        "pixels": "dfd50230d59009ca3213f73395d9e7229c6c7ef89a1c7f98d7a42dfa1ba9fc8b"
+      },
+      {
+        "id": "chaosmesh-icon.png",
+        "file": "chaosmesh-icon.png",
+        "name": "chaosmesh",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/chaosmesh/icon/color/chaosmesh-icon-color.png",
+        "raw_sha": "233dc458a4085ddb6fb377290fde0cf9e63e5cf5202699b0fcb3a40f51047ecc",
+        "pixels": "43651567bb66846cfb3d379a8fe7c3b70d251f99e35b2f473d5cc3834e30bb98"
+      },
+      {
+        "id": "crio-stacked.png",
+        "file": "crio-stacked.png",
+        "name": "crio",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/crio/stacked/color/crio-stacked-color.png",
+        "raw_sha": "9842f4655b0f470affb0954a47c7bd88f91bcabbc5fd172446c0297cdab5f788",
+        "pixels": "41431d74af5c59d64538892da2cb85219459ca1b15d3d8077db7cb0c11a028e5"
+      },
+      {
+        "id": "crio-icon.png",
+        "file": "crio-icon.png",
+        "name": "crio",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/crio/icon/color/crio-icon-color.png",
+        "raw_sha": "5989d14aceb5607ba871dd03f6ec54c2bcb642f474196da9e4a877c912e58822",
+        "pixels": "e36a7473e8eb4a039ecb9adf8ff2ec2c66a0100f0a3b574a5c7e785e49d7a508"
+      },
+      {
+        "id": "kube-ovn-stacked.png",
+        "file": "kube-ovn-stacked.png",
+        "name": "kube-ovn",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kube-ovn/stacked/color/kube-ovn-stacked-color.png",
+        "raw_sha": "4195c4405a04252b2dd4bc538743ab54efbdfd89b78483c17f4efc8f75acb1fd",
+        "pixels": "2f335401d94acf68cc692d9ae6cdbaf9df5e681c802e79b6f958456fef1802cd"
+      },
+      {
+        "id": "kube-ovn-icon.png",
+        "file": "kube-ovn-icon.png",
+        "name": "kube-ovn",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kube-ovn/icon/color/kube-ovn-icon-color.png",
+        "raw_sha": "727b599b8e7b147dd677c8c32dc199acc853e802d9e07ffa9cbf6b881d954043",
+        "pixels": "4d1a51b1d589e88d6f0a6e8a08cd7c9b92dcd19e5d3a853cbccbc9d425ccca87"
+      },
+      {
+        "id": "xregistry-stacked.png",
+        "file": "xregistry-stacked.png",
+        "name": "xregistry",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/xregistry/stacked/color/xregistry-stacked-color.png",
+        "raw_sha": "1c882b03f7a9b6f811d2c1ffae5d4c14c6065e30b35755a6192b1aa099e4dbaa",
+        "pixels": "1e061df72f5e266ecc957478d311241134f0438c090a02f2597a29e6ab4265f6"
+      },
+      {
+        "id": "xregistry-icon.png",
+        "file": "xregistry-icon.png",
+        "name": "xregistry",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/xregistry/icon/color/xregistry-icon-color.png",
+        "raw_sha": "f2c9f69198ad234e2cb7d44eddf8954161d3c7b2dc1a19b2f2595ed00f1b25cf",
+        "pixels": "1755f24825f8e3ceaf732a27bdb15c94f43235e0fa8e91cb73bf90d7f56c3c14"
+      },
+      {
+        "id": "dalec-stacked.png",
+        "file": "dalec-stacked.png",
+        "name": "dalec",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/dalec/stacked/color/dalec-stacked-color.png",
+        "raw_sha": "42c6e43cb28d595a4cf9c0a3796e0dbb1756e8a4f358cf46d290faf7d7fc2792",
+        "pixels": "7d2fe1368f639529a9186256450fe663293bfc444d6cd990e4888700c15c3baf"
+      },
+      {
+        "id": "dalec-icon.png",
+        "file": "dalec-icon.png",
+        "name": "dalec",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/dalec/icon/color/dalec-icon-color.png",
+        "raw_sha": "2e8fa945dbf758b4ba801f2838310267cf18c51a46e582719ac225d0fbbda9a8",
+        "pixels": "42ff2a98f437390cf126692a5ebcd58dd0d0ebe8c14e63024b51265eac966bdf"
+      },
+      {
+        "id": "etcd-stacked.png",
+        "file": "etcd-stacked.png",
+        "name": "etcd",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/etcd/stacked/color/etcd-stacked-color.png",
+        "raw_sha": "fbe9ec178f5d959e02bff84e959bcd55642f8b5c688138ec7797455dd8b4e24d",
+        "pixels": "106b0e7cc613122c04187c4a40f0edaede8b74f1cb8eb8f29e831e8e2463614b"
+      },
+      {
+        "id": "etcd-icon.png",
+        "file": "etcd-icon.png",
+        "name": "etcd",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/etcd/icon/color/etcd-icon-color.png",
+        "raw_sha": "49ae82763252cc8620aaffdd39134a95b3a18e32b8aeb6702e8de4de3ca7058d",
+        "pixels": "840de16d55e1c7aca0ddb8ea00e3193f714e7eee836e990389ad8eaca6e4e33c"
+      },
+      {
+        "id": "istio-stacked.png",
+        "file": "istio-stacked.png",
+        "name": "istio",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/istio/stacked/color/istio-stacked-color.png",
+        "raw_sha": "9d37cfb5606231e4c4d2f2da2a1dd41b669d08b8447be13f6252e87b05896d08",
+        "pixels": "7921df79cb8e530a8d5c990adc9327f540338b6f23a62c43a434fcf56c66419d"
+      },
+      {
+        "id": "istio-icon.png",
+        "file": "istio-icon.png",
+        "name": "istio",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/istio/icon/color/istio-icon-color.png",
+        "raw_sha": "e7a9c85d8fe899a9f62a1bc78bce75f788a471d21eb21eb7e12462b3c0b01500",
+        "pixels": "d8146c445a2b6ab4eb992694e77b2f5c7e577876c6eb978f41d77831d8bd8902"
+      },
+      {
+        "id": "capsule-stacked.png",
+        "file": "capsule-stacked.png",
+        "name": "capsule",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/capsule/stacked/color/capsule-stacked-color.png",
+        "raw_sha": "2ef6f1eb8818098b2bb87711de5119b37dbeb8f2b8529a15f87637cf5beab700",
+        "pixels": "f6b9382ceec6fb0895de7eb14317bbc3c15c7c0f71f201b40fae3a1af15f1157"
+      },
+      {
+        "id": "capsule-icon.png",
+        "file": "capsule-icon.png",
+        "name": "capsule",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/capsule/icon/color/capsule-icon-color.png",
+        "raw_sha": "c79aaf0441c30a2524ab28d040039f83ec671dc0de07e93adae607a721513f83",
+        "pixels": "31c15c7fc29fa31ec66f0e3ad952172e416a59cc3cd23ff69640223f29fe6fc9"
+      },
+      {
+        "id": "confidential-containers-stacked.png",
+        "file": "confidential-containers-stacked.png",
+        "name": "confidential-containers",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/confidential-containers/stacked/color/confidential-containers-stacked-color.png",
+        "raw_sha": "43be96ebda18689eae2446a70c70b0c97973d92f7b6277a0983f9a3d1aa0ec02",
+        "pixels": "0e8c6aa91d359ab76644c504460067f070ba8418dc9f97494b502d28f5bc3376"
+      },
+      {
+        "id": "confidential-containers-icon.png",
+        "file": "confidential-containers-icon.png",
+        "name": "confidential-containers",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/confidential-containers/icon/color/confidential-containers-icon-color.png",
+        "raw_sha": "bbd6180ec8ad250497a3c7bc53a412fe4c84d002e8bee19cb9c0ef068dc63588",
+        "pixels": "2f0ddda09a30afacb037886cbdb5fbf255d6d03d772b4a58ecd2a31379a488f6"
+      },
+      {
+        "id": "podman-desktop-stacked.png",
+        "file": "podman-desktop-stacked.png",
+        "name": "podman-desktop",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/podman-desktop/stacked/color/podman-desktop-stacked-color.png",
+        "raw_sha": "bffb96c762b96e87aea7e0900e28f78267a83c9e453f7bfe977558f6c5e6d335",
+        "pixels": "5f7bc3db24eaf0b6b40d407889cc7fc953965ca68859836f21786921b67a6b05"
+      },
+      {
+        "id": "podman-desktop-icon.png",
+        "file": "podman-desktop-icon.png",
+        "name": "podman-desktop",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/podman-desktop/icon/color/podman-desktop-icon-color.png",
+        "raw_sha": "da9bcbc2dc9be7adcdea272ec6e4f9484a64910121c75c9200ee0e522ade4319",
+        "pixels": "145c93a083ca9bb16381a47e992dad416fca78ae1a7df60380a9dd14be45cdc5"
+      },
+      {
+        "id": "spinkube-stacked.png",
+        "file": "spinkube-stacked.png",
+        "name": "spinkube",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spinkube/stacked/color/spinkube-stacked-color.png",
+        "raw_sha": "58dee0d628a654de7e3f93e6788dcc204b61ad9342e333b53761c62f0a1f073a",
+        "pixels": "ffcc0a414546cdce5e85c2b658be35bab22687517c30cabf80923cb0033ca7cb"
+      },
+      {
+        "id": "spinkube-icon.png",
+        "file": "spinkube-icon.png",
+        "name": "spinkube",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/spinkube/icon/color/spinkube-icon-color.png",
+        "raw_sha": "bfa1560477fff8c8c46c639c42535c870bc71685a87550729bb1e98eac5e0a6b",
+        "pixels": "82b71b699adc19c5843f0f5cee91c7622032a5372467d97cc69c06de0d91c824"
+      },
+      {
+        "id": "ovn-kubernetes-stacked.png",
+        "file": "ovn-kubernetes-stacked.png",
+        "name": "ovn-kubernetes",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/ovn-kubernetes/stacked/color/ovn-kubernetes-stacked-color.png",
+        "raw_sha": "c2b19e2b7f04f3272dc1f35fc71635a27a5d8524369adbc2292e0151d9ef81ca",
+        "pixels": "a8530d27cb5fc995182a47df9c0f2bd1f7d8116ba64ebfc58446a166f7736836"
+      },
+      {
+        "id": "ovn-kubernetes-icon.png",
+        "file": "ovn-kubernetes-icon.png",
+        "name": "ovn-kubernetes",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/ovn-kubernetes/icon/color/ovn-kubernetes-icon-color.png",
+        "raw_sha": "e60bbdb4f094eba7652dc073ebdd8845449742875db63aab08e74ccdac0203c2",
+        "pixels": "1c056af9893607aafca514ff848847e2312569ad0bb09fbe147aa45f28da329c"
+      },
+      {
+        "id": "operatorframework-stacked.png",
+        "file": "operatorframework-stacked.png",
+        "name": "operatorframework",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/operatorframework/stacked/color/operatorframework-stacked-color.png",
+        "raw_sha": "baadc9be353c4657d8dd2e8fc411ddb2bab42a4a742e33c838b7978045f48075",
+        "pixels": "4867615093cdc29a34667fb7eb45f5f49513c950feb1e058aa813a8acf73bc20"
+      },
+      {
+        "id": "operatorframework-icon.png",
+        "file": "operatorframework-icon.png",
+        "name": "operatorframework",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/operatorframework/icon/color/operatorframework-icon-color.png",
+        "raw_sha": "acef503d585fdc40da7d2220b327de53096aaf7e39db47d2af67ccb6710cf9e2",
+        "pixels": "3152ab8d2d69267cc4a224364e0554b320214e80ec92e9d70b2f65f27ca16c19"
+      },
+      {
+        "id": "opcr-stacked.png",
+        "file": "opcr-stacked.png",
+        "name": "opcr",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opcr/stacked/color/opcr-stacked-color.png",
+        "raw_sha": "405017b69cf961f507db39017777cf107d5e19c26182f6ab81c825dfed655f6e",
+        "pixels": "bcfb9f2b90187fed0824e19c82dcdfbc689c09b3c61f05c67c02f2cac9a82c12"
+      },
+      {
+        "id": "opcr-icon.png",
+        "file": "opcr-icon.png",
+        "name": "opcr",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opcr/icon/color/opcr-icon-color.png",
+        "raw_sha": "578908afef7fc1495c8f7f6b75b4c475a7b26e859b14f0cd64aedba1d43fdac0",
+        "pixels": "b9ddca3b2d87c07c93a9827d51280ef6791a8c7910caa6e56fb89bcec81c9325"
+      },
+      {
+        "id": "kudo-stacked.png",
+        "file": "kudo-stacked.png",
+        "name": "kudo",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kudo/stacked/color/kudo-stacked-color.png",
+        "raw_sha": "cf61d8058ad4752cefa051db3a5fd12660f495351f310d27111257c10e6b11b2",
+        "pixels": "81b033ef450a1bff6207131defa44291ee3ea045663f6bbc97efa4490117b0b8"
+      },
+      {
+        "id": "kudo-icon.png",
+        "file": "kudo-icon.png",
+        "name": "kudo",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kudo/icon/color/kudo-icon-color.png",
+        "raw_sha": "cf61d8058ad4752cefa051db3a5fd12660f495351f310d27111257c10e6b11b2",
+        "pixels": "81b033ef450a1bff6207131defa44291ee3ea045663f6bbc97efa4490117b0b8"
+      },
+      {
+        "id": "volcano-stacked.png",
+        "file": "volcano-stacked.png",
+        "name": "volcano",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/volcano/stacked/color/volcano-stacked-color.png",
+        "raw_sha": "0a7da5640dea5d96d38147051a0524325366274f24f87daed991a09490fd1c52",
+        "pixels": "7dc5504f616d0571afe321956695b77d92897ce5e55f8db4f3dc70c4b9a1588e"
+      },
+      {
+        "id": "volcano-icon.png",
+        "file": "volcano-icon.png",
+        "name": "volcano",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/volcano/icon/color/volcano-icon-color.png",
+        "raw_sha": "2768070e3a0dfad3a71876c222713ab4a9031a01add0eaedad9ad14c75657adb",
+        "pixels": "27faa243e4891dd38707a60132f9162445c0a5741744e61f5be0e289627edcfd"
+      },
+      {
+        "id": "score-stacked.png",
+        "file": "score-stacked.png",
+        "name": "score",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/score/stacked/color/score-stacked-color.png",
+        "raw_sha": "3d39947d5d4ebf67c191574716cec8620602506320087f1bfd836c336e5aa0ee",
+        "pixels": "f177d6be83524f5f3ead658c8cbb585ac039f840e276ad4370602503eeb7fa6e"
+      },
+      {
+        "id": "openchoreo-stacked.png",
+        "file": "openchoreo-stacked.png",
+        "name": "openchoreo",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/openchoreo/stacked/color/openchoreo-stacked-color.png",
+        "raw_sha": "06d6166c3bb3d766d4f8a362a26020ba98c9ac935f3a858e10f3b46e27d2cf89",
+        "pixels": "a062a1f2d5ceffb24870cf37baddccb33d3d6d406fdd980132e1b662cecacaeb"
+      },
+      {
+        "id": "flatcar-stacked.png",
+        "file": "flatcar-stacked.png",
+        "name": "flatcar",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/flatcar/stacked/color/flatcar-stacked-color.png",
+        "raw_sha": "cbb51999cd2fc4da1627f5c8b84e774f71c4b23dce9b71cfc6a74d5d3ec69de7",
+        "pixels": "033678c3115f84289f28150b823f1458cfb4fc73dc4c93e4feb56d3088174cc3"
+      },
+      {
+        "id": "grpc-stacked.png",
+        "file": "grpc-stacked.png",
+        "name": "grpc",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/grpc/stacked/color/grpc-stacked-color.png",
+        "raw_sha": "d02ab8821f34374c2f9191e2f434b9ba87ed2d8c529ff9ebd1c8f19cd8dd681f",
+        "pixels": "f55bc9fa5deac43e4f4e6e4b12ce60408370ce8922b19a17a77f6ab95ac08972"
+      },
+      {
+        "id": "knative-stacked.png",
+        "file": "knative-stacked.png",
+        "name": "knative",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/knative/stacked/color/knative-stacked-color.png",
+        "raw_sha": "d972d56937c67450b89be2ecbfeccde623b8159b78cefd41111aec46ddfe08fc",
+        "pixels": "aa6dcd4f0cde7de43f80a16508788c7493cf192459a0b46ee1eb0502b61bb8d8"
+      },
+      {
+        "id": "tokenetes-stacked.png",
+        "file": "tokenetes-stacked.png",
+        "name": "tokenetes",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tokenetes/stacked/color/tokenetes-stacked-color.png",
+        "raw_sha": "9a06b422327ee768da628d0601f248c022f357eb48bfa42e761c4d2003d5c930",
+        "pixels": "df4b8ba14e02d59374aef7e8e4a6705d8418912bbe8954a9350b2b90f8a3e6da"
+      },
+      {
+        "id": "carvel-stacked.png",
+        "file": "carvel-stacked.png",
+        "name": "carvel",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/carvel/stacked/color/carvel-stacked-color.png",
+        "raw_sha": "330aed0c07c03b66ffbaac1c93a72b11e27ff9ea1c42a8b0677f5cf262444236",
+        "pixels": "07bc89719967067e542ef5a1b821a854b9c720dd5ecee8e597e95e1096dcb505"
+      },
+      {
+        "id": "akri-stacked.png",
+        "file": "akri-stacked.png",
+        "name": "akri",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/akri/stacked/color/akri-stacked-color.png",
+        "raw_sha": "5ac4d24cf86a6a1e673d75b756d2dba2b19281261aa2fb4260b7d4bf68a7cc52",
+        "pixels": "3bffe2b697221fe74030d0e4acf6725222b8b9f5b648a27a9c9793b25b01b8f3"
+      }
+    ]
+  }
+}

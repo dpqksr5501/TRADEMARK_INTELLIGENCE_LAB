@@ -1,0 +1,76 @@
+{
+  "input": "six original geometric marks, 224x224; shifted or overlapping query variants",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "torch": "2.14.1+cpu",
+  "model_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "sha_version": "dinov2-small:ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1:fa83435de87e269c98bcd1a6d20763f248f6ceb8c795701e5858591aff82b766:rgb-white-exif-pad4-hf-center224-v2",
+  "region_experiment": {
+    "first_cpu_forward_including_load_ms": 4093.033,
+    "methods": {
+      "serial_crop": {
+        "n": 12,
+        "p50_ms": 111.052,
+        "p95_ms": 116.061,
+        "forwards_per_three_regions": 3,
+        "images_per_query": 3,
+        "region_queries": 36,
+        "unrepresented_queries": 0,
+        "origin_hit_at_1": 24,
+        "origin_hit_at_3": 36,
+        "small_region_hit_at_1": 10,
+        "small_region_queries": 12
+      },
+      "batch_crop": {
+        "n": 12,
+        "p50_ms": 102.082,
+        "p95_ms": 103.402,
+        "forwards_per_three_regions": 1,
+        "images_per_query": 3,
+        "region_queries": 36,
+        "unrepresented_queries": 0,
+        "origin_hit_at_1": 24,
+        "origin_hit_at_3": 36,
+        "small_region_hit_at_1": 10,
+        "small_region_queries": 12,
+        "max_abs_difference_vs_serial": 0.0
+      },
+      "shared_patch": {
+        "n": 12,
+        "p50_ms": 36.008,
+        "p95_ms": 41.098,
+        "forwards_per_three_regions": 1,
+        "images_per_query": 1,
+        "region_queries": 36,
+        "unrepresented_queries": 0,
+        "origin_hit_at_1": 35,
+        "origin_hit_at_3": 36,
+        "small_region_hit_at_1": 11,
+        "small_region_queries": 12
+      }
+    },
+    "connected_components": {
+      "n": 12,
+      "p50_ms": 2.357,
+      "p95_ms": 2.616,
+      "regions": 36,
+      "regions_iou_at_least_0_5": 25
+    }
+  },
+  "region_process_peak_mib_before_scale_test": 468.1,
+  "exact_synthetic_vectors": {
+    "10000": {
+      "n": 20,
+      "p50_ms": 0.113,
+      "p95_ms": 0.139,
+      "matrix_mib": 14.65
+    },
+    "100000": {
+      "n": 20,
+      "p50_ms": 1.815,
+      "p95_ms": 1.934,
+      "matrix_mib": 146.48
+    }
+  },
+  "whole_process_peak_mib": 761.2
+}

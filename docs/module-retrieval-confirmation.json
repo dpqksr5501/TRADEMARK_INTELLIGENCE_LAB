@@ -1,0 +1,6072 @@
+{
+  "korean": {
+    "summary": {
+      "unseen-korean": {
+        "queries": 36,
+        "same_pixels": 0,
+        "before": {
+          "top1": 0,
+          "top5": 0,
+          "score_ge_090": 0,
+          "correct_ge_090": 0
+        },
+        "whole": {
+          "top1": 6,
+          "top5": 20,
+          "score_ge_090": 13,
+          "correct_ge_090": 2
+        },
+        "selected": {
+          "top1": 30,
+          "top5": 36,
+          "score_ge_090": 36,
+          "correct_ge_090": 30
+        }
+      }
+    },
+    "gallery": [
+      {
+        "id": "ring-0-ref",
+        "key": "ring-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "1cafc5cc320893e5293ef0d766c4f2da0e89af36f9b4d275b89c6947ece9d857"
+      },
+      {
+        "id": "ring-1-ref",
+        "key": "ring-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "848ff37fb66c3826147fec4ce15c22e0610b999b84b63698aded0985013418a2"
+      },
+      {
+        "id": "ring-2-ref",
+        "key": "ring-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "80e9b62be31c53ea7f0131f83634cae5ea14db871ce17a296d5bcbbb4147224b"
+      },
+      {
+        "id": "ring-3-ref",
+        "key": "ring-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "163e38fa12c958cef4c53fee2ecd8c790bfeb08a0583dc9b8ec71f3e8d8387c4"
+      },
+      {
+        "id": "ring-4-ref",
+        "key": "ring-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "dbfc93c21860cf54d222926eeca65f34160527a30088000866b78873d6f8e0ec"
+      },
+      {
+        "id": "ring-5-ref",
+        "key": "ring-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "2596249549c2eb7820c2567caf287810b3c9e583d3bed3eed9627be02d9b70bb"
+      },
+      {
+        "id": "diamond-0-ref",
+        "key": "diamond-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "7c3294c0bd000573f7c806225d7b1e4433d6c5a57341a71cbc83b38452fdab49"
+      },
+      {
+        "id": "diamond-1-ref",
+        "key": "diamond-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "8a1205da9445a76db62145ea3c60da8a703db999b035c72d88cc4f2f4608f9ac"
+      },
+      {
+        "id": "diamond-2-ref",
+        "key": "diamond-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "1ec0442788b47e871ad91538f4938168336b666c837d3bddfadfd259520ee5b1"
+      },
+      {
+        "id": "diamond-3-ref",
+        "key": "diamond-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "1d3e1d5e9c8832ae2b78e441cd184ac1ce0c6f43ed73b2e5abed524e551123e2"
+      },
+      {
+        "id": "diamond-4-ref",
+        "key": "diamond-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "6dcaae49b9850b594d52b5023f88f1817fae3272c3ded8f137a38f5251e7d004"
+      },
+      {
+        "id": "diamond-5-ref",
+        "key": "diamond-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "a3679cc893c24670705bbecacf38b462111fb999ceaf4a0b0bca3a2a3eabb5ae"
+      },
+      {
+        "id": "triangle-0-ref",
+        "key": "triangle-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "07d5b416f2fba84b27ad1ce56b8114db6abb2559ab7be5c8f0b2c183908463cc"
+      },
+      {
+        "id": "triangle-1-ref",
+        "key": "triangle-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "d513f30a8be7b8233765414f104cc53774beb32ffd74ddb48efd1bf077842d48"
+      },
+      {
+        "id": "triangle-2-ref",
+        "key": "triangle-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "b49b1ca812a0faf7a5c5f2631093b8acd386b9f65323bf248dbc3c3800b19cd3"
+      },
+      {
+        "id": "triangle-3-ref",
+        "key": "triangle-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "ffb32fbe62cbf4a92820561e97fbffadf7bdba136b12ffbc3e3c6714f0dc4807"
+      },
+      {
+        "id": "triangle-4-ref",
+        "key": "triangle-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "b99b42ef0556e3c340bbfedc028341a148c462c8cb6e582d4716a1e74c981922"
+      },
+      {
+        "id": "triangle-5-ref",
+        "key": "triangle-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "e16584b75c6e088480fe8e62f45952502969d4cc19a093d6989ac64dce67d84b"
+      },
+      {
+        "id": "cross-0-ref",
+        "key": "cross-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "21cbb116d68c8ba9c2b4021f4e036b84ad9e7e1a3ad6c4089b44fb221c0ecb32"
+      },
+      {
+        "id": "cross-1-ref",
+        "key": "cross-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "0801a0a5812f3ec0cab792f0fa346889a1953ca60c0df54fb5983d8114c3f4b9"
+      },
+      {
+        "id": "cross-2-ref",
+        "key": "cross-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "d6fa0186b126094e6a5aff526674ae591738a27fe68340a70efcd98c9dec2471"
+      },
+      {
+        "id": "cross-3-ref",
+        "key": "cross-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "823d78d237d70f9aec4722bc26d7a390ced6cf3f74d9818bf14df9a916b57fce"
+      },
+      {
+        "id": "cross-4-ref",
+        "key": "cross-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "554e7c3439b9bcc484cf718a7b89adfa2d55f7c5f6c9564a68f8226775054949"
+      },
+      {
+        "id": "cross-5-ref",
+        "key": "cross-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "5a052584ba1fa0a715b6670758b760fa0791220a86a06b4d5a9d4c62e4933bc7"
+      },
+      {
+        "id": "bars-0-ref",
+        "key": "bars-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "86cc2daf82b8ade84618eff47de5c39179a97b1f6cc90368bfd88252a8d0b770"
+      },
+      {
+        "id": "bars-1-ref",
+        "key": "bars-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "292448fcfc268d96c3a5e442224932e39da3e58f63415dc0806faf1e48374671"
+      },
+      {
+        "id": "bars-2-ref",
+        "key": "bars-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "d5652558d1d563c47e0f4e081d39a353069e1822e9eb4754bd7ef682b7fddd1d"
+      },
+      {
+        "id": "bars-3-ref",
+        "key": "bars-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "8b9ededb3a3a7a3f7d624f5249c47ead1ec81e13c408c2c29b7766ea657611d9"
+      },
+      {
+        "id": "bars-4-ref",
+        "key": "bars-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "85ad907a024bf508e3e8a28c61ebd7e72f901330105ce825ee3366a3b3fd9f08"
+      },
+      {
+        "id": "bars-5-ref",
+        "key": "bars-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "7b0912cbd79e51d2d83e984d5b9f9fc8aa4809deb25a666e5633df69b780fbe2"
+      },
+      {
+        "id": "star-0-ref",
+        "key": "star-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "5e707200d7e5dff23897a7831963a94ff8d9ea3cbf6cdc799641c0d8833d5cd8"
+      },
+      {
+        "id": "star-1-ref",
+        "key": "star-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "73fc24be8a23938c2e987bb9fb5ddae622493c39730a19a8397a81d20af47f82"
+      },
+      {
+        "id": "star-2-ref",
+        "key": "star-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "8a521bd9d22c7eacf1b5f22cd6371adba035827c4263c38ff740a68dc8b4a659"
+      },
+      {
+        "id": "star-3-ref",
+        "key": "star-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "a630d27ef3241ddde509fe3bd4350853f8d7c91cac0a336ecbb1bfc07c938913"
+      },
+      {
+        "id": "star-4-ref",
+        "key": "star-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "552a17612e5b6e9d080ddee4a2434c48bc85b5c27314717bcd71f47152737af5"
+      },
+      {
+        "id": "star-5-ref",
+        "key": "star-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "gallery",
+        "pixels": "03a49efc9044cc2ee3a4e97bb27d409056f796a78beaaf5943ed727698be5412"
+      }
+    ],
+    "queries": [
+      {
+        "id": "ring-0-new",
+        "key": "ring-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "995bb3c836812225d6aa1454a1b498aed3b624b1fb729ef4c7010d101f88621e",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9995,
+            "box": [
+              8,
+              20,
+              100,
+              78
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "ring-5-ref",
+            "score": 0.75352
+          },
+          "whole": {
+            "rank": 5,
+            "top": "ring-4-ref",
+            "score": 0.9091
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ring-0-ref",
+            "score": 0.96082
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.7,
+        "selected_ms": 141.5
+      },
+      {
+        "id": "ring-1-new",
+        "key": "ring-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "84d7831171a5f12b0ec51e4785cec800c051541586a9001365b30bf818a00d6d",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              19,
+              100,
+              78
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "ring-5-ref",
+            "score": 0.75352
+          },
+          "whole": {
+            "rank": 4,
+            "top": "ring-4-ref",
+            "score": 0.91059
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ring-1-ref",
+            "score": 0.96326
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.8,
+        "selected_ms": 123.0
+      },
+      {
+        "id": "ring-2-new",
+        "key": "ring-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "f42c24338afdd1066c050b73d665c9dd25d437f3599f65c0e7d2e61eae73841a",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "누리",
+            "confidence": 0.9999,
+            "box": [
+              10,
+              18,
+              95,
+              77
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-2-ref",
+            "score": 0.73702
+          },
+          "whole": {
+            "rank": 3,
+            "top": "ring-4-ref",
+            "score": 0.91523
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ring-2-ref",
+            "score": 0.96687
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.8,
+        "selected_ms": 124.9
+      },
+      {
+        "id": "ring-3-new",
+        "key": "ring-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "ff3c08874d6b89f81e3c22620041c884a027a6782925885d3cf3897645b66376",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.7854,
+            "box": [
+              154,
+              16,
+              220,
+              86
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              19,
+              94,
+              77
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "ring-2-ref",
+            "score": 0.73702
+          },
+          "whole": {
+            "rank": 6,
+            "top": "ring-4-ref",
+            "score": 0.92318
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ring-3-ref",
+            "score": 0.96499
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.1,
+        "selected_ms": 123.2
+      },
+      {
+        "id": "ring-4-new",
+        "key": "ring-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "dbafbe8b5e6796cd6c1167704b49bc42449aebb0dc5bcb875f709f4949354eab",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9992,
+            "box": [
+              11,
+              20,
+              99,
+              77
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "ring-5-ref",
+            "score": 0.75352
+          },
+          "whole": {
+            "rank": 1,
+            "top": "ring-4-ref",
+            "score": 0.9137
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ring-4-ref",
+            "score": 0.97406
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.8,
+        "selected_ms": 125.6
+      },
+      {
+        "id": "ring-5-new",
+        "key": "ring-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "e73f9d1ae8593f2b9d27cf8aa703249cd6f71788bfa31d0ac5449b9316512b86",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              20,
+              99,
+              77
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-5-ref",
+            "score": 0.75352
+          },
+          "whole": {
+            "rank": 2,
+            "top": "ring-4-ref",
+            "score": 0.90883
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ring-5-ref",
+            "score": 0.96883
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 78.3,
+        "selected_ms": 129.4
+      },
+      {
+        "id": "diamond-0-new",
+        "key": "diamond-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "ea905b6751816856e19a9c188efa4a7ca0b76f127c24dda7c1101e2e8bd9cb89",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              9,
+              21,
+              99,
+              77
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "ring-5-ref",
+            "score": 0.76321
+          },
+          "whole": {
+            "rank": 11,
+            "top": "diamond-5-ref",
+            "score": 0.8744
+          },
+          "selected": {
+            "rank": 1,
+            "top": "diamond-0-ref",
+            "score": 0.94713
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.0,
+        "selected_ms": 126.0
+      },
+      {
+        "id": "diamond-1-new",
+        "key": "diamond-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "aed360d4e346c376399f64470d7b0305f3173a762be6828601dfc21f211ccce2",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "나람",
+            "confidence": 0.9998,
+            "box": [
+              10,
+              21,
+              99,
+              78
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "ring-5-ref",
+            "score": 0.76321
+          },
+          "whole": {
+            "rank": 6,
+            "top": "diamond-5-ref",
+            "score": 0.87736
+          },
+          "selected": {
+            "rank": 1,
+            "top": "diamond-1-ref",
+            "score": 0.95285
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 120.9
+      },
+      {
+        "id": "diamond-2-new",
+        "key": "diamond-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "8125b528511b83d9c9b235b2c2dbbddf298b4af0eba9328b455339bca4314fa9",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              22,
+              93,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-2-ref",
+            "score": 0.75639
+          },
+          "whole": {
+            "rank": 5,
+            "top": "diamond-5-ref",
+            "score": 0.87813
+          },
+          "selected": {
+            "rank": 1,
+            "top": "diamond-2-ref",
+            "score": 0.95293
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.1,
+        "selected_ms": 121.6
+      },
+      {
+        "id": "diamond-3-new",
+        "key": "diamond-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "4e8d1166bc077484d35779b01ee519051f4306338d12df247a2aa018d5904896",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              22,
+              94,
+              78
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "ring-2-ref",
+            "score": 0.75639
+          },
+          "whole": {
+            "rank": 10,
+            "top": "diamond-5-ref",
+            "score": 0.91043
+          },
+          "selected": {
+            "rank": 1,
+            "top": "diamond-3-ref",
+            "score": 0.95869
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 64.1,
+        "selected_ms": 123.6
+      },
+      {
+        "id": "diamond-4-new",
+        "key": "diamond-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "417d6bc5c7f07fdafce5b0e9f82b2306612161919bdef44966f6895d1024a0fd",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9997,
+            "box": [
+              12,
+              23,
+              98,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "ring-5-ref",
+            "score": 0.76321
+          },
+          "whole": {
+            "rank": 2,
+            "top": "diamond-5-ref",
+            "score": 0.88445
+          },
+          "selected": {
+            "rank": 1,
+            "top": "diamond-4-ref",
+            "score": 0.9642
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.5,
+        "selected_ms": 156.7
+      },
+      {
+        "id": "diamond-5-new",
+        "key": "diamond-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "cc63379bd230962f9891c198eda7576b5906f7a30cba9613a86e4f53f039eb17",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              21,
+              99,
+              78
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-5-ref",
+            "score": 0.76321
+          },
+          "whole": {
+            "rank": 1,
+            "top": "diamond-5-ref",
+            "score": 0.87171
+          },
+          "selected": {
+            "rank": 1,
+            "top": "diamond-5-ref",
+            "score": 0.9615
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 129.2
+      },
+      {
+        "id": "triangle-0-new",
+        "key": "triangle-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "ef07889b50ecfc6e98a00fc4d4153a5b480221f7ffd150ad4d4f991fdc049a4a",
+        "words": [
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "ring-5-ref",
+            "score": 0.74564
+          },
+          "whole": {
+            "rank": 25,
+            "top": "star-5-ref",
+            "score": 0.87402
+          },
+          "selected": {
+            "rank": 5,
+            "top": "star-0-ref",
+            "score": 0.9451
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.1,
+        "selected_ms": 94.3
+      },
+      {
+        "id": "triangle-1-new",
+        "key": "triangle-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "9d4ea5164f77819cb8e0df141efc4cc7c245467c8f40e94c416bd4959a34cea9",
+        "words": [
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "ring-5-ref",
+            "score": 0.74564
+          },
+          "whole": {
+            "rank": 19,
+            "top": "star-4-ref",
+            "score": 0.87803
+          },
+          "selected": {
+            "rank": 3,
+            "top": "star-1-ref",
+            "score": 0.95177
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.8,
+        "selected_ms": 94.4
+      },
+      {
+        "id": "triangle-2-new",
+        "key": "triangle-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "505d1f80dc623766dee8ca0901cc8ef1d3ec43873fc3b8b9c6502b179e1528bf",
+        "words": [
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              10,
+              20,
+              94,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-2-ref",
+            "score": 0.77263
+          },
+          "whole": {
+            "rank": 15,
+            "top": "star-5-ref",
+            "score": 0.87387
+          },
+          "selected": {
+            "rank": 3,
+            "top": "star-2-ref",
+            "score": 0.95683
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.2,
+        "selected_ms": 95.5
+      },
+      {
+        "id": "triangle-3-new",
+        "key": "triangle-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "b1dc578dc7af66f57069cedd7305757f9f5b4b4bab12347a2476d82de8dec77d",
+        "words": [
+          {
+            "text": "우리",
+            "confidence": 0.9999,
+            "box": [
+              12,
+              22,
+              93,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "ring-2-ref",
+            "score": 0.77263
+          },
+          "whole": {
+            "rank": 21,
+            "top": "star-5-ref",
+            "score": 0.89648
+          },
+          "selected": {
+            "rank": 3,
+            "top": "diamond-3-ref",
+            "score": 0.95561
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.4,
+        "selected_ms": 100.9
+      },
+      {
+        "id": "triangle-4-new",
+        "key": "triangle-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "aa830989585d7bd685aad7ee6d18af7be3e27c26a9825f40c40189fd4d482368",
+        "words": [
+          {
+            "text": "보람",
+            "confidence": 0.9998,
+            "box": [
+              12,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "ring-5-ref",
+            "score": 0.74564
+          },
+          "whole": {
+            "rank": 7,
+            "top": "star-4-ref",
+            "score": 0.88058
+          },
+          "selected": {
+            "rank": 3,
+            "top": "star-4-ref",
+            "score": 0.96416
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 71.0,
+        "selected_ms": 102.4
+      },
+      {
+        "id": "triangle-5-new",
+        "key": "triangle-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "30037d3110b4b36f7e07647951c4f406a303a23d81f07c47b9316a85365f82a2",
+        "words": [
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              20,
+              99,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-5-ref",
+            "score": 0.74564
+          },
+          "whole": {
+            "rank": 8,
+            "top": "star-5-ref",
+            "score": 0.87228
+          },
+          "selected": {
+            "rank": 5,
+            "top": "star-5-ref",
+            "score": 0.96167
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.7,
+        "selected_ms": 97.2
+      },
+      {
+        "id": "cross-0-new",
+        "key": "cross-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "df8a56d426637cbb1e66d828faf18202c4701315507e486e5f21ba483ada8936",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              23,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "ring-5-ref",
+            "score": 0.77473
+          },
+          "whole": {
+            "rank": 5,
+            "top": "cross-5-ref",
+            "score": 0.85163
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cross-0-ref",
+            "score": 0.94248
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 126.5
+      },
+      {
+        "id": "cross-1-new",
+        "key": "cross-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "36408a09f9fe8063a3321c72e7407d5505e05706415d5e11113e891a25971a42",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              21,
+              99,
+              75
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "ring-5-ref",
+            "score": 0.77473
+          },
+          "whole": {
+            "rank": 4,
+            "top": "cross-4-ref",
+            "score": 0.83215
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cross-1-ref",
+            "score": 0.94207
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.9,
+        "selected_ms": 123.3
+      },
+      {
+        "id": "cross-2-new",
+        "key": "cross-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "f4fb0f99d2876021939a1a2b89239eb55b5595b2057218014b30c58359ada343",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              21,
+              93,
+              73
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-2-ref",
+            "score": 0.78289
+          },
+          "whole": {
+            "rank": 3,
+            "top": "cross-5-ref",
+            "score": 0.84542
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cross-2-ref",
+            "score": 0.94708
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.5,
+        "selected_ms": 125.6
+      },
+      {
+        "id": "cross-3-new",
+        "key": "cross-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "56dee51d4a63b536b49b48126c1c21a5430dfb8d1c7cb796f40b24eafa980ed8",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8582,
+            "box": [
+              153,
+              17,
+              221,
+              83
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              22,
+              93,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "ring-2-ref",
+            "score": 0.78289
+          },
+          "whole": {
+            "rank": 8,
+            "top": "cross-5-ref",
+            "score": 0.87624
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cross-3-ref",
+            "score": 0.94917
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 61.7,
+        "selected_ms": 123.2
+      },
+      {
+        "id": "cross-4-new",
+        "key": "cross-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "4c9ff052ffa7996efebb29a4f2e6897c5eab86ffbc130de8192e80c3f4fd2556",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9998,
+            "box": [
+              12,
+              23,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "ring-5-ref",
+            "score": 0.77473
+          },
+          "whole": {
+            "rank": 1,
+            "top": "cross-4-ref",
+            "score": 0.83317
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cross-4-ref",
+            "score": 0.94993
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.1,
+        "selected_ms": 122.4
+      },
+      {
+        "id": "cross-5-new",
+        "key": "cross-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "a4f5a8e741e00de38092368d4599c1d11d9bdc5ee0a87d7313f2f8dd2527cb15",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              21,
+              99,
+              75
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-5-ref",
+            "score": 0.77473
+          },
+          "whole": {
+            "rank": 1,
+            "top": "cross-5-ref",
+            "score": 0.84527
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cross-5-ref",
+            "score": 0.95357
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.0,
+        "selected_ms": 124.3
+      },
+      {
+        "id": "bars-0-new",
+        "key": "bars-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "e95066962809b036f03a6b179baec5b0f766cb343369f17c8be36914e984145b",
+        "words": [
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 18,
+            "top": "ring-5-ref",
+            "score": 0.74893
+          },
+          "whole": {
+            "rank": 10,
+            "top": "bars-5-ref",
+            "score": 0.86693
+          },
+          "selected": {
+            "rank": 1,
+            "top": "bars-0-ref",
+            "score": 0.9434
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 59.9,
+        "selected_ms": 95.8
+      },
+      {
+        "id": "bars-1-new",
+        "key": "bars-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "c1193b74765f2f6d1884ca060860635b2add25bd8059c5cff6bcbbc07f1d5c7b",
+        "words": [
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              12,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "ring-5-ref",
+            "score": 0.74893
+          },
+          "whole": {
+            "rank": 9,
+            "top": "bars-5-ref",
+            "score": 0.8621
+          },
+          "selected": {
+            "rank": 1,
+            "top": "bars-1-ref",
+            "score": 0.94549
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.3,
+        "selected_ms": 107.9
+      },
+      {
+        "id": "bars-2-new",
+        "key": "bars-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "5ce5e69c67685e4687560c144482b816ca57f6fe0e6893f75abe178e2c199c8e",
+        "words": [
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              19,
+              94,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-2-ref",
+            "score": 0.76694
+          },
+          "whole": {
+            "rank": 11,
+            "top": "bars-5-ref",
+            "score": 0.85982
+          },
+          "selected": {
+            "rank": 1,
+            "top": "bars-2-ref",
+            "score": 0.94155
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 65.5,
+        "selected_ms": 98.1
+      },
+      {
+        "id": "bars-3-new",
+        "key": "bars-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "c837cd3831b00b22ee0f837781cdfcbac0d65cee8bcd4404fdb47d38a6d91298",
+        "words": [
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              20,
+              93,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "ring-2-ref",
+            "score": 0.76694
+          },
+          "whole": {
+            "rank": 13,
+            "top": "bars-5-ref",
+            "score": 0.89614
+          },
+          "selected": {
+            "rank": 1,
+            "top": "bars-3-ref",
+            "score": 0.95297
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 60.7,
+        "selected_ms": 104.5
+      },
+      {
+        "id": "bars-4-new",
+        "key": "bars-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "fe4a5ca574b038f3d640c3619655048dc7c45416c922682470d30241072c9c1e",
+        "words": [
+          {
+            "text": "보람",
+            "confidence": 0.9996,
+            "box": [
+              12,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "ring-5-ref",
+            "score": 0.74893
+          },
+          "whole": {
+            "rank": 2,
+            "top": "bars-5-ref",
+            "score": 0.8659
+          },
+          "selected": {
+            "rank": 1,
+            "top": "bars-4-ref",
+            "score": 0.95575
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.3,
+        "selected_ms": 100.7
+      },
+      {
+        "id": "bars-5-new",
+        "key": "bars-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "61f01ea106702d21bd8a4d9683736e1ebda2dbe09acada3485d728ae11be3a98",
+        "words": [
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-5-ref",
+            "score": 0.74893
+          },
+          "whole": {
+            "rank": 1,
+            "top": "bars-5-ref",
+            "score": 0.86388
+          },
+          "selected": {
+            "rank": 1,
+            "top": "bars-5-ref",
+            "score": 0.95916
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 66.5,
+        "selected_ms": 106.4
+      },
+      {
+        "id": "star-0-new",
+        "key": "star-0",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "b3971e1692ee7dc7d6b6f025f9456f4e2fc524797c0353885e0686f758864a65",
+        "words": [
+          {
+            "text": "×",
+            "confidence": 0.448,
+            "box": [
+              156,
+              16,
+              216,
+              85
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "ring-5-ref",
+            "score": 0.77941
+          },
+          "whole": {
+            "rank": 5,
+            "top": "star-5-ref",
+            "score": 0.92408
+          },
+          "selected": {
+            "rank": 1,
+            "top": "star-0-ref",
+            "score": 0.9659
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 63.0,
+        "selected_ms": 144.2
+      },
+      {
+        "id": "star-1-new",
+        "key": "star-1",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "c2822dd5595f49ea59d8a4b6c3618af8d56b9d61e975cc2c902d261fc6250618",
+        "words": [
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              10,
+              20,
+              99,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "ring-5-ref",
+            "score": 0.77941
+          },
+          "whole": {
+            "rank": 4,
+            "top": "star-5-ref",
+            "score": 0.9178
+          },
+          "selected": {
+            "rank": 1,
+            "top": "star-1-ref",
+            "score": 0.96786
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 64.6,
+        "selected_ms": 94.5
+      },
+      {
+        "id": "star-2-new",
+        "key": "star-2",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "fd3cd980d4dff3f831edf30b73e24fad64152c669503d7e0b6ec9d61c7a7c89a",
+        "words": [
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              20,
+              94,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-2-ref",
+            "score": 0.80421
+          },
+          "whole": {
+            "rank": 3,
+            "top": "star-5-ref",
+            "score": 0.92616
+          },
+          "selected": {
+            "rank": 1,
+            "top": "star-2-ref",
+            "score": 0.97218
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.6,
+        "selected_ms": 100.3
+      },
+      {
+        "id": "star-3-new",
+        "key": "star-3",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "a2e253e6db158cce9e11d4394aadffd88625d14de2a5ddb4332b7d035cc8fc19",
+        "words": [
+          {
+            "text": "×",
+            "confidence": 0.3302,
+            "box": [
+              155,
+              15,
+              219,
+              87
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              22,
+              93,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "ring-2-ref",
+            "score": 0.80421
+          },
+          "whole": {
+            "rank": 6,
+            "top": "star-5-ref",
+            "score": 0.93828
+          },
+          "selected": {
+            "rank": 1,
+            "top": "star-3-ref",
+            "score": 0.97203
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 71.6,
+        "selected_ms": 142.5
+      },
+      {
+        "id": "star-4-new",
+        "key": "star-4",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "a00d278e8b46e4b5a09e14eecadfa8004066dbfbb3c08aa947d545b4d2581621",
+        "words": [
+          {
+            "text": "×",
+            "confidence": 0.4018,
+            "box": [
+              157,
+              17,
+              215,
+              84
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9998,
+            "box": [
+              12,
+              23,
+              98,
+              74
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "ring-5-ref",
+            "score": 0.77941
+          },
+          "whole": {
+            "rank": 2,
+            "top": "star-5-ref",
+            "score": 0.91863
+          },
+          "selected": {
+            "rank": 1,
+            "top": "star-4-ref",
+            "score": 0.97459
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.4,
+        "selected_ms": 134.5
+      },
+      {
+        "id": "star-5-new",
+        "key": "star-5",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "role": "query",
+        "pixels": "6bf5204650333885a937b9d2f95c452a89b7ae204c08de7f920f4bddf72446f2",
+        "words": [
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              10,
+              21,
+              99,
+              76
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 6,
+            "top": "ring-5-ref",
+            "score": 0.77941
+          },
+          "whole": {
+            "rank": 1,
+            "top": "star-5-ref",
+            "score": 0.91962
+          },
+          "selected": {
+            "rank": 1,
+            "top": "star-5-ref",
+            "score": 0.97588
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 62.0,
+        "selected_ms": 102.0
+      }
+    ]
+  },
+  "cncf": {
+    "summary": {
+      "stacked": {
+        "queries": 36,
+        "same_pixels": 1,
+        "before": {
+          "top1": 9,
+          "top5": 15,
+          "score_ge_090": 2,
+          "correct_ge_090": 2
+        },
+        "whole": {
+          "top1": 21,
+          "top5": 34,
+          "score_ge_090": 5,
+          "correct_ge_090": 5
+        },
+        "selected": {
+          "top1": 34,
+          "top5": 36,
+          "score_ge_090": 29,
+          "correct_ge_090": 29
+        }
+      },
+      "icon": {
+        "queries": 36,
+        "same_pixels": 1,
+        "before": {
+          "top1": 9,
+          "top5": 12,
+          "score_ge_090": 1,
+          "correct_ge_090": 1
+        },
+        "whole": {
+          "top1": 15,
+          "top5": 27,
+          "score_ge_090": 2,
+          "correct_ge_090": 2
+        },
+        "selected": {
+          "top1": 15,
+          "top5": 27,
+          "score_ge_090": 3,
+          "correct_ge_090": 3
+        }
+      },
+      "absent": {
+        "queries": 8,
+        "score_ge_090": 0
+      }
+    },
+    "gallery": [
+      {
+        "id": "karmada-horizontal.png",
+        "file": "karmada-horizontal.png",
+        "name": "karmada",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/karmada/horizontal/color/karmada-horizontal-color.png",
+        "raw_sha": "9421f05bb8cc718126c4fbec77550f4205df53f667a602898e5fb68dc9454936",
+        "pixels": "1626064a0cbfb8f422c20637faead2f94e1e06dc010f7be8425349db2766403f"
+      },
+      {
+        "id": "dex-horizontal.png",
+        "file": "dex-horizontal.png",
+        "name": "dex",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/dex/horizontal/color/dex-horizontal-color.png",
+        "raw_sha": "fcce9cfabf13b10fa4d6087b4e6361ae5ccc075e5c6c81988761d0aa0e8b8339",
+        "pixels": "66baeda27dd7cb862f04bb3c764ec0850f135918fe6d694e1fcf64651c561fba"
+      },
+      {
+        "id": "aerakimesh-horizontal.png",
+        "file": "aerakimesh-horizontal.png",
+        "name": "aerakimesh",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/aerakimesh/horizontal/color/aerakimesh-horizontal-color.png",
+        "raw_sha": "f65c2f266adf05ead780f4aae92c84ddf2caf0d5ca0511f3a77db32d7297911e",
+        "pixels": "d001ced2e37c26e92572391cecf500f8bdeaf2f336b31ee94dfd88e80c1cdebd"
+      },
+      {
+        "id": "kube-burner-horizontal.png",
+        "file": "kube-burner-horizontal.png",
+        "name": "kube-burner",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kube-burner/horizontal/color/kube-burner-horizontal-color.png",
+        "raw_sha": "d6fb7df644dfd843dc173a4d913f23b550f8b3c2e388f25117712c5bea7fcfb1",
+        "pixels": "5904d7277f5a293bcc9c4a8706c0e33a250330cf40d1a7a20fd407afb9c2e5eb"
+      },
+      {
+        "id": "kubeslice-horizontal.png",
+        "file": "kubeslice-horizontal.png",
+        "name": "kubeslice",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeslice/horizontal/color/kubeslice-horizontal-color.png",
+        "raw_sha": "97ec7c52de7a259926d70290f5127fc9a117fe789d5294e5a9b57b2be540378c",
+        "pixels": "cc6ee7248533d76acc7a4e0f2ce26577a7a9c90f06eaaf7e485bb1774cf4752f"
+      },
+      {
+        "id": "fluid-horizontal.png",
+        "file": "fluid-horizontal.png",
+        "name": "fluid",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/fluid/horizontal/color/fluid-horizontal-color.png",
+        "raw_sha": "32f9088ac97c14859081b77d20d06b82f78c7fe36a232aa84de368b87df53efc",
+        "pixels": "ed616780e5d0bf8ded617d232bfc6d8614481a8b2aa725ca1976f18932f9b19f"
+      },
+      {
+        "id": "cartography-horizontal.png",
+        "file": "cartography-horizontal.png",
+        "name": "cartography",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cartography/horizontal/color/cartography-horizontal-color.png",
+        "raw_sha": "c3651dbba17c08cac3bb43363f42f6c4c02a6f6e9f026a716a8414d67e92e104",
+        "pixels": "07e546b8d039d9db57d8768f77087143f8d2fc0c077c49a4b60b8ec652411ec9"
+      },
+      {
+        "id": "werf-horizontal.png",
+        "file": "werf-horizontal.png",
+        "name": "werf",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/werf/horizontal/color/werf-horizontal-color.png",
+        "raw_sha": "091dd33ed473561f5ab979c5cc1408e476845bfb8afdfba98c710a510b7a0fd4",
+        "pixels": "ae4858bd27f3296dee2c3f72678dfa2f1fde90d09ef3b7c3e0352eb390a83682"
+      },
+      {
+        "id": "kubearmor-horizontal.png",
+        "file": "kubearmor-horizontal.png",
+        "name": "kubearmor",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubearmor/horizontal/color/kubearmor-horizontal-color.png",
+        "raw_sha": "ebccb0ffe9bb104697f0d44e0a5fe2f65d0f2a8842c5fda3787ca89122f64bfd",
+        "pixels": "85977508b33387c35c45b075cd1cc6d8e616f5ad466f4eb3ebc223da47feb190"
+      },
+      {
+        "id": "radius-horizontal.png",
+        "file": "radius-horizontal.png",
+        "name": "radius",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/radius/horizontal/color/radius-horizontal-color.png",
+        "raw_sha": "81145b585fce4c42424df4244e7d36612734107da77e6b1d81d4ec76b3d45971",
+        "pixels": "51288772e924d47fa15c4ec57129f8878cc30a65ef85b87f31fb1a164fafacd7"
+      },
+      {
+        "id": "keycloak-horizontal.png",
+        "file": "keycloak-horizontal.png",
+        "name": "keycloak",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/keycloak/horizontal/color/keycloak-horizontal-color.png",
+        "raw_sha": "bba0f0b40d8961658c18f4c6c6f63d25fa663dad80633d7bc5992bfc87bf7817",
+        "pixels": "d98189d45b91a1acc9d935c0a76e2aa05a9629d6239b7a86ee3da688549b2782"
+      },
+      {
+        "id": "buildpacks-horizontal.png",
+        "file": "buildpacks-horizontal.png",
+        "name": "buildpacks",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/buildpacks/horizontal/color/buildpacks-horizontal-color.png",
+        "raw_sha": "673a2b9ff6f549862ef68c8a17bb1b74a26f9d017e9143df5800da62ece14a3a",
+        "pixels": "9ea662362ed2cc69faff323d2c89ee5cec128888dc2a8004722fc8bc5dca105b"
+      },
+      {
+        "id": "falco-horizontal.png",
+        "file": "falco-horizontal.png",
+        "name": "falco",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/falco/horizontal/color/falco-horizontal-color.png",
+        "raw_sha": "b9ffd4c6bd5dd747b83b5ef1c787a2c80ebb05f8e391de06795cd96f17d1496a",
+        "pixels": "f318382fd3d03fa3f22368f5558819e919805a17369ad2c9c9e125e23ad2157a"
+      },
+      {
+        "id": "cedar-horizontal.png",
+        "file": "cedar-horizontal.png",
+        "name": "cedar",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cedar/horizontal/color/cedar-horizontal-color.png",
+        "raw_sha": "9c6ab48bdfd4ea8b6bdcfbc94d60496f60cd7c3435500b578c91c49467ea2ff6",
+        "pixels": "454aa45944dadceca6f85c9ee9d0addb92335b57cc877ab89e0646e8c11686f7"
+      },
+      {
+        "id": "tikv-horizontal.png",
+        "file": "tikv-horizontal.png",
+        "name": "tikv",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tikv/horizontal/color/tikv-horizontal-color.png",
+        "raw_sha": "d55d61505cb68377856e032f5ea7a05431c948928c3366064a11dda7dd257d60",
+        "pixels": "4d2e2b097bb7fd8c3bbbaa77cea0b070648a0ab77e73a8cae747448040616b9d"
+      },
+      {
+        "id": "kairos-horizontal.png",
+        "file": "kairos-horizontal.png",
+        "name": "kairos",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kairos/horizontal/color/kairos-horizontal-color.png",
+        "raw_sha": "55b414eec27a46deee0cc1a83f772cf5e8dc258f1f9110a27bbffdca6e97a520",
+        "pixels": "f5a438892218c0799c51b7dc40d4286800641671d3512ad6aede678131a8c08f"
+      },
+      {
+        "id": "sermant-horizontal.png",
+        "file": "sermant-horizontal.png",
+        "name": "sermant",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/sermant/horizontal/color/sermant-horizontal-color.png",
+        "raw_sha": "3a75e6b257c21209f2ee449dd5598c4f20e8e3a88ea7a0ddaaba44dc3a1c5f34",
+        "pixels": "64f37b065145add57f56ecf9bcb7fc25746dab585c36821972733bf638e05d00"
+      },
+      {
+        "id": "kuadrant-horizontal.png",
+        "file": "kuadrant-horizontal.png",
+        "name": "kuadrant",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kuadrant/horizontal/color/kuadrant-horizontal-color.png",
+        "raw_sha": "af531088154e561182d41fff9e7cddcb6055a76842ab9c3799374a10b0ea6045",
+        "pixels": "23573cf63e0e63731fc9f35edf6f954b07ea1509c659428cea1a09be623179b8"
+      },
+      {
+        "id": "telepresence-horizontal.png",
+        "file": "telepresence-horizontal.png",
+        "name": "telepresence",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/telepresence/horizontal/color/telepresence-horizontal-color.png",
+        "raw_sha": "4ea5b389c6ae69ee86bf63b4df4b514882960b1dbf875ad403ccbf7b0b69cf28",
+        "pixels": "167603b91f6d57994868acd7383513bdac7bab043b9b5332b7265dea8d96a20c"
+      },
+      {
+        "id": "krkn-horizontal.png",
+        "file": "krkn-horizontal.png",
+        "name": "krkn",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/krkn/horizontal/color/krkn-horizontal-color.png",
+        "raw_sha": "569c3137628642d18cbb75daaca58d17ca8ad89d088e2c0d11ff903f4adbbb8a",
+        "pixels": "07327cd44f23482755dd34d637859ddc5972dfe5c03219b12393eede1c413e5a"
+      },
+      {
+        "id": "schemahero-horizontal.png",
+        "file": "schemahero-horizontal.png",
+        "name": "schemahero",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/schemahero/horizontal/color/schemahero-horizontal-color.png",
+        "raw_sha": "2bb270e09338fc0a9b19e21afadc70f49e1157c4f0ab7882fc18b39f4d4e8426",
+        "pixels": "c96675dadfc022e751769360d4ba4c0a201e914630ecb3b7712d80fbc2910fe3"
+      },
+      {
+        "id": "jaeger-horizontal.png",
+        "file": "jaeger-horizontal.png",
+        "name": "jaeger",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/jaeger/horizontal/color/jaeger-horizontal-color.png",
+        "raw_sha": "62b5d60be85939c379079d83cb38e6efe640b8cbc081b1376ed212630a659300",
+        "pixels": "9e92e76972806faf6aa66607de2b58a8965c6b2cc1bbaa0599bb0669957430b7"
+      },
+      {
+        "id": "litmus-horizontal.png",
+        "file": "litmus-horizontal.png",
+        "name": "litmus",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/litmus/horizontal/color/litmus-horizontal-color.png",
+        "raw_sha": "2f36e308868ef0400249cc431de219624a3ba1ee6035091b6f8a2b5864c24405",
+        "pixels": "4a297ad933d6bb397c5aba5c66ba7d967c1cb90fc2dc1f9df6eef955f45b94bd"
+      },
+      {
+        "id": "koordinator-horizontal.png",
+        "file": "koordinator-horizontal.png",
+        "name": "koordinator",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/koordinator/horizontal/color/koordinator-horizontal-color.png",
+        "raw_sha": "9a55e835e04068d52f427e645c82a78fe931cdd65207393ff4b61bb34a31ab3e",
+        "pixels": "f55e6b2a55774b09778290818cce5621514c8e59392759f27af7eea4f054a36d"
+      },
+      {
+        "id": "tuf-horizontal.png",
+        "file": "tuf-horizontal.png",
+        "name": "tuf",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tuf/horizontal/color/tuf-horizontal-color.png",
+        "raw_sha": "37ec45e206505966299b5843abbf049c2bb81c1ae806bd466ef8ec776ea9e54e",
+        "pixels": "ee6b0ab268694f6918343496d05679ab94060f0121736b410a745351ccc3c521"
+      },
+      {
+        "id": "virtualkubelet-horizontal.png",
+        "file": "virtualkubelet-horizontal.png",
+        "name": "virtualkubelet",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/virtualkubelet/horizontal/color/virtualkubelet-horizontal-color.png",
+        "raw_sha": "9847cd3f927883850bb4531b488c8afec3e53b711873fa90e5c42d349acb6b6d",
+        "pixels": "f79c2b93f3611e268410bd4af9163c4ac0cf755c7f1c7fc1c28db6fbf751efac"
+      },
+      {
+        "id": "prometheus-horizontal.png",
+        "file": "prometheus-horizontal.png",
+        "name": "prometheus",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/prometheus/horizontal/color/prometheus-horizontal-color.png",
+        "raw_sha": "32b9ac968fb5a88487e8e82c1cac8b2bc9938dfb6f9c7ebcb42a50083f888e84",
+        "pixels": "a0dfb2b22048f2cfcbce32239febdbad082bf49ac8ec14249968689478abf642"
+      },
+      {
+        "id": "emissary-ingress-horizontal.png",
+        "file": "emissary-ingress-horizontal.png",
+        "name": "emissary-ingress",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/emissary-ingress/horizontal/color/emissary-ingress-horizontal-color.png",
+        "raw_sha": "55413e7ddcca3d70cd3282289bf168d133d10f559ed00b74ba7012edbff51e76",
+        "pixels": "7a25ebd0697dcd0aa425a54753f8ea3bbb7bc2db579ae387bbf6f93c92561a6a"
+      },
+      {
+        "id": "pixie-horizontal.png",
+        "file": "pixie-horizontal.png",
+        "name": "pixie",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/pixie/horizontal/color/pixie-horizontal-color.png",
+        "raw_sha": "8eeac8a2b898b7c142adb62154a1ced02b01da4a0ca008f0eda174aeec5c3251",
+        "pixels": "f0a89a621ae244c7fc6efe344ccf2dc861f3b1469b91592f5c287b29495675c7"
+      },
+      {
+        "id": "konveyor-horizontal.png",
+        "file": "konveyor-horizontal.png",
+        "name": "konveyor",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/konveyor/horizontal/color/konveyor-horizontal-color.png",
+        "raw_sha": "4593e3b61b2f6057ca018a1217e2dfccca3b67b997b960d8836d081468f47e86",
+        "pixels": "578b525d25fcca4d8c166214360373c1508a564f0f4710e2570060e6de4c64c3"
+      },
+      {
+        "id": "kyverno-horizontal.png",
+        "file": "kyverno-horizontal.png",
+        "name": "kyverno",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kyverno/horizontal/color/kyverno-horizontal-color.png",
+        "raw_sha": "291de944e4c3bb159bddc46247ed9fdf75330d6cd0a8785a912464f6c8475db8",
+        "pixels": "ec7dbe4442aabaeb0ed01d18ce68ddd6c4a5f6adaf4a97549b6739f163088d96"
+      },
+      {
+        "id": "kubeflow-pipelines-horizontal.png",
+        "file": "kubeflow-pipelines-horizontal.png",
+        "name": "kubeflow-pipelines",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeflow-pipelines/horizontal/color/kubeflow-pipelines-horizontal-color.png",
+        "raw_sha": "c183611e57691a28b8ff3a2394a96cc5c004cf6f0f6d583e8e5db7b882ed6d50",
+        "pixels": "c32ff0f4e8f995e4fd7fa686b505a844e533837878439b1825839785682c4fdc"
+      },
+      {
+        "id": "opengitops-horizontal.png",
+        "file": "opengitops-horizontal.png",
+        "name": "opengitops",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opengitops/horizontal/color/opengitops-horizontal-color.png",
+        "raw_sha": "37bb61163299e223163dc5bdac0fdd131654d3917f4d351494c9688a8ef6a2c8",
+        "pixels": "bb88fbb0a56d91974f85e4bfc57299e846530629161f3a5cbf1366392974502b"
+      },
+      {
+        "id": "backstage-horizontal.png",
+        "file": "backstage-horizontal.png",
+        "name": "backstage",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/backstage/horizontal/color/backstage-horizontal-color.png",
+        "raw_sha": "0fa52376ee099d7ae855e6d1a2113aeaad2b80cc86dd6b483d849363adab3240",
+        "pixels": "2403b4395732a4ded96b4748b78094964d6eaaf6b5f36fb0637b46754c3d2821"
+      },
+      {
+        "id": "ratify-horizontal.png",
+        "file": "ratify-horizontal.png",
+        "name": "ratify",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/ratify/horizontal/color/ratify-horizontal-color.png",
+        "raw_sha": "667d5cd3ced4577ea1591446a4da2d46a7493c9bd7b1885498c455250230e7d5",
+        "pixels": "698ffeb952b8320e99da3c51877f925c9f2c646fb7d860ab39be95ecdfe7549d"
+      },
+      {
+        "id": "llm-d-horizontal.png",
+        "file": "llm-d-horizontal.png",
+        "name": "llm-d",
+        "role": "gallery",
+        "variant": "horizontal",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/llm-d/horizontal/color/llm-d-horizontal-color.png",
+        "raw_sha": "360665a8096eb7fdca5999adbbdf0f0fb1923f2361abd3d3337d89c4daea55ac",
+        "pixels": "a93e32be237bfe2060e330a8898534e9e2d299c23783a2630b81903f4b415ed1"
+      }
+    ],
+    "queries": [
+      {
+        "id": "karmada-stacked.png",
+        "file": "karmada-stacked.png",
+        "name": "karmada",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/karmada/stacked/color/karmada-stacked-color.png",
+        "raw_sha": "77323096d2694ea0f95c9f1a1c89e50d49e32c18f07bc498d2db746a355c5e80",
+        "pixels": "b2f6ed61ec656ce6f979bd7d9ffed9536c631faf47b73f13717976bf4d79cc87",
+        "words": [
+          {
+            "text": "KARMADA",
+            "confidence": 0.9965,
+            "box": [
+              4,
+              371,
+              444,
+              438
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 20,
+            "top": "dex-horizontal.png",
+            "score": 0.64443
+          },
+          "whole": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.73122
+          },
+          "selected": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.91871
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.2,
+        "selected_ms": 136.6
+      },
+      {
+        "id": "karmada-icon.png",
+        "file": "karmada-icon.png",
+        "name": "karmada",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/karmada/icon/color/karmada-icon-color.png",
+        "raw_sha": "e3b93fb76abe776060dead437fbd5f12cab9cafda18102d2c6995762b64654e6",
+        "pixels": "7698d6fe924a3c9f5711f7dc168db0b3f5274554d944f49450129f9b19745908",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 31,
+            "top": "dex-horizontal.png",
+            "score": 0.46349
+          },
+          "whole": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.61937
+          },
+          "selected": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.61937
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 95.9
+      },
+      {
+        "id": "dex-stacked.png",
+        "file": "dex-stacked.png",
+        "name": "dex",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/dex/stacked/color/dex-stacked-color.png",
+        "raw_sha": "0c11c7be1b0ca39629f6a9553acf41665f21ad2d8a4f2ed42f7136ec66fb68b2",
+        "pixels": "918fb4a8f753b290776728b20d879b344abdbe4233a11ac8685220b733f19ae1",
+        "words": [
+          {
+            "text": "dex",
+            "confidence": 0.9408,
+            "box": [
+              0,
+              389,
+              527,
+              640
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.86331
+          },
+          "whole": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.87423
+          },
+          "selected": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.95706
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.4,
+        "selected_ms": 152.5
+      },
+      {
+        "id": "dex-icon.png",
+        "file": "dex-icon.png",
+        "name": "dex",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/dex/icon/color/dex-icon-color.png",
+        "raw_sha": "10a5863af5d87a61f683d38a41c743ff42590518b15a9be7c472250a44d5fbb8",
+        "pixels": "cb0b55eb6deb5d63439851e14dad798c7648e1d06b127e534430339d8eac8d5f",
+        "words": [
+          {
+            "text": "Q",
+            "confidence": 0.5533,
+            "box": [
+              114,
+              80,
+              429,
+              404
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.57373
+          },
+          "whole": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.61087
+          },
+          "selected": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.61087
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.2,
+        "selected_ms": 129.1
+      },
+      {
+        "id": "aerakimesh-stacked.png",
+        "file": "aerakimesh-stacked.png",
+        "name": "aerakimesh",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/aerakimesh/stacked/color/aerakimesh-stacked-color.png",
+        "raw_sha": "7aa7885282a73589bd90dfe0ef305d1c200040ecd5104d213cdd50b048fe0f72",
+        "pixels": "062b01f1272b496fc97a2135897174c2922ca2e678cb20a2b0f9793477f2b57a",
+        "words": [
+          {
+            "text": "Aeraki",
+            "confidence": 0.9993,
+            "box": [
+              8,
+              283,
+              348,
+              375
+            ]
+          },
+          {
+            "text": "Mesh",
+            "confidence": 0.9991,
+            "box": [
+              398,
+              284,
+              633,
+              375
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 9,
+            "top": "sermant-horizontal.png",
+            "score": 0.71822
+          },
+          "whole": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.8906
+          },
+          "selected": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.948
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 60.3,
+        "selected_ms": 165.1
+      },
+      {
+        "id": "aerakimesh-icon.png",
+        "file": "aerakimesh-icon.png",
+        "name": "aerakimesh",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/aerakimesh/icon/color/aerakimesh-icon-color.png",
+        "raw_sha": "247b8180668929610282c6dd2799ba0ef4f095fd9737f421db9f13f4dc51fe00",
+        "pixels": "e51216a66cd9c3efdcbdaee4c6d6c32afb0d4e467448ec3ce8dda79f766b85a9",
+        "words": [
+          {
+            "text": "¶",
+            "confidence": 0.2694,
+            "box": [
+              296,
+              504,
+              321,
+              525
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "pixie-horizontal.png",
+            "score": 0.67431
+          },
+          "whole": {
+            "rank": 12,
+            "top": "cedar-horizontal.png",
+            "score": 0.61847
+          },
+          "selected": {
+            "rank": 12,
+            "top": "cedar-horizontal.png",
+            "score": 0.61847
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.5,
+        "selected_ms": 161.6
+      },
+      {
+        "id": "kube-burner-stacked.png",
+        "file": "kube-burner-stacked.png",
+        "name": "kube-burner",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kube-burner/stacked/color/kube-burner-stacked-color.png",
+        "raw_sha": "f317fbd62f566dddb9421894c07ba37c7002bafc250891dbfa7436e53d264019",
+        "pixels": "ba5e0d7c531cf098dcc4840f38f75b04ba72929b5d565ac61cdb5abb57e9b0fe",
+        "words": [
+          {
+            "text": "6",
+            "confidence": 0.2563,
+            "box": [
+              107,
+              0,
+              542,
+              417
+            ]
+          },
+          {
+            "text": "kube-burner",
+            "confidence": 0.9991,
+            "box": [
+              21,
+              433,
+              630,
+              529
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 21,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.77631
+          },
+          "whole": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.83283
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.94294
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.9,
+        "selected_ms": 188.7
+      },
+      {
+        "id": "kube-burner-icon.png",
+        "file": "kube-burner-icon.png",
+        "name": "kube-burner",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kube-burner/icon/color/kube-burner-icon-color.png",
+        "raw_sha": "c4f5b420a1d81fe581a124769d7b87ddacd9cb573ffcf1ede5b89514a814134b",
+        "pixels": "9393143e5c0ebb53fbfddfb7b4675864f667e80a71de6f50a63c1bed1b36bbf2",
+        "words": [
+          {
+            "text": "A",
+            "confidence": 0.2344,
+            "box": [
+              0,
+              0,
+              640,
+              627
+            ]
+          },
+          {
+            "text": "√",
+            "confidence": 0.6443,
+            "box": [
+              434,
+              444,
+              443,
+              453
+            ]
+          },
+          {
+            "text": "—",
+            "confidence": 0.1865,
+            "box": [
+              253,
+              466,
+              270,
+              473
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.69476
+          },
+          "whole": {
+            "rank": 4,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.71236
+          },
+          "selected": {
+            "rank": 4,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.71236
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.7,
+        "selected_ms": 212.8
+      },
+      {
+        "id": "kubeslice-stacked.png",
+        "file": "kubeslice-stacked.png",
+        "name": "kubeslice",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeslice/stacked/color/kubeslice-stacked-color.png",
+        "raw_sha": "24b36d202b5f1b12aa010e7a554f2f7438f521679b652b1b8f16a794213551b6",
+        "pixels": "2aeab6c241f34f3627e4754e1d00d39904f2eced95d78d4fd1cc3fe332117bf2",
+        "words": [
+          {
+            "text": "KubeSlice",
+            "confidence": 0.9936,
+            "box": [
+              6,
+              223,
+              453,
+              308
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 10,
+            "top": "kairos-horizontal.png",
+            "score": 0.81319
+          },
+          "whole": {
+            "rank": 3,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.84697
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.95198
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 124.4
+      },
+      {
+        "id": "kubeslice-icon.png",
+        "file": "kubeslice-icon.png",
+        "name": "kubeslice",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeslice/icon/color/kubeslice-icon-color.png",
+        "raw_sha": "70c67ca597913d7609eea3331deab9c9520efc5bef17ee163ae20de11150da25",
+        "pixels": "cb57f8f5df63ee5b10f7f5ee4185c6c5da582dc9e16de562d273cd815214fd7b",
+        "words": [
+          {
+            "text": "Y",
+            "confidence": 0.3819,
+            "box": [
+              42,
+              0,
+              377,
+              311
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 13,
+            "top": "pixie-horizontal.png",
+            "score": 0.66247
+          },
+          "whole": {
+            "rank": 6,
+            "top": "kairos-horizontal.png",
+            "score": 0.57031
+          },
+          "selected": {
+            "rank": 6,
+            "top": "kairos-horizontal.png",
+            "score": 0.57031
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.4,
+        "selected_ms": 124.4
+      },
+      {
+        "id": "fluid-stacked.png",
+        "file": "fluid-stacked.png",
+        "name": "fluid",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/fluid/stacked/color/fluid-stacked-color.png",
+        "raw_sha": "55f9b24dfb76e48062d55c6577bf389224f8c067862ca36628e8730654d51a8f",
+        "pixels": "73b623b90180a80ccc98d16522ed9297f5ff91a615f4b977712a7a01a7a363f4",
+        "words": [
+          {
+            "text": "0",
+            "confidence": 0.9964,
+            "box": [
+              158,
+              78,
+              193,
+              140
+            ]
+          },
+          {
+            "text": "1",
+            "confidence": 0.9978,
+            "box": [
+              174,
+              141,
+              190,
+              158
+            ]
+          },
+          {
+            "text": "FlUid",
+            "confidence": 0.8443,
+            "box": [
+              0,
+              180,
+              402,
+              358
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.83965
+          },
+          "whole": {
+            "rank": 2,
+            "top": "dex-horizontal.png",
+            "score": 0.80454
+          },
+          "selected": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.91668
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 61.2,
+        "selected_ms": 173.4
+      },
+      {
+        "id": "fluid-icon.png",
+        "file": "fluid-icon.png",
+        "name": "fluid",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/fluid/icon/color/fluid-icon-color.png",
+        "raw_sha": "7b7fd548a91e3d006207243729f9d29e932b20251d372f780b95ec6d28cfb01d",
+        "pixels": "cf113457e70192def4e313067977237c42e62868c7c83b609f91803b485a5eb3",
+        "words": [
+          {
+            "text": "L0",
+            "confidence": 0.1764,
+            "box": [
+              116,
+              94,
+              128,
+              106
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.68745
+          },
+          "whole": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.78179
+          },
+          "selected": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.78179
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.3,
+        "selected_ms": 115.5
+      },
+      {
+        "id": "cartography-stacked.png",
+        "file": "cartography-stacked.png",
+        "name": "cartography",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cartography/stacked/color/cartography-stacked-color.png",
+        "raw_sha": "08b8e47d36f88a194b8e5ec55c0d2a2bd98ff9a9f84f46bdd653709de32ea885",
+        "pixels": "2d18e21167c3674c3e9665a9f5049c5aad173fa632dd9e17217ebcf3f81120af",
+        "words": [
+          {
+            "text": "9",
+            "confidence": 0.7849,
+            "box": [
+              45,
+              0,
+              603,
+              507
+            ]
+          },
+          {
+            "text": "Cartography",
+            "confidence": 0.9996,
+            "box": [
+              37,
+              485,
+              599,
+              623
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "dex-horizontal.png",
+            "score": 0.6799
+          },
+          "whole": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.80023
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.94001
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 175.4
+      },
+      {
+        "id": "cartography-icon.png",
+        "file": "cartography-icon.png",
+        "name": "cartography",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cartography/icon/color/cartography-icon-color.png",
+        "raw_sha": "0b9af4df826dc843002a95c50a1af695fc2a4a286de507d89fcff17b16ec22aa",
+        "pixels": "5fedf16d38c6ffbfe566678b6ebda318b38504978e4f245f18cccd03bc214c19",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "tikv-horizontal.png",
+            "score": 0.55023
+          },
+          "whole": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.60501
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.60501
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.6,
+        "selected_ms": 85.6
+      },
+      {
+        "id": "werf-stacked.png",
+        "file": "werf-stacked.png",
+        "name": "werf",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/werf/stacked/color/werf-stacked-color.png",
+        "raw_sha": "d838203c2761ff55a620f134c69f30fe96042a495fa30cc73015b01ead9aa015",
+        "pixels": "4a0c555a1fae129f3b362d86322f87abed31049c78a80d534ce8b79a46dd4781",
+        "words": [
+          {
+            "text": "Werf",
+            "confidence": 0.9221,
+            "box": [
+              0,
+              477,
+              418,
+              640
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.71947
+          },
+          "whole": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.84667
+          },
+          "selected": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.94564
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 140.3
+      },
+      {
+        "id": "werf-icon.png",
+        "file": "werf-icon.png",
+        "name": "werf",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/werf/icon/color/werf-icon-color.png",
+        "raw_sha": "6a37ca4bdf1e7c3e49c98c5e43cac465bc49d6eb2e15b17658e8b254b8fca67f",
+        "pixels": "e0730778eb9d59c2f6ead083e9663b45ab0a76ba3568e5289cab714d1e63c28a",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.66633
+          },
+          "whole": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.69544
+          },
+          "selected": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.69544
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.3,
+        "selected_ms": 126.1
+      },
+      {
+        "id": "kubearmor-stacked.png",
+        "file": "kubearmor-stacked.png",
+        "name": "kubearmor",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubearmor/stacked/color/kubearmor-stacked-color.png",
+        "raw_sha": "a19777cc7bbf6dd5273b7c87ced7dde9211c3909fd48b2d366f19daf714a3bd9",
+        "pixels": "de28783c1c238811a80b83873eeb1e5a3831fb1e5a08443bb9fdd3e67e87491c",
+        "words": [
+          {
+            "text": "7",
+            "confidence": 0.4945,
+            "box": [
+              306,
+              54,
+              342,
+              88
+            ]
+          },
+          {
+            "text": "kubearmor",
+            "confidence": 0.9974,
+            "box": [
+              15,
+              239,
+              631,
+              341
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.83873
+          },
+          "whole": {
+            "rank": 2,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.8993
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.96568
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.6,
+        "selected_ms": 160.4
+      },
+      {
+        "id": "kubearmor-icon.png",
+        "file": "kubearmor-icon.png",
+        "name": "kubearmor",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubearmor/icon/color/kubearmor-icon-color.png",
+        "raw_sha": "51ca68bf9cafcf5bae5edb21577e116588cf7c1024e66457749c31e01364f3c5",
+        "pixels": "aff0fb21189c31caa769ad50ff9f161588deb2a43f22a9f31d72cc8f92a8c340",
+        "words": [
+          {
+            "text": "2",
+            "confidence": 0.4669,
+            "box": [
+              144,
+              199,
+              367,
+              402
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.2621,
+            "box": [
+              210,
+              299,
+              217,
+              305
+            ]
+          },
+          {
+            "text": "√",
+            "confidence": 0.5438,
+            "box": [
+              286,
+              335,
+              296,
+              346
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 22,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.68745
+          },
+          "whole": {
+            "rank": 34,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70743
+          },
+          "selected": {
+            "rank": 34,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70743
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.7,
+        "selected_ms": 192.6
+      },
+      {
+        "id": "radius-stacked.png",
+        "file": "radius-stacked.png",
+        "name": "radius",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/radius/stacked/color/radius-stacked-color.png",
+        "raw_sha": "215e986fb63597b0a4fc8214f9f576d14da7d60403750a4415893389da7fa2a3",
+        "pixels": "ec4bd0f23646daec63ce65d0438dffff138e4b629013758c2fa1755da30ef9c2",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.7257
+          },
+          "whole": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.7119
+          },
+          "selected": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.7119
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.0,
+        "selected_ms": 127.9
+      },
+      {
+        "id": "radius-icon.png",
+        "file": "radius-icon.png",
+        "name": "radius",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/radius/icon/color/radius-icon-color.png",
+        "raw_sha": "e788fc6f72a4b51d6c33a537f0d7b65f4f4e7ea786dd27ffd52e3c283709d81a",
+        "pixels": "a66a347a5932d8bdeb89677211743acea4b1716f2da33ab3d918df9335723223",
+        "words": [
+          {
+            "text": "6",
+            "confidence": 0.818,
+            "box": [
+              117,
+              112,
+              515,
+              521
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 3,
+            "top": "tikv-horizontal.png",
+            "score": 0.60246
+          },
+          "whole": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.65142
+          },
+          "selected": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.65142
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.7,
+        "selected_ms": 184.1
+      },
+      {
+        "id": "keycloak-stacked.png",
+        "file": "keycloak-stacked.png",
+        "name": "keycloak",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/keycloak/stacked/color/keycloak-stacked-color.png",
+        "raw_sha": "d9ea6de6b6dff57b412e50609094a50ac2e262a69aad5a7757af508303909e43",
+        "pixels": "26909f57f2102989e7dceda9a4c348ea715394b26932fb924d895c03ed1e81b3",
+        "words": [
+          {
+            "text": "KEYCLOAK",
+            "confidence": 0.9993,
+            "box": [
+              6,
+              266,
+              551,
+              349
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 7,
+            "top": "pixie-horizontal.png",
+            "score": 0.70215
+          },
+          "whole": {
+            "rank": 5,
+            "top": "cedar-horizontal.png",
+            "score": 0.79624
+          },
+          "selected": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.92481
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 137.6
+      },
+      {
+        "id": "keycloak-icon.png",
+        "file": "keycloak-icon.png",
+        "name": "keycloak",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/keycloak/icon/color/keycloak-icon-color.png",
+        "raw_sha": "02b5b3c6ce9ed18ba09d2680b976346005258186490dfda328a9bfdc266c5813",
+        "pixels": "010025691727eba53422374fb4b5936c14e15f16f528f5451da905302ee7dd5e",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 7,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70745
+          },
+          "whole": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.74738
+          },
+          "selected": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.74738
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.2,
+        "selected_ms": 82.4
+      },
+      {
+        "id": "buildpacks-stacked.png",
+        "file": "buildpacks-stacked.png",
+        "name": "buildpacks",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/buildpacks/stacked/color/buildpacks-stacked-color.png",
+        "raw_sha": "6c84775de5e351f3c5464f640117de30dc8abf6bbe8b6c30f7beb7f7e7602fe6",
+        "pixels": "b8fa0ac5ff58d8fa1bf2757fbfc0973d647716a6922e06b07c855b5273b58e4f",
+        "words": [
+          {
+            "text": "Buildpacks.",
+            "confidence": 0.9915,
+            "box": [
+              0,
+              344,
+              534,
+              460
+            ]
+          },
+          {
+            "text": ".io",
+            "confidence": 0.9665,
+            "box": [
+              495,
+              358,
+              635,
+              444
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 27,
+            "top": "pixie-horizontal.png",
+            "score": 0.79102
+          },
+          "whole": {
+            "rank": 2,
+            "top": "kairos-horizontal.png",
+            "score": 0.89291
+          },
+          "selected": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.95405
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.7,
+        "selected_ms": 169.3
+      },
+      {
+        "id": "buildpacks-icon.png",
+        "file": "buildpacks-icon.png",
+        "name": "buildpacks",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/buildpacks/icon/color/buildpacks-icon-color.png",
+        "raw_sha": "3885e1b874fb5a87549a7610aef701dd7da31b52c715ca1ff156b4472a456caf",
+        "pixels": "a4518765dd97b98c8a13495eab47a6e9fa4df83b9897ca2f827024c270e69ea4",
+        "words": [
+          {
+            "text": "1",
+            "confidence": 0.1423,
+            "box": [
+              269,
+              316,
+              374,
+              400
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 26,
+            "top": "pixie-horizontal.png",
+            "score": 0.74165
+          },
+          "whole": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.75039
+          },
+          "selected": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.75039
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.4,
+        "selected_ms": 196.0
+      },
+      {
+        "id": "falco-stacked.png",
+        "file": "falco-stacked.png",
+        "name": "falco",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/falco/stacked/color/falco-stacked-color.png",
+        "raw_sha": "8bf2d23e9bdd703bd879ad6893b0c22c6dceeb700761c0d3c5076c96fe9d1462",
+        "pixels": "68a4e2272c016006f7dfdeb04ee846e081448d3a8ae352ab3d007b5519595d63",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 3,
+            "top": "werf-horizontal.png",
+            "score": 0.84698
+          },
+          "whole": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.87171
+          },
+          "selected": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.87171
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 156.4
+      },
+      {
+        "id": "falco-icon.png",
+        "file": "falco-icon.png",
+        "name": "falco",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/falco/icon/color/falco-icon-color.png",
+        "raw_sha": "215ebddc09eb75b6d0cbe5f212d728fc7667983290b781f315cec7bcb9c4e5b5",
+        "pixels": "48021bee99f4b3b86f3a31c282aaa51f158b94fb7a75987d53b92db84900b060",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 7,
+            "top": "pixie-horizontal.png",
+            "score": 0.61556
+          },
+          "whole": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.70163
+          },
+          "selected": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.70163
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.8,
+        "selected_ms": 125.8
+      },
+      {
+        "id": "cedar-stacked.png",
+        "file": "cedar-stacked.png",
+        "name": "cedar",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cedar/stacked/color/cedar-stacked-color.png",
+        "raw_sha": "88d27efe4f0ae1b064f6bbe773fb506e902049f7b829ad34ce10783a5f07e286",
+        "pixels": "3b664f756120c9f3ae51cbf4fb520dfa7385f2508c94245cbcd265e539eb9bc1",
+        "words": [
+          {
+            "text": "1",
+            "confidence": 0.6187,
+            "box": [
+              21,
+              1,
+              270,
+              257
+            ]
+          },
+          {
+            "text": "CEDAR",
+            "confidence": 0.9981,
+            "box": [
+              84,
+              233,
+              216,
+              272
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 8,
+            "top": "pixie-horizontal.png",
+            "score": 0.80826
+          },
+          "whole": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.91254
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.97364
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.1,
+        "selected_ms": 138.8
+      },
+      {
+        "id": "cedar-icon.png",
+        "file": "cedar-icon.png",
+        "name": "cedar",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cedar/icon/color/cedar-icon-color.png",
+        "raw_sha": "ac2ce6c683fc1a5b3ea8bd9e139c4ac3fb8833f63a659326607d21c3c1aa5793",
+        "pixels": "5d13aed92996dc4e8386cfa8ee2d6a596cec6595564f810827827544e304033d",
+        "words": [
+          {
+            "text": "ㅅ",
+            "confidence": 0.1714,
+            "box": [
+              0,
+              0,
+              428,
+              531
+            ]
+          },
+          {
+            "text": "20",
+            "confidence": 0.5032,
+            "box": [
+              184,
+              113,
+              196,
+              121
+            ]
+          },
+          {
+            "text": "L",
+            "confidence": 0.1287,
+            "box": [
+              179,
+              501,
+              244,
+              588
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 12,
+            "top": "pixie-horizontal.png",
+            "score": 0.76672
+          },
+          "whole": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.78424
+          },
+          "selected": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.78424
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.3,
+        "selected_ms": 187.1
+      },
+      {
+        "id": "tikv-stacked.png",
+        "file": "tikv-stacked.png",
+        "name": "tikv",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tikv/stacked/color/tikv-stacked-color.png",
+        "raw_sha": "611b22a5daa07766a55af9359107b4a49aa6d5ea01797687390a44f126b0faec",
+        "pixels": "431adf1895a50df7535db4830f0fc699b547d884bf9a8413c4e08e933823ec09",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.1531,
+            "box": [
+              190,
+              574,
+              213,
+              591
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 2,
+            "top": "pixie-horizontal.png",
+            "score": 0.80762
+          },
+          "whole": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 0.89572
+          },
+          "selected": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 0.89572
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.0,
+        "selected_ms": 137.7
+      },
+      {
+        "id": "tikv-icon.png",
+        "file": "tikv-icon.png",
+        "name": "tikv",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tikv/icon/color/tikv-icon-color.png",
+        "raw_sha": "d55d61505cb68377856e032f5ea7a05431c948928c3366064a11dda7dd257d60",
+        "pixels": "4d2e2b097bb7fd8c3bbbaa77cea0b070648a0ab77e73a8cae747448040616b9d",
+        "words": [
+          {
+            "text": "TOTiKV",
+            "confidence": 0.8904,
+            "box": [
+              5,
+              13,
+              640,
+              241
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          },
+          "whole": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          },
+          "selected": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          }
+        },
+        "identical_pixels": true,
+        "baseline_ms": 55.1,
+        "selected_ms": 130.4
+      },
+      {
+        "id": "kairos-stacked.png",
+        "file": "kairos-stacked.png",
+        "name": "kairos",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kairos/stacked/color/kairos-stacked-color.png",
+        "raw_sha": "37162e9a01b9d37d0747672b2fa6c319475387c3e4b6617aada1a2c2663c733a",
+        "pixels": "e80abd039982e7dafe09bfa6cc1e799e8b43a20ce2d16354eb1599bd6966a382",
+        "words": [
+          {
+            "text": "20",
+            "confidence": 0.4407,
+            "box": [
+              258,
+              63,
+              314,
+              104
+            ]
+          },
+          {
+            "text": "Kairos",
+            "confidence": 0.9978,
+            "box": [
+              17,
+              469,
+              562,
+              635
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 4,
+            "top": "pixie-horizontal.png",
+            "score": 0.68688
+          },
+          "whole": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.89784
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96919
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 63.3,
+        "selected_ms": 245.8
+      },
+      {
+        "id": "kairos-icon.png",
+        "file": "kairos-icon.png",
+        "name": "kairos",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kairos/icon/color/kairos-icon-color.png",
+        "raw_sha": "24ba3c332375528c53f60572547ff24b64c4b14c27590b17c6f15d2f5342e936",
+        "pixels": "5ee88e9d4d17d65fdf3bb0e56a8eaef9535b7cae217de3f8999ac70e3d337501",
+        "words": [
+          {
+            "text": "¶",
+            "confidence": 0.2339,
+            "box": [
+              275,
+              191,
+              350,
+              240
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.2167,
+            "box": [
+              270,
+              407,
+              337,
+              446
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 3,
+            "top": "pixie-horizontal.png",
+            "score": 0.71152
+          },
+          "whole": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.83112
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.83112
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 276.2
+      },
+      {
+        "id": "sermant-stacked.png",
+        "file": "sermant-stacked.png",
+        "name": "sermant",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/sermant/stacked/color/sermant-stacked-color.png",
+        "raw_sha": "387c14a549cb20f73c6265885a10ffd226cbfae7df9b076ef7c6617f232d84e2",
+        "pixels": "3bc91d4da1a94cf0d0a60353acffa3d0d569e0a9fa5badf13570216e8ca576bb",
+        "words": [
+          {
+            "text": "Serman",
+            "confidence": 0.9751,
+            "box": [
+              22,
+              432,
+              587,
+              563
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 8,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.81167
+          },
+          "whole": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.80895
+          },
+          "selected": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.92932
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 61.4,
+        "selected_ms": 142.5
+      },
+      {
+        "id": "sermant-icon.png",
+        "file": "sermant-icon.png",
+        "name": "sermant",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/sermant/icon/color/sermant-icon-color.png",
+        "raw_sha": "7e24251577a2499f6e947efadd2e5048bfbd5ec5c78c78a6cb0acd8a1124edff",
+        "pixels": "4135d9cf5b94028923468b69b6b9bff733ab514291343bfb0172638578a32bc6",
+        "words": [
+          {
+            "text": "’",
+            "confidence": 0.2111,
+            "box": [
+              357,
+              171,
+              371,
+              179
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 17,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.64537
+          },
+          "whole": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.59008
+          },
+          "selected": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.59008
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 59.3,
+        "selected_ms": 158.9
+      },
+      {
+        "id": "kuadrant-stacked.png",
+        "file": "kuadrant-stacked.png",
+        "name": "kuadrant",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kuadrant/stacked/color/kuadrant-stacked-color.png",
+        "raw_sha": "5df9fd0f861b92e546bec3590d29bb950be4893917fb148ed7d7d567cc31d57b",
+        "pixels": "fb9d0131398493fc88aa052c9c65d5775838922f209bdb67671a72dcdb02ea1f",
+        "words": [
+          {
+            "text": "Kuadrant",
+            "confidence": 0.9981,
+            "box": [
+              0,
+              518,
+              637,
+              637
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 9,
+            "top": "pixie-horizontal.png",
+            "score": 0.83462
+          },
+          "whole": {
+            "rank": 7,
+            "top": "dex-horizontal.png",
+            "score": 0.82926
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.93279
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.7,
+        "selected_ms": 175.5
+      },
+      {
+        "id": "kuadrant-icon.png",
+        "file": "kuadrant-icon.png",
+        "name": "kuadrant",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kuadrant/icon/color/kuadrant-icon-color.png",
+        "raw_sha": "84a53fa54f8ed5cd5946a58cc6f48ee5894d29975049dbc62174cb3d34bb722b",
+        "pixels": "635027cbe34be223d0523e42dc3585e3d42db72dc4357d47d0e3ae921715bcc1",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 10,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.76509
+          },
+          "whole": {
+            "rank": 17,
+            "top": "cedar-horizontal.png",
+            "score": 0.76025
+          },
+          "selected": {
+            "rank": 17,
+            "top": "cedar-horizontal.png",
+            "score": 0.76025
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 151.3
+      },
+      {
+        "id": "telepresence-stacked.png",
+        "file": "telepresence-stacked.png",
+        "name": "telepresence",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/telepresence/stacked/color/telepresence-stacked-color.png",
+        "raw_sha": "4ea5b389c6ae69ee86bf63b4df4b514882960b1dbf875ad403ccbf7b0b69cf28",
+        "pixels": "167603b91f6d57994868acd7383513bdac7bab043b9b5332b7265dea8d96a20c",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.5685,
+            "box": [
+              75,
+              124,
+              97,
+              145
+            ]
+          },
+          {
+            "text": "TELEPRESENCE",
+            "confidence": 0.999,
+            "box": [
+              83,
+              169,
+              425,
+              208
+            ]
+          },
+          {
+            "text": "SR-71",
+            "confidence": 0.9977,
+            "box": [
+              293,
+              421,
+              400,
+              487
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          },
+          "whole": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          },
+          "selected": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          }
+        },
+        "identical_pixels": true,
+        "baseline_ms": 56.3,
+        "selected_ms": 214.1
+      },
+      {
+        "id": "telepresence-icon.png",
+        "file": "telepresence-icon.png",
+        "name": "telepresence",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/telepresence/icon/color/telepresence-icon-color.png",
+        "raw_sha": "2b6482b75baee3611464cbe3740ba4f467046ceeff5f705dd710893d8d4b8bdd",
+        "pixels": "c1b4c0655f82db01da2380641a541ccb3f8471a8605314e6863c0a4e00fdec31",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.8911,
+            "box": [
+              138,
+              121,
+              170,
+              153
+            ]
+          },
+          {
+            "text": "TELEPRESENCE",
+            "confidence": 0.9989,
+            "box": [
+              151,
+              171,
+              484,
+              210
+            ]
+          },
+          {
+            "text": "SR-71",
+            "confidence": 0.9955,
+            "box": [
+              355,
+              417,
+              463,
+              483
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.84612
+          },
+          "whole": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.98797
+          },
+          "selected": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.99638
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.0,
+        "selected_ms": 213.1
+      },
+      {
+        "id": "krkn-stacked.png",
+        "file": "krkn-stacked.png",
+        "name": "krkn",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/krkn/stacked/color/krkn-stacked-color.png",
+        "raw_sha": "f3c857fd4f3808a2f9a883794d96fae0aa4418443b27c7ef600f6b6a9662745c",
+        "pixels": "42d52323b422371ff47e6feed7b68aded546bee4112c21132272447f2120d658",
+        "words": [
+          {
+            "text": "krkn",
+            "confidence": 0.9983,
+            "box": [
+              184,
+              191,
+              458,
+              324
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.9173
+          },
+          "whole": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.92059
+          },
+          "selected": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.97608
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.6,
+        "selected_ms": 138.1
+      },
+      {
+        "id": "krkn-icon.png",
+        "file": "krkn-icon.png",
+        "name": "krkn",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/krkn/icon/color/krkn-icon-color.png",
+        "raw_sha": "f86aeb2b8b61c486c817ef98e86cdcae71a6398039a417b8bff0f942963485ab",
+        "pixels": "680d963dedd4684d041ff564367bbb6a417636389f4b773dabdba22b83e846b6",
+        "words": [
+          {
+            "text": "–",
+            "confidence": 0.1336,
+            "box": [
+              401,
+              415,
+              412,
+              426
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.6503
+          },
+          "whole": {
+            "rank": 7,
+            "top": "kyverno-horizontal.png",
+            "score": 0.52439
+          },
+          "selected": {
+            "rank": 7,
+            "top": "kyverno-horizontal.png",
+            "score": 0.52439
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.3,
+        "selected_ms": 173.2
+      },
+      {
+        "id": "schemahero-stacked.png",
+        "file": "schemahero-stacked.png",
+        "name": "schemahero",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/schemahero/stacked/color/schemahero-stacked-color.png",
+        "raw_sha": "7c26188347e5f1cff72ed41082974d24006131f69d961f74e3e0b594c98da741",
+        "pixels": "ea5f12d38a9b7f3cd4874dbbb21b0e6ecf4eb3237efd0b779308b15755ac0acc",
+        "words": [
+          {
+            "text": "CHEMAHERO",
+            "confidence": 0.9954,
+            "box": [
+              39,
+              537,
+              598,
+              638
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 14,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.65678
+          },
+          "whole": {
+            "rank": 5,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.52758
+          },
+          "selected": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.8246
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.4,
+        "selected_ms": 155.6
+      },
+      {
+        "id": "schemahero-icon.png",
+        "file": "schemahero-icon.png",
+        "name": "schemahero",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/schemahero/icon/color/schemahero-icon-color.png",
+        "raw_sha": "7c06bb5171c9dfa807e04e11051f54b679caf4afe5c4b44fa234a87ba3c14fb8",
+        "pixels": "988c0efa024347969d4beb753801cf50a40b1e3f666e9d721e8db9b33d2a523d",
+        "words": [
+          {
+            "text": "−",
+            "confidence": 0.3541,
+            "box": [
+              331,
+              377,
+              340,
+              389
+            ]
+          },
+          {
+            "text": "0",
+            "confidence": 0.2473,
+            "box": [
+              335,
+              398,
+              343,
+              404
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 9,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.54812
+          },
+          "whole": {
+            "rank": 13,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.52368
+          },
+          "selected": {
+            "rank": 13,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.52368
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 335.7
+      },
+      {
+        "id": "jaeger-stacked.png",
+        "file": "jaeger-stacked.png",
+        "name": "jaeger",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/jaeger/stacked/color/jaeger-stacked-color.png",
+        "raw_sha": "156d85e56ecdfda29306730e4237c7c750c5c1f8aba08dc97f8f015dd7a9336f",
+        "pixels": "474198f2f66c867574e46f8d17b8006fa5103eae3ec000bec5ee3d8526d45006",
+        "words": [
+          {
+            "text": "JAEGER",
+            "confidence": 0.9984,
+            "box": [
+              33,
+              368,
+              287,
+              437
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 31,
+            "top": "telepresence-horizontal.png",
+            "score": 0.53175
+          },
+          "whole": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.7232
+          },
+          "selected": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.91665
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.9,
+        "selected_ms": 121.3
+      },
+      {
+        "id": "jaeger-icon.png",
+        "file": "jaeger-icon.png",
+        "name": "jaeger",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/jaeger/icon/color/jaeger-icon-color.png",
+        "raw_sha": "2d3f7ee9c2f07a1022624a6632bede886d50069cdb2e965942ea96ae0c48d0d0",
+        "pixels": "bc17db29c87bfddaf8a4ee8f4f106e187f388ff0467bf86c17de2db853102f8d",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 31,
+            "top": "telepresence-horizontal.png",
+            "score": 0.51678
+          },
+          "whole": {
+            "rank": 2,
+            "top": "telepresence-horizontal.png",
+            "score": 0.6187
+          },
+          "selected": {
+            "rank": 2,
+            "top": "telepresence-horizontal.png",
+            "score": 0.6187
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 114.8
+      },
+      {
+        "id": "litmus-stacked.png",
+        "file": "litmus-stacked.png",
+        "name": "litmus",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/litmus/stacked/color/litmus-stacked-color.png",
+        "raw_sha": "d1a92313ae8c8eb7ec06c5040900d2599ddce749c6c12fdbac44f8d88a4f981f",
+        "pixels": "72aa367a26f83eda382806538ff9ec7198683fa6f8d4b2f5bff969b0a33cbaac",
+        "words": [
+          {
+            "text": "it",
+            "confidence": 0.8675,
+            "box": [
+              63,
+              476,
+              178,
+              565
+            ]
+          },
+          {
+            "text": "m",
+            "confidence": 0.8207,
+            "box": [
+              163,
+              484,
+              316,
+              569
+            ]
+          },
+          {
+            "text": "ㅇ",
+            "confidence": 0.1321,
+            "box": [
+              311,
+              501,
+              406,
+              566
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 17,
+            "top": "pixie-horizontal.png",
+            "score": 0.72288
+          },
+          "whole": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.84459
+          },
+          "selected": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.84459
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 196.1
+      },
+      {
+        "id": "litmus-icon.png",
+        "file": "litmus-icon.png",
+        "name": "litmus",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/litmus/icon/color/litmus-icon-color.png",
+        "raw_sha": "073f7e3bf7506e6165db3cf7111858775bdbe5831106694330940313c2edb093",
+        "pixels": "af0e055e71ca3bf630942a14189ae043942c3e0ef9958ca9c2d2eda28c64c101",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 20,
+            "top": "pixie-horizontal.png",
+            "score": 0.63229
+          },
+          "whole": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.65627
+          },
+          "selected": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.65627
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.2,
+        "selected_ms": 123.4
+      },
+      {
+        "id": "koordinator-stacked.png",
+        "file": "koordinator-stacked.png",
+        "name": "koordinator",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/koordinator/stacked/color/koordinator-stacked-color.png",
+        "raw_sha": "35c80d5ac15119b931fcaabd13840d61b2bb252900759a5c2de0231f1329d96b",
+        "pixels": "abb91c32c8e43cbd40a3810893c9d1e052641d48067cced4a3d2ea9e92a1a7ab",
+        "words": [
+          {
+            "text": "koordinator",
+            "confidence": 0.9995,
+            "box": [
+              95,
+              449,
+              551,
+              540
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 19,
+            "top": "kairos-horizontal.png",
+            "score": 0.70852
+          },
+          "whole": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.66123
+          },
+          "selected": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.89818
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.4,
+        "selected_ms": 152.3
+      },
+      {
+        "id": "koordinator-icon.png",
+        "file": "koordinator-icon.png",
+        "name": "koordinator",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/koordinator/icon/color/koordinator-icon-color.png",
+        "raw_sha": "8f75f0b84911696e5712ec15248a66c62ad12bd8a986691fa5e1ac3a0e3f8817",
+        "pixels": "d57b64fee19fce718deeb391ec8fe15dc92d30423b33a5820ed2a68553ecca42",
+        "words": [
+          {
+            "text": "L",
+            "confidence": 0.5663,
+            "box": [
+              343,
+              307,
+              349,
+              313
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 30,
+            "top": "kairos-horizontal.png",
+            "score": 0.65698
+          },
+          "whole": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.62312
+          },
+          "selected": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.62312
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.6,
+        "selected_ms": 184.1
+      },
+      {
+        "id": "tuf-stacked.png",
+        "file": "tuf-stacked.png",
+        "name": "tuf",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tuf/stacked/color/tuf-stacked-color.png",
+        "raw_sha": "041562bd4146a46e890e21fbd8bfee5b35da67045b33bfc4343fe0f950184c21",
+        "pixels": "3bcfa8211b0f0c0fc730c164fab61718063bbdf5a9005edbc6f64d7a24314505",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.515,
+            "box": [
+              379,
+              157,
+              429,
+              205
+            ]
+          },
+          {
+            "text": ".",
+            "confidence": 0.3233,
+            "box": [
+              177,
+              395,
+              225,
+              441
+            ]
+          },
+          {
+            "text": "TUF",
+            "confidence": 0.9995,
+            "box": [
+              148,
+              568,
+              340,
+              640
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.64701
+          },
+          "whole": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.76672
+          },
+          "selected": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.92993
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 201.7
+      },
+      {
+        "id": "tuf-icon.png",
+        "file": "tuf-icon.png",
+        "name": "tuf",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/tuf/icon/color/tuf-icon-color.png",
+        "raw_sha": "e24cea3e1d06d6d01e9677c196c2e0e74822e325611f3a34ff5a38846c603dcb",
+        "pixels": "8509646f785fabbc428c12535d265aab3178d2eef5c5f068e7eecb5dbeecfaf4",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.4043,
+            "box": [
+              470,
+              181,
+              524,
+              234
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.66072
+          },
+          "whole": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.70902
+          },
+          "selected": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.70902
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.5,
+        "selected_ms": 147.5
+      },
+      {
+        "id": "virtualkubelet-stacked.png",
+        "file": "virtualkubelet-stacked.png",
+        "name": "virtualkubelet",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/virtualkubelet/stacked/color/virtualkubelet-stacked-color.png",
+        "raw_sha": "2e5ea830e0854421720896556b1e45373a6470c78942f40e8a9383be36081626",
+        "pixels": "1f74d5436b34a8acb467d27e32dcf2ebf392624326ae1ee3d21a8addb3be54f2",
+        "words": [
+          {
+            "text": ">",
+            "confidence": 0.4779,
+            "box": [
+              29,
+              0,
+              616,
+              539
+            ]
+          },
+          {
+            "text": "Kubelet",
+            "confidence": 0.9993,
+            "box": [
+              294,
+              559,
+              618,
+              636
+            ]
+          },
+          {
+            "text": "Virtual",
+            "confidence": 0.9974,
+            "box": [
+              17,
+              560,
+              267,
+              638
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.87932
+          },
+          "whole": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.81665
+          },
+          "selected": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.90215
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.7,
+        "selected_ms": 203.8
+      },
+      {
+        "id": "virtualkubelet-icon.png",
+        "file": "virtualkubelet-icon.png",
+        "name": "virtualkubelet",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/virtualkubelet/icon/color/virtualkubelet-icon-color.png",
+        "raw_sha": "b59f17abd1bd6bcb56e1a4731846f1591919e3d112c89408b9ab75ab000eadd6",
+        "pixels": "c00f5c78a54ffa3d305fa4be1df197bf5dd9e26902f0d34a7c59dfb7f0717b6c",
+        "words": [
+          {
+            "text": "<",
+            "confidence": 0.4298,
+            "box": [
+              0,
+              0,
+              640,
+              594
+            ]
+          },
+          {
+            "text": "7",
+            "confidence": 0.1475,
+            "box": [
+              227,
+              388,
+              403,
+              550
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.79556
+          },
+          "whole": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70213
+          },
+          "selected": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70213
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.5,
+        "selected_ms": 179.0
+      },
+      {
+        "id": "prometheus-stacked.png",
+        "file": "prometheus-stacked.png",
+        "name": "prometheus",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/prometheus/stacked/color/prometheus-stacked-color.png",
+        "raw_sha": "abdefaf269ec97bc710699ccdc5f9e9ec087f26d368f4beffd8b87cc0d9edfaf",
+        "pixels": "e211055f8559bfdff740ca7901b7fa4d25e42ee8eb0901531f3cb606887482af",
+        "words": [
+          {
+            "text": "0",
+            "confidence": 0.1337,
+            "box": [
+              114,
+              0,
+              524,
+              423
+            ]
+          },
+          {
+            "text": "Prometheus",
+            "confidence": 0.9995,
+            "box": [
+              0,
+              452,
+              640,
+              553
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 29,
+            "top": "dex-horizontal.png",
+            "score": 0.73693
+          },
+          "whole": {
+            "rank": 12,
+            "top": "dex-horizontal.png",
+            "score": 0.75987
+          },
+          "selected": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.91067
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.4,
+        "selected_ms": 179.3
+      },
+      {
+        "id": "prometheus-icon.png",
+        "file": "prometheus-icon.png",
+        "name": "prometheus",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/prometheus/icon/color/prometheus-icon-color.png",
+        "raw_sha": "ed0fe960837ac2524a6f69a5b8896402f340948cccf9c4753cca689dcd426391",
+        "pixels": "a26c152f8afce015ce7acd8ef9313d37b8ae4e8f381f6fdfa83a18edac8e637a",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 36,
+            "top": "tikv-horizontal.png",
+            "score": 0.70145
+          },
+          "whole": {
+            "rank": 28,
+            "top": "cedar-horizontal.png",
+            "score": 0.69503
+          },
+          "selected": {
+            "rank": 28,
+            "top": "cedar-horizontal.png",
+            "score": 0.69503
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 149.9
+      },
+      {
+        "id": "emissary-ingress-stacked.png",
+        "file": "emissary-ingress-stacked.png",
+        "name": "emissary-ingress",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/emissary-ingress/stacked/color/emissary-ingress-stacked-color.png",
+        "raw_sha": "66cd0f73feeafccfe745ea331a58d99e012169c7115da6ed04b5868dfd41b4c9",
+        "pixels": "3f1275668bfc60c7becf07fb92c90e3d4186dd778ecaf7db7a7655fbb0ca03a0",
+        "words": [
+          {
+            "text": "EMISSARY",
+            "confidence": 0.9985,
+            "box": [
+              0,
+              390,
+              636,
+              487
+            ]
+          },
+          {
+            "text": "NGRESS",
+            "confidence": 0.9987,
+            "box": [
+              16,
+              484,
+              637,
+              606
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 3,
+            "top": "dex-horizontal.png",
+            "score": 0.75251
+          },
+          "whole": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.82756
+          },
+          "selected": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.91141
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.1,
+        "selected_ms": 210.4
+      },
+      {
+        "id": "emissary-ingress-icon.png",
+        "file": "emissary-ingress-icon.png",
+        "name": "emissary-ingress",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/emissary-ingress/icon/color/emissary-ingress-icon-color.png",
+        "raw_sha": "1d450e6c99fc71622fabc4d729150489e30fe42e7050a6fe208f64d5411c6f13",
+        "pixels": "c91d5ee93dc3354bccfbd9b5b684a2f7d9254ccd926da53e1158a1000d25b8a7",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 19,
+            "top": "dex-horizontal.png",
+            "score": 0.59104
+          },
+          "whole": {
+            "rank": 5,
+            "top": "telepresence-horizontal.png",
+            "score": 0.58972
+          },
+          "selected": {
+            "rank": 5,
+            "top": "telepresence-horizontal.png",
+            "score": 0.58972
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.3,
+        "selected_ms": 177.1
+      },
+      {
+        "id": "pixie-stacked.png",
+        "file": "pixie-stacked.png",
+        "name": "pixie",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/pixie/stacked/color/pixie-stacked-color.png",
+        "raw_sha": "5fd6f2551fce84eeaaeefb65234c8e68b61857144193ecb6393c61a32fd0ffcc",
+        "pixels": "885c53d2a0ce48247b332000b03fe19de98f444707b8dd576366f33b474780ef",
+        "words": [
+          {
+            "text": "기IE",
+            "confidence": 0.9532,
+            "box": [
+              0,
+              186,
+              251,
+              261
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "pixie-horizontal.png",
+            "score": 0.8834
+          },
+          "whole": {
+            "rank": 3,
+            "top": "tikv-horizontal.png",
+            "score": 0.82111
+          },
+          "selected": {
+            "rank": 3,
+            "top": "tikv-horizontal.png",
+            "score": 0.82111
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.5,
+        "selected_ms": 111.4
+      },
+      {
+        "id": "pixie-icon.png",
+        "file": "pixie-icon.png",
+        "name": "pixie",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/pixie/icon/color/pixie-icon-color.png",
+        "raw_sha": "895fde179f55a3f1cfa99651fb4f4d7898ac7a9655eb2cfd67d74deb9119d496",
+        "pixels": "92ef58cf1819aa46229e37d90b41e15a2763ab41b58d3e53317639e87cf84f1c",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "pixie-horizontal.png",
+            "score": 0.83002
+          },
+          "whole": {
+            "rank": 4,
+            "top": "tikv-horizontal.png",
+            "score": 0.77044
+          },
+          "selected": {
+            "rank": 4,
+            "top": "tikv-horizontal.png",
+            "score": 0.77044
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.2,
+        "selected_ms": 74.1
+      },
+      {
+        "id": "konveyor-stacked.png",
+        "file": "konveyor-stacked.png",
+        "name": "konveyor",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/konveyor/stacked/color/konveyor-stacked-color.png",
+        "raw_sha": "ed46a1f40c37ecab29a7f79614531229040db6cdace1e83f52e8f182880566f0",
+        "pixels": "7ffb9f78a5759a146a3e3de38bedf005d530ea8104c116adb23456bb04619e5e",
+        "words": [
+          {
+            "text": "KONVEYOR",
+            "confidence": 0.9986,
+            "box": [
+              3,
+              131,
+              570,
+              220
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 13,
+            "top": "tikv-horizontal.png",
+            "score": 0.73844
+          },
+          "whole": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.91627
+          },
+          "selected": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.9748
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.4,
+        "selected_ms": 120.9
+      },
+      {
+        "id": "konveyor-icon.png",
+        "file": "konveyor-icon.png",
+        "name": "konveyor",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/konveyor/icon/color/konveyor-icon-color.png",
+        "raw_sha": "33002dafcd0b11c50eca1a15432bac34c20a1f83b73dc7f240e26cf3471e2175",
+        "pixels": "04f6c659f4dc45d513d44753f0e8cd7bf240a6b284a44569da9ef1e347aff617",
+        "words": [
+          {
+            "text": "KONVEYOR",
+            "confidence": 0.9982,
+            "box": [
+              2,
+              127,
+              170,
+              154
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 14,
+            "top": "tikv-horizontal.png",
+            "score": 0.74702
+          },
+          "whole": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.78637
+          },
+          "selected": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.93564
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.7,
+        "selected_ms": 111.0
+      },
+      {
+        "id": "kyverno-stacked.png",
+        "file": "kyverno-stacked.png",
+        "name": "kyverno",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kyverno/stacked/color/kyverno-stacked-color.png",
+        "raw_sha": "062b155878ade92e25643cd5a6b51208e8865434821d4c4c2abb8b95dc8257af",
+        "pixels": "784a14642153209f75f15ee9bf2af59cfcaaf628724ce44c48d6f774ca9c1e9b",
+        "words": [
+          {
+            "text": "Kyverno",
+            "confidence": 0.9977,
+            "box": [
+              8,
+              337,
+              640,
+              490
+            ]
+          },
+          {
+            "text": "–",
+            "confidence": 0.5543,
+            "box": [
+              129,
+              396,
+              163,
+              404
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.2869,
+            "box": [
+              149,
+              401,
+              163,
+              408
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 15,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.63903
+          },
+          "whole": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.82306
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.94663
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.5,
+        "selected_ms": 226.1
+      },
+      {
+        "id": "kyverno-icon.png",
+        "file": "kyverno-icon.png",
+        "name": "kyverno",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kyverno/icon/color/kyverno-icon-color.png",
+        "raw_sha": "fb031cce6e11e6674ae58f42b2a4ec8158373b98539633240b0cf90c21a2a2f1",
+        "pixels": "231aaa231f5eea30d4209ba7ee283ffaacf066afb7b9cb0a5f5d1a1c85e39ffc",
+        "words": [
+          {
+            "text": "ㅇ",
+            "confidence": 0.6637,
+            "box": [
+              14,
+              479,
+              152,
+              605
+            ]
+          },
+          {
+            "text": "ㅇ",
+            "confidence": 0.8471,
+            "box": [
+              251,
+              486,
+              385,
+              594
+            ]
+          },
+          {
+            "text": "ㅇ",
+            "confidence": 0.4208,
+            "box": [
+              498,
+              486,
+              619,
+              599
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 20,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.54843
+          },
+          "whole": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.50494
+          },
+          "selected": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.50494
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.0,
+        "selected_ms": 203.5
+      },
+      {
+        "id": "kubeflow-pipelines-stacked.png",
+        "file": "kubeflow-pipelines-stacked.png",
+        "name": "kubeflow-pipelines",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeflow-pipelines/stacked/color/kubeflow-pipelines-stacked-color.png",
+        "raw_sha": "ba3bf94148c3af1e25da5182c9e3d6e67c11e4c103f131adf9ce2484189024d1",
+        "pixels": "2f90ec2cc7e6fdea1f565d004d77970cbf2f8517e84d5d5dc3841634180f78ec",
+        "words": [
+          {
+            "text": "o",
+            "confidence": 0.5209,
+            "box": [
+              165,
+              184,
+              212,
+              234
+            ]
+          },
+          {
+            "text": "X",
+            "confidence": 0.9086,
+            "box": [
+              220,
+              270,
+              285,
+              353
+            ]
+          },
+          {
+            "text": "o",
+            "confidence": 0.4313,
+            "box": [
+              350,
+              301,
+              394,
+              349
+            ]
+          },
+          {
+            "text": "Kubeflow",
+            "confidence": 0.999,
+            "box": [
+              7,
+              420,
+              554,
+              549
+            ]
+          },
+          {
+            "text": "PIPELINES",
+            "confidence": 0.9984,
+            "box": [
+              133,
+              566,
+              436,
+              605
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.76035
+          },
+          "whole": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.82088
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.90755
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 63.3,
+        "selected_ms": 271.4
+      },
+      {
+        "id": "kubeflow-pipelines-icon.png",
+        "file": "kubeflow-pipelines-icon.png",
+        "name": "kubeflow-pipelines",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeflow-pipelines/icon/color/kubeflow-pipelines-icon-color.png",
+        "raw_sha": "19d3010ef3609110a3bf97f57f33a9c38e80aa1978cfb9998dee80cc1b1232e8",
+        "pixels": "ae02d42726b4868e32c4ce737d9c0e52ff0f172ba058d4044912a3881ff27ea1",
+        "words": [
+          {
+            "text": "Q",
+            "confidence": 0.8751,
+            "box": [
+              224,
+              99,
+              310,
+              182
+            ]
+          },
+          {
+            "text": "&",
+            "confidence": 0.1795,
+            "box": [
+              103,
+              208,
+              275,
+              381
+            ]
+          },
+          {
+            "text": "e",
+            "confidence": 0.6399,
+            "box": [
+              420,
+              452,
+              484,
+              524
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.62052
+          },
+          "whole": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.6339
+          },
+          "selected": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.6339
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.2,
+        "selected_ms": 202.4
+      },
+      {
+        "id": "opengitops-stacked.png",
+        "file": "opengitops-stacked.png",
+        "name": "opengitops",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opengitops/stacked/color/opengitops-stacked-color.png",
+        "raw_sha": "362d22a52b60c18e374e58b1d5b089881d748c120e7ba3493014e3d952472074",
+        "pixels": "31d750c0dac588c4f17e175c2aff5155631ab31b170f63fa875092c364391274",
+        "words": [
+          {
+            "text": "−",
+            "confidence": 0.2337,
+            "box": [
+              231,
+              272,
+              239,
+              285
+            ]
+          },
+          {
+            "text": "OpenGitOps",
+            "confidence": 0.9972,
+            "box": [
+              67,
+              437,
+              583,
+              555
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 11,
+            "top": "dex-horizontal.png",
+            "score": 0.79365
+          },
+          "whole": {
+            "rank": 5,
+            "top": "dex-horizontal.png",
+            "score": 0.80158
+          },
+          "selected": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.91529
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.6,
+        "selected_ms": 184.8
+      },
+      {
+        "id": "opengitops-icon.png",
+        "file": "opengitops-icon.png",
+        "name": "opengitops",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/opengitops/icon/color/opengitops-icon-color.png",
+        "raw_sha": "c7aa538413196591f18fa060bd205dc3f37929ee6a5b236d5da49155550a94ae",
+        "pixels": "50c00dbc7940d46945bbdf8acb4b32013ced9a4782e4a05290fd411bfcdef0f9",
+        "words": [
+          {
+            "text": "G",
+            "confidence": 0.6901,
+            "box": [
+              1,
+              0,
+              589,
+              429
+            ]
+          },
+          {
+            "text": "2",
+            "confidence": 0.0976,
+            "box": [
+              148,
+              251,
+              160,
+              262
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 24,
+            "top": "dex-horizontal.png",
+            "score": 0.81227
+          },
+          "whole": {
+            "rank": 20,
+            "top": "dex-horizontal.png",
+            "score": 0.80531
+          },
+          "selected": {
+            "rank": 20,
+            "top": "dex-horizontal.png",
+            "score": 0.80531
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.5,
+        "selected_ms": 191.2
+      },
+      {
+        "id": "backstage-stacked.png",
+        "file": "backstage-stacked.png",
+        "name": "backstage",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/backstage/stacked/color/backstage-stacked-color.png",
+        "raw_sha": "121e07d298aed7f4c98541651851a36cbf1bf76016733628d4ad32179484bbc0",
+        "pixels": "9b8a41805e9c82ee6e1fb625840530e7cd42986c790ca5d4f7c54e3f9aca2afa",
+        "words": [
+          {
+            "text": "Backstage",
+            "confidence": 0.9994,
+            "box": [
+              0,
+              208,
+              640,
+              357
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 28,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.74244
+          },
+          "whole": {
+            "rank": 2,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.88171
+          },
+          "selected": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.96323
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 59.6,
+        "selected_ms": 131.9
+      },
+      {
+        "id": "backstage-icon.png",
+        "file": "backstage-icon.png",
+        "name": "backstage",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/backstage/icon/color/backstage-icon-color.png",
+        "raw_sha": "b3bdcf06f9e078e2f2aa926eb3cec3a2e8830e41cb2b8a131ed869f932c0e6ec",
+        "pixels": "baedbd0a763265c7fd0ccee850dae6923af5cd72ba221e8626bc496bd00e82dc",
+        "words": [
+          {
+            "text": "©",
+            "confidence": 0.1616,
+            "box": [
+              254,
+              433,
+              267,
+              441
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 27,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.64573
+          },
+          "whole": {
+            "rank": 32,
+            "top": "cedar-horizontal.png",
+            "score": 0.67472
+          },
+          "selected": {
+            "rank": 32,
+            "top": "cedar-horizontal.png",
+            "score": 0.67472
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 261.7
+      },
+      {
+        "id": "ratify-stacked.png",
+        "file": "ratify-stacked.png",
+        "name": "ratify",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/ratify/stacked/color/ratify-stacked-color.png",
+        "raw_sha": "6fc09066f4682677d517d8ff0752be7447cd043c80c67aba2c877b786f500e26",
+        "pixels": "7cc85324c80a7621e4080f6ebd0fe86a61f622668cac5fa67fdffe5dc9000903",
+        "words": [
+          {
+            "text": "Ratif",
+            "confidence": 0.9993,
+            "box": [
+              0,
+              409,
+              559,
+              637
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 14,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.81233
+          },
+          "whole": {
+            "rank": 2,
+            "top": "tikv-horizontal.png",
+            "score": 0.85438
+          },
+          "selected": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.94661
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.6,
+        "selected_ms": 177.9
+      },
+      {
+        "id": "ratify-icon.png",
+        "file": "ratify-icon.png",
+        "name": "ratify",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/ratify/icon/color/ratify-icon-color.png",
+        "raw_sha": "0895dcdd8ff7b90155d0830357acb8b6a8604fc0e927e7fbac9b82d10cdc7445",
+        "pixels": "0c1ffc9256ef0972c39f7a2818fea263f055d6872089b231b135d820afba151d",
+        "words": [],
+        "methods": {
+          "before": {
+            "rank": 13,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.70808
+          },
+          "whole": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.74254
+          },
+          "selected": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.74254
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.0,
+        "selected_ms": 121.9
+      },
+      {
+        "id": "llm-d-stacked.png",
+        "file": "llm-d-stacked.png",
+        "name": "llm-d",
+        "role": "query",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/llm-d/stacked/color/llm-d-stacked-color.png",
+        "raw_sha": "bdcefea4261c26d23c4f1c849ff8ecb3d7d6af5f91b0f6b0b4b5d63f813f96e4",
+        "pixels": "04bb1e19a05753cf1a93a85f951042e29c30305ae556a4bdd0cd2c0370e362ff",
+        "words": [
+          {
+            "text": "Q8",
+            "confidence": 0.3581,
+            "box": [
+              160,
+              34,
+              430,
+              312
+            ]
+          },
+          {
+            "text": "llm-d",
+            "confidence": 0.9522,
+            "box": [
+              55,
+              250,
+              532,
+              439
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 5,
+            "top": "sermant-horizontal.png",
+            "score": 0.80397
+          },
+          "whole": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.93124
+          },
+          "selected": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.97707
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 57.2,
+        "selected_ms": 166.2
+      },
+      {
+        "id": "llm-d-icon.png",
+        "file": "llm-d-icon.png",
+        "name": "llm-d",
+        "role": "query",
+        "variant": "icon",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/llm-d/icon/color/llm-d-icon-color.png",
+        "raw_sha": "d7bd267ff1246669495d5087461464b552124f7c420c479222f5c7d68ecae7df",
+        "pixels": "0f32a35ca687034b135505ef8be15fd6ea20199676ecdeb1fc593d9cc683466c",
+        "words": [
+          {
+            "text": "Q9",
+            "confidence": 0.4114,
+            "box": [
+              36,
+              1,
+              301,
+              280
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": 32,
+            "top": "pixie-horizontal.png",
+            "score": 0.75126
+          },
+          "whole": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.81108
+          },
+          "selected": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.81108
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 116.2
+      },
+      {
+        "id": "parsec-stacked.png",
+        "file": "parsec-stacked.png",
+        "name": "parsec",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/parsec/stacked/color/parsec-stacked-color.png",
+        "raw_sha": "c98930c0fc2859cf11bcbb9ce08a9d38b22b3da17ccf2a892cb14f0c384f526a",
+        "pixels": "4359179a81939f424e5e9cb3471aa48d741a6abe5fc68495ff177d77cfd904ed",
+        "words": [
+          {
+            "text": "PARSEC",
+            "confidence": 0.9953,
+            "box": [
+              18,
+              201,
+              625,
+              326
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "karmada-horizontal.png",
+            "score": 0.86518
+          },
+          "whole": {
+            "rank": null,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.84442
+          },
+          "selected": {
+            "rank": null,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.84442
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.4,
+        "selected_ms": 136.5
+      },
+      {
+        "id": "cloudcustodian-stacked.png",
+        "file": "cloudcustodian-stacked.png",
+        "name": "cloudcustodian",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/cloudcustodian/stacked/color/cloudcustodian-stacked-color.png",
+        "raw_sha": "cc6c498da3972e73b2ea0406a325179aea1f02ba76185d7949f3ce9f1ee19b35",
+        "pixels": "704449ccb41374df20a1587dd8473c7106e4b617fbe292230490b1834f2bf45f",
+        "words": [
+          {
+            "text": "Cloud",
+            "confidence": 0.9961,
+            "box": [
+              145,
+              291,
+              487,
+              422
+            ]
+          },
+          {
+            "text": "Custodian",
+            "confidence": 0.9994,
+            "box": [
+              14,
+              413,
+              615,
+              545
+            ]
+          },
+          {
+            "text": "SM",
+            "confidence": 0.9968,
+            "box": [
+              606,
+              521,
+              620,
+              531
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.78566
+          },
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.80385
+          },
+          "selected": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.80385
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.9,
+        "selected_ms": 203.0
+      },
+      {
+        "id": "velero-stacked.png",
+        "file": "velero-stacked.png",
+        "name": "velero",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/velero/stacked/color/velero-stacked-color.png",
+        "raw_sha": "e60ea9c0e871de8367ac136517a6e5d4ce752a3595ba7a842aefce198abecb64",
+        "pixels": "f28d032ba024267000a3de2bb3ee7e1a99bfce49b3b1f3bc3a64416d46b9f771",
+        "words": [
+          {
+            "text": "VEL",
+            "confidence": 0.921,
+            "box": [
+              26,
+              361,
+              302,
+              475
+            ]
+          },
+          {
+            "text": "ERC",
+            "confidence": 0.8899,
+            "box": [
+              254,
+              361,
+              618,
+              473
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "fluid-horizontal.png",
+            "score": 0.77287
+          },
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.79595
+          },
+          "selected": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.79595
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.8,
+        "selected_ms": 198.5
+      },
+      {
+        "id": "linkerd-stacked.png",
+        "file": "linkerd-stacked.png",
+        "name": "linkerd",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/linkerd/stacked/color/linkerd-stacked-color.png",
+        "raw_sha": "3c5977c7d7871d91df0c9941c2a48e82a838665f84dce6e55b5673ecc5dec2cb",
+        "pixels": "fea1f0224265cdd4ff9f0a3dfd15b54e5ee0202cad884bbac607a6c13e23ea3e",
+        "words": [
+          {
+            "text": "LINKERD",
+            "confidence": 0.999,
+            "box": [
+              3,
+              398,
+              640,
+              524
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "pixie-horizontal.png",
+            "score": 0.8183
+          },
+          "whole": {
+            "rank": null,
+            "top": "tikv-horizontal.png",
+            "score": 0.86087
+          },
+          "selected": {
+            "rank": null,
+            "top": "tikv-horizontal.png",
+            "score": 0.86087
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.8,
+        "selected_ms": 145.5
+      },
+      {
+        "id": "agones-stacked.png",
+        "file": "agones-stacked.png",
+        "name": "agones",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/agones/stacked/color/agones-stacked-color.png",
+        "raw_sha": "46c0509b06111756c7a936b2a25ce7ce5a6b22ad33153909f52141649f788ed6",
+        "pixels": "7f539da8596c1dfd208486aa8950c19b17710e9ba0dd11fb88bf05d3428086b5",
+        "words": [
+          {
+            "text": "agones",
+            "confidence": 0.9886,
+            "box": [
+              0,
+              231,
+              640,
+              391
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "krkn-horizontal.png",
+            "score": 0.66508
+          },
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.84661
+          },
+          "selected": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.84661
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.9,
+        "selected_ms": 139.7
+      },
+      {
+        "id": "loxilb-stacked.png",
+        "file": "loxilb-stacked.png",
+        "name": "loxilb",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/loxilb/stacked/color/loxilb-stacked-color.png",
+        "raw_sha": "1f413cbbe9f117f8bc7856a8e132ba85af9f7e6cc4ad6f5ca6ade4fb4ac755e7",
+        "pixels": "d45ac0fd16967184a645ea042923c4a9c1e206a1d41a3caf000684df60d8eb3f",
+        "words": [
+          {
+            "text": "So",
+            "confidence": 0.3911,
+            "box": [
+              1,
+              3,
+              55,
+              46
+            ]
+          },
+          {
+            "text": "P",
+            "confidence": 0.307,
+            "box": [
+              49,
+              16,
+              67,
+              31
+            ]
+          },
+          {
+            "text": "?",
+            "confidence": 0.2812,
+            "box": [
+              2,
+              24,
+              30,
+              49
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "tuf-horizontal.png",
+            "score": 0.5614
+          },
+          "whole": {
+            "rank": null,
+            "top": "kyverno-horizontal.png",
+            "score": 0.73086
+          },
+          "selected": {
+            "rank": null,
+            "top": "kyverno-horizontal.png",
+            "score": 0.73086
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 54.4,
+        "selected_ms": 150.7
+      },
+      {
+        "id": "kubeedge-stacked.png",
+        "file": "kubeedge-stacked.png",
+        "name": "kubeedge",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/kubeedge/stacked/color/kubeedge-stacked-color.png",
+        "raw_sha": "46628d97925f1891da3387cb578a07f57b1d59460dda321bbd178d56916e7667",
+        "pixels": "7c3cc4d3da8d99baa5ba29ebdbf8c40e9200cc1c9ef5de1769f08fa33dce63ec",
+        "words": [
+          {
+            "text": "KubeEdge",
+            "confidence": 0.9995,
+            "box": [
+              0,
+              484,
+              640,
+              640
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.82299
+          },
+          "whole": {
+            "rank": null,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.81074
+          },
+          "selected": {
+            "rank": null,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.81074
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 56.9,
+        "selected_ms": 147.7
+      },
+      {
+        "id": "k8sgpt-stacked.png",
+        "file": "k8sgpt-stacked.png",
+        "name": "k8sgpt",
+        "role": "absent",
+        "variant": "stacked",
+        "source": "https://raw.githubusercontent.com/cncf/artwork/64e9b173afa1ce482702ffa85d3f6cf60b49835a/projects/k8sgpt/stacked/color/k8sgpt-stacked-color.png",
+        "raw_sha": "d16ffdeb4e10ac9c0f12c8ad850e92b0f4a01444e578d0d975a42acc50b73c24",
+        "pixels": "cb5e922fd6eec960029eef87e62829fc6518c9cd1324dffc9055aa5532829a1c",
+        "words": [
+          {
+            "text": "K8SGPT",
+            "confidence": 0.9988,
+            "box": [
+              25,
+              455,
+              445,
+              640
+            ]
+          }
+        ],
+        "methods": {
+          "before": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.63973
+          },
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.70745
+          },
+          "selected": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.70745
+          }
+        },
+        "identical_pixels": false,
+        "baseline_ms": 55.6,
+        "selected_ms": 148.9
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "Local launcher and all descendant processes, aggregate Windows working set MiB; shared pages can be counted twice. Browser, OS caches and development tools excluded.",
+  "idle_before": {
+    "python.exe": 122.8,
+    "mongod.exe": 146.08,
+    "php.exe": 28.12,
+    "nginx.exe": 21.36,
+    "conhost.exe": 39.33
+  },
+  "peak_sample": {
+    "python.exe": 726.94,
+    "mongod.exe": 146.08,
+    "php.exe": 28.12,
+    "nginx.exe": 21.36,
+    "conhost.exe": 39.33
+  },
+  "warm_both_models": {
+    "python.exe": 725.06,
+    "mongod.exe": 146.08,
+    "php.exe": 28.12,
+    "nginx.exe": 21.36,
+    "conhost.exe": 39.33
+  },
+  "idle_after": {
+    "python.exe": 122.64,
+    "mongod.exe": 146.27,
+    "php.exe": 28.12,
+    "nginx.exe": 21.36,
+    "conhost.exe": 39.33
+  }
+}

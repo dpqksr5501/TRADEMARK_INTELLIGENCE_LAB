@@ -1,0 +1,87 @@
+{
+  "target": 0.9,
+  "status": "not qualified for automatic decisions",
+  "cncf_disjoint_names": [
+    44,
+    44
+  ],
+  "cncf_cross_split_shared_names_raw_hashes_or_pixels": 0,
+  "shared_shape_pixels": {
+    "blank": 1,
+    "other": 0
+  },
+  "retrieval": {
+    "stacked": {
+      "queries": 35,
+      "top1": 34,
+      "one_sided_95_lower": 0.8816,
+      "removed_identical": 1,
+      "top5": 35,
+      "selected_ge_090": 29,
+      "correct_ge_090": 29
+    },
+    "icon": {
+      "queries": 35,
+      "top1": 29,
+      "one_sided_95_lower": 0.7013,
+      "removed_identical": 1,
+      "top5": 32,
+      "selected_ge_090": 26,
+      "correct_ge_090": 26
+    }
+  },
+  "masks": {
+    "known": {
+      "truth": 108,
+      "hits": 59,
+      "masks": 48,
+      "predicted": 69,
+      "scenes": 36,
+      "fully_correct": 9,
+      "0": [
+        42,
+        21,
+        20
+      ],
+      "0.25": [
+        57,
+        35,
+        25
+      ],
+      "0.5": [
+        9,
+        3,
+        3
+      ]
+    },
+    "mixed": {
+      "truth": 24,
+      "hits": 11,
+      "masks": 8,
+      "predicted": 17,
+      "scenes": 12,
+      "fully_correct": 1
+    },
+    "negative": {
+      "truth": 0,
+      "hits": 0,
+      "masks": 0,
+      "predicted": 1,
+      "scenes": 10,
+      "fully_correct": 9
+    }
+  },
+  "shape_model_sha256": "03cb0734ac1c62cb0c76cbc4fad8b8c720021d336f6d6469a8e275946503a893",
+  "absent": {
+    "whole": 2,
+    "emblem": 2,
+    "paired": 2,
+    "both": 2,
+    "n": 8
+  },
+  "cnn": {
+    "choice": "fused-0.8",
+    "named_boxes": 61,
+    "proposals": 71
+  }
+}

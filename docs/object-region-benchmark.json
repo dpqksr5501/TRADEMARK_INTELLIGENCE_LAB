@@ -1,0 +1,469 @@
+{
+  "truth": "Original synthetic scenes. Closed-set nearest-prototype retrieval; no classifier was trained.",
+  "scenes": 48,
+  "dino_sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+  "resnet_sha256": "1cf00ee468998c23d084361b02cffadabacb5074105564c596b8079f77ecb126",
+  "manual_roi": {
+    "dinov2_small": {
+      "separated": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 110.66
+      },
+      "small": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 104.73
+      },
+      "rotated": {
+        "top1": 11,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 1,
+          "ring": 3,
+          "cross": 1,
+          "diamond": 3,
+          "bars": 0,
+          "star": 3
+        },
+        "p95_ms_per_three": 107.01
+      },
+      "overlap": {
+        "top1": 16,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 2,
+          "cross": 3,
+          "diamond": 2,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 113.07
+      },
+      "overlap_mono": {
+        "top1": 17,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 2,
+          "star": 3
+        },
+        "p95_ms_per_three": 110.59
+      },
+      "dark": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 105.47
+      },
+      "textured": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 100.89
+      },
+      "low_contrast": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 101.91
+      }
+    },
+    "resnet_18": {
+      "separated": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 20.31
+      },
+      "small": {
+        "top1": 12,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 0,
+          "diamond": 3,
+          "bars": 1,
+          "star": 2
+        },
+        "p95_ms_per_three": 17.25
+      },
+      "rotated": {
+        "top1": 9,
+        "top3": 14,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 1,
+          "ring": 3,
+          "cross": 0,
+          "diamond": 1,
+          "bars": 1,
+          "star": 3
+        },
+        "p95_ms_per_three": 16.13
+      },
+      "overlap": {
+        "top1": 16,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 2,
+          "ring": 3,
+          "cross": 2,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 16.15
+      },
+      "overlap_mono": {
+        "top1": 17,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 2,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 15.91
+      },
+      "dark": {
+        "top1": 17,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 2,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 16.47
+      },
+      "textured": {
+        "top1": 18,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 3,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 17.02
+      },
+      "low_contrast": {
+        "top1": 16,
+        "top3": 18,
+        "objects": 18,
+        "correct_by_shape": {
+          "triangle": 1,
+          "ring": 3,
+          "cross": 3,
+          "diamond": 3,
+          "bars": 3,
+          "star": 3
+        },
+        "p95_ms_per_three": 23.87
+      }
+    }
+  },
+  "proposal_iou_threshold": 0.5,
+  "one_to_one_proposals": {
+    "white-threshold": {
+      "separated": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "small": {
+        "objects": 18,
+        "proposals": 19,
+        "matched": 18,
+        "correct_after_proposal": 18
+      },
+      "rotated": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 12
+      },
+      "overlap": {
+        "objects": 18,
+        "proposals": 11,
+        "matched": 3,
+        "correct_after_proposal": 2
+      },
+      "overlap_mono": {
+        "objects": 18,
+        "proposals": 11,
+        "matched": 3,
+        "correct_after_proposal": 2
+      },
+      "dark": {
+        "objects": 18,
+        "proposals": 6,
+        "matched": 0,
+        "correct_after_proposal": 0
+      },
+      "textured": {
+        "objects": 18,
+        "proposals": 35,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "low_contrast": {
+        "objects": 18,
+        "proposals": 0,
+        "matched": 0,
+        "correct_after_proposal": 0
+      }
+    },
+    "border-contrast": {
+      "separated": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "small": {
+        "objects": 18,
+        "proposals": 18,
+        "matched": 18,
+        "correct_after_proposal": 18
+      },
+      "rotated": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 11
+      },
+      "overlap": {
+        "objects": 18,
+        "proposals": 11,
+        "matched": 3,
+        "correct_after_proposal": 2
+      },
+      "overlap_mono": {
+        "objects": 18,
+        "proposals": 11,
+        "matched": 3,
+        "correct_after_proposal": 2
+      },
+      "dark": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "textured": {
+        "objects": 18,
+        "proposals": 35,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "low_contrast": {
+        "objects": 18,
+        "proposals": 0,
+        "matched": 0,
+        "correct_after_proposal": 0
+      }
+    },
+    "border-color": {
+      "separated": {
+        "objects": 18,
+        "proposals": 33,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "small": {
+        "objects": 18,
+        "proposals": 20,
+        "matched": 10,
+        "correct_after_proposal": 10
+      },
+      "rotated": {
+        "objects": 18,
+        "proposals": 26,
+        "matched": 15,
+        "correct_after_proposal": 13
+      },
+      "overlap": {
+        "objects": 18,
+        "proposals": 38,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "overlap_mono": {
+        "objects": 18,
+        "proposals": 20,
+        "matched": 3,
+        "correct_after_proposal": 2
+      },
+      "dark": {
+        "objects": 18,
+        "proposals": 33,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "textured": {
+        "objects": 18,
+        "proposals": 55,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "low_contrast": {
+        "objects": 18,
+        "proposals": 0,
+        "matched": 0,
+        "correct_after_proposal": 0
+      }
+    },
+    "border-hybrid": {
+      "separated": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "small": {
+        "objects": 18,
+        "proposals": 21,
+        "matched": 16,
+        "correct_after_proposal": 16
+      },
+      "rotated": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 12
+      },
+      "overlap": {
+        "objects": 18,
+        "proposals": 19,
+        "matched": 14,
+        "correct_after_proposal": 14
+      },
+      "overlap_mono": {
+        "objects": 18,
+        "proposals": 11,
+        "matched": 3,
+        "correct_after_proposal": 2
+      },
+      "dark": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 15
+      },
+      "textured": {
+        "objects": 18,
+        "proposals": 35,
+        "matched": 14,
+        "correct_after_proposal": 14
+      },
+      "low_contrast": {
+        "objects": 18,
+        "proposals": 24,
+        "matched": 15,
+        "correct_after_proposal": 15
+      }
+    }
+  },
+  "negative_blank_proposal_counts": {
+    "white": {
+      "white-threshold": 0,
+      "border-contrast": 0,
+      "border-color": 0,
+      "border-hybrid": 0
+    },
+    "dark": {
+      "white-threshold": 1,
+      "border-contrast": 0,
+      "border-color": 0,
+      "border-hybrid": 0
+    },
+    "pale": {
+      "white-threshold": 1,
+      "border-contrast": 0,
+      "border-color": 0,
+      "border-hybrid": 0
+    }
+  },
+  "unknown_inputs_still_get_matches": [
+    {
+      "returned_label": "bars",
+      "cosine": 0.7107
+    },
+    {
+      "returned_label": "diamond",
+      "cosine": 0.7715
+    }
+  ]
+}

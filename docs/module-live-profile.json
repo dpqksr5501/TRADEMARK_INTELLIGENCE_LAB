@@ -1,0 +1,27 @@
+{
+  "cpu_threads": 2,
+  "idle_setting_seconds": 60,
+  "sample": "Commons Korean Air Hangul wordmark query against six demo references",
+  "cycles": [
+    {
+      "cold_warm_ms": [
+        4744,
+        198
+      ],
+      "api_before_mib": 87.7,
+      "api_and_workers_after_mib": 670.6,
+      "after_idle_mib": 88.0,
+      "idle_s": 62
+    },
+    {
+      "cold_warm_ms": [
+        4803,
+        203
+      ],
+      "api_before_mib": 88.0,
+      "api_and_workers_after_mib": 671.1,
+      "after_idle_mib": 87.2,
+      "idle_s": 62
+    }
+  ]
+}

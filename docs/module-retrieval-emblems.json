@@ -1,0 +1,7914 @@
+{
+  "cncf": {
+    "summary": {
+      "stacked": {
+        "whole": {
+          "top1": 33,
+          "top5": 35
+        },
+        "emblem": {
+          "top1": 33,
+          "top5": 35
+        },
+        "paired": {
+          "top1": 34,
+          "top5": 35
+        },
+        "both": {
+          "top1": 34,
+          "top5": 35
+        },
+        "n": 35
+      },
+      "icon": {
+        "whole": {
+          "top1": 14,
+          "top5": 26
+        },
+        "emblem": {
+          "top1": 34,
+          "top5": 35
+        },
+        "paired": {
+          "top1": 14,
+          "top5": 26
+        },
+        "both": {
+          "top1": 34,
+          "top5": 35
+        },
+        "n": 35
+      },
+      "absent": {
+        "whole": 0,
+        "emblem": 0,
+        "paired": 0,
+        "both": 0,
+        "n": 8
+      }
+    },
+    "queries": [
+      {
+        "id": "karmada-stacked.png",
+        "name": "karmada",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "KARMADA",
+            "confidence": 0.9965,
+            "box": [
+              4,
+              371,
+              444,
+              438
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          455,
+          441
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.91871
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.96182
+          },
+          "paired": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.91871
+          },
+          "both": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.96182
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "karmada-icon.png",
+        "name": "karmada",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          1,
+          442,
+          348
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.61937
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.96563
+          },
+          "paired": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.61937
+          },
+          "both": {
+            "rank": 1,
+            "top": "karmada-horizontal.png",
+            "score": 0.96563
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "dex-stacked.png",
+        "name": "dex",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "dex",
+            "confidence": 0.9408,
+            "box": [
+              0,
+              389,
+              527,
+              640
+            ]
+          }
+        ],
+        "box": [
+          14,
+          11,
+          511,
+          624
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.95706
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.95706
+          },
+          "paired": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.95706
+          },
+          "both": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.95706
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "dex-icon.png",
+        "name": "dex",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "Q",
+            "confidence": 0.5533,
+            "box": [
+              114,
+              80,
+              429,
+              404
+            ]
+          }
+        ],
+        "box": [
+          20,
+          15,
+          446,
+          439
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.61087
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.96737
+          },
+          "paired": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.61087
+          },
+          "both": {
+            "rank": 1,
+            "top": "dex-horizontal.png",
+            "score": 0.96737
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "aerakimesh-stacked.png",
+        "name": "aerakimesh",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Aeraki",
+            "confidence": 0.9993,
+            "box": [
+              8,
+              283,
+              348,
+              375
+            ]
+          },
+          {
+            "text": "Mesh",
+            "confidence": 0.9991,
+            "box": [
+              398,
+              284,
+              633,
+              375
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.948
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.948
+          },
+          "paired": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.96706
+          },
+          "both": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.96706
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "aerakimesh-icon.png",
+        "name": "aerakimesh",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "¶",
+            "confidence": 0.2694,
+            "box": [
+              296,
+              504,
+              321,
+              525
+            ]
+          }
+        ],
+        "box": [
+          6,
+          74,
+          634,
+          566
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 12,
+            "top": "cedar-horizontal.png",
+            "score": 0.61847
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.96118
+          },
+          "paired": {
+            "rank": 12,
+            "top": "cedar-horizontal.png",
+            "score": 0.61847
+          },
+          "both": {
+            "rank": 1,
+            "top": "aerakimesh-horizontal.png",
+            "score": 0.96118
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kube-burner-stacked.png",
+        "name": "kube-burner",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "6",
+            "confidence": 0.2563,
+            "box": [
+              107,
+              0,
+              542,
+              417
+            ]
+          },
+          {
+            "text": "kube-burner",
+            "confidence": 0.9991,
+            "box": [
+              21,
+              433,
+              630,
+              529
+            ]
+          }
+        ],
+        "box": [
+          27,
+          14,
+          619,
+          516
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.94294
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.95289
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.94294
+          },
+          "both": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.95289
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kube-burner-icon.png",
+        "name": "kube-burner",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "A",
+            "confidence": 0.2344,
+            "box": [
+              0,
+              0,
+              640,
+              627
+            ]
+          },
+          {
+            "text": "√",
+            "confidence": 0.6443,
+            "box": [
+              434,
+              444,
+              443,
+              453
+            ]
+          },
+          {
+            "text": "—",
+            "confidence": 0.1865,
+            "box": [
+              253,
+              466,
+              270,
+              473
+            ]
+          }
+        ],
+        "box": [
+          26,
+          26,
+          616,
+          603
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 4,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.71236
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.95808
+          },
+          "paired": {
+            "rank": 4,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.71236
+          },
+          "both": {
+            "rank": 1,
+            "top": "kube-burner-horizontal.png",
+            "score": 0.95808
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kubeslice-stacked.png",
+        "name": "kubeslice",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "KubeSlice",
+            "confidence": 0.9936,
+            "box": [
+              6,
+              223,
+              453,
+              308
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          469,
+          308
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.95198
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.95198
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.95198
+          },
+          "both": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.95198
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kubeslice-icon.png",
+        "name": "kubeslice",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "Y",
+            "confidence": 0.3819,
+            "box": [
+              42,
+              0,
+              377,
+              311
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          377,
+          377
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 6,
+            "top": "kairos-horizontal.png",
+            "score": 0.57031
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.9619
+          },
+          "paired": {
+            "rank": 6,
+            "top": "kairos-horizontal.png",
+            "score": 0.57031
+          },
+          "both": {
+            "rank": 1,
+            "top": "kubeslice-horizontal.png",
+            "score": 0.9619
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "fluid-stacked.png",
+        "name": "fluid",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "0",
+            "confidence": 0.9964,
+            "box": [
+              158,
+              78,
+              193,
+              140
+            ]
+          },
+          {
+            "text": "1",
+            "confidence": 0.9978,
+            "box": [
+              174,
+              141,
+              190,
+              158
+            ]
+          },
+          {
+            "text": "FlUid",
+            "confidence": 0.8443,
+            "box": [
+              0,
+              180,
+              402,
+              358
+            ]
+          }
+        ],
+        "box": [
+          9,
+          8,
+          386,
+          335
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.91668
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.93417
+          },
+          "paired": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.91668
+          },
+          "both": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.93417
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "fluid-icon.png",
+        "name": "fluid",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "L0",
+            "confidence": 0.1764,
+            "box": [
+              116,
+              94,
+              128,
+              106
+            ]
+          }
+        ],
+        "box": [
+          29,
+          19,
+          305,
+          219
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.78179
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.96515
+          },
+          "paired": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.78179
+          },
+          "both": {
+            "rank": 1,
+            "top": "fluid-horizontal.png",
+            "score": 0.96515
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cartography-stacked.png",
+        "name": "cartography",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "9",
+            "confidence": 0.7849,
+            "box": [
+              45,
+              0,
+              603,
+              507
+            ]
+          },
+          {
+            "text": "Cartography",
+            "confidence": 0.9996,
+            "box": [
+              37,
+              485,
+              599,
+              623
+            ]
+          }
+        ],
+        "box": [
+          50,
+          40,
+          588,
+          600
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.94001
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.96757
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.94001
+          },
+          "both": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.96757
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cartography-icon.png",
+        "name": "cartography",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          3,
+          256,
+          253
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.60501
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.96142
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.60501
+          },
+          "both": {
+            "rank": 1,
+            "top": "cartography-horizontal.png",
+            "score": 0.96142
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "werf-stacked.png",
+        "name": "werf",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Werf",
+            "confidence": 0.9221,
+            "box": [
+              0,
+              477,
+              418,
+              640
+            ]
+          }
+        ],
+        "box": [
+          13,
+          13,
+          405,
+          627
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.94564
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.95902
+          },
+          "paired": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.94564
+          },
+          "both": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.95902
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "werf-icon.png",
+        "name": "werf",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          16,
+          16,
+          551,
+          624
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.69544
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.96706
+          },
+          "paired": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.69544
+          },
+          "both": {
+            "rank": 1,
+            "top": "werf-horizontal.png",
+            "score": 0.96706
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kubearmor-stacked.png",
+        "name": "kubearmor",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "7",
+            "confidence": 0.4945,
+            "box": [
+              306,
+              54,
+              342,
+              88
+            ]
+          },
+          {
+            "text": "kubearmor",
+            "confidence": 0.9974,
+            "box": [
+              15,
+              239,
+              631,
+              341
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.96568
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.96568
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.96568
+          },
+          "both": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.96568
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kubearmor-icon.png",
+        "name": "kubearmor",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "2",
+            "confidence": 0.4669,
+            "box": [
+              144,
+              199,
+              367,
+              402
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.2621,
+            "box": [
+              210,
+              299,
+              217,
+              305
+            ]
+          },
+          {
+            "text": "√",
+            "confidence": 0.5438,
+            "box": [
+              286,
+              335,
+              296,
+              346
+            ]
+          }
+        ],
+        "box": [
+          24,
+          34,
+          476,
+          466
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 34,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70743
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.94473
+          },
+          "paired": {
+            "rank": 34,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70743
+          },
+          "both": {
+            "rank": 1,
+            "top": "kubearmor-horizontal.png",
+            "score": 0.94473
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "radius-stacked.png",
+        "name": "radius",
+        "variant": "stacked",
+        "words": [],
+        "box": [
+          11,
+          8,
+          632,
+          550
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.7119
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.81404
+          },
+          "paired": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.7119
+          },
+          "both": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.81404
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "radius-icon.png",
+        "name": "radius",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "6",
+            "confidence": 0.818,
+            "box": [
+              117,
+              112,
+              515,
+              521
+            ]
+          }
+        ],
+        "box": [
+          162,
+          162,
+          478,
+          478
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.65142
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.95922
+          },
+          "paired": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.65142
+          },
+          "both": {
+            "rank": 1,
+            "top": "radius-horizontal.png",
+            "score": 0.95922
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "keycloak-stacked.png",
+        "name": "keycloak",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "KEYCLOAK",
+            "confidence": 0.9993,
+            "box": [
+              6,
+              266,
+              551,
+              349
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.92481
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.92481
+          },
+          "paired": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.92481
+          },
+          "both": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.92481
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "keycloak-icon.png",
+        "name": "keycloak",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          167,
+          151
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.74738
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.96699
+          },
+          "paired": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.74738
+          },
+          "both": {
+            "rank": 1,
+            "top": "keycloak-horizontal.png",
+            "score": 0.96699
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "buildpacks-stacked.png",
+        "name": "buildpacks",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Buildpacks.",
+            "confidence": 0.9915,
+            "box": [
+              0,
+              344,
+              534,
+              460
+            ]
+          },
+          {
+            "text": ".io",
+            "confidence": 0.9665,
+            "box": [
+              495,
+              358,
+              635,
+              444
+            ]
+          }
+        ],
+        "box": [
+          11,
+          8,
+          630,
+          456
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.95405
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.95606
+          },
+          "paired": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.95405
+          },
+          "both": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.95606
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "buildpacks-icon.png",
+        "name": "buildpacks",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "1",
+            "confidence": 0.1423,
+            "box": [
+              269,
+              316,
+              374,
+              400
+            ]
+          }
+        ],
+        "box": [
+          11,
+          64,
+          627,
+          563
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.75039
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.96682
+          },
+          "paired": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.75039
+          },
+          "both": {
+            "rank": 1,
+            "top": "buildpacks-horizontal.png",
+            "score": 0.96682
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "falco-stacked.png",
+        "name": "falco",
+        "variant": "stacked",
+        "words": [],
+        "box": [
+          13,
+          6,
+          613,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.87171
+          },
+          "emblem": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.87171
+          },
+          "paired": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.87171
+          },
+          "both": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.87171
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "falco-icon.png",
+        "name": "falco",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          67,
+          10,
+          568,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.70163
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "falco-horizontal.png",
+            "score": 0.95732
+          },
+          "paired": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.70163
+          },
+          "both": {
+            "rank": 1,
+            "top": "falco-horizontal.png",
+            "score": 0.95732
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cedar-stacked.png",
+        "name": "cedar",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "1",
+            "confidence": 0.6187,
+            "box": [
+              21,
+              1,
+              270,
+              257
+            ]
+          },
+          {
+            "text": "CEDAR",
+            "confidence": 0.9981,
+            "box": [
+              84,
+              233,
+              216,
+              272
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.97364
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.97364
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.97364
+          },
+          "both": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.97364
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cedar-icon.png",
+        "name": "cedar",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "ㅅ",
+            "confidence": 0.1714,
+            "box": [
+              0,
+              0,
+              428,
+              531
+            ]
+          },
+          {
+            "text": "20",
+            "confidence": 0.5032,
+            "box": [
+              184,
+              113,
+              196,
+              121
+            ]
+          },
+          {
+            "text": "L",
+            "confidence": 0.1287,
+            "box": [
+              179,
+              501,
+              244,
+              588
+            ]
+          }
+        ],
+        "box": [
+          2,
+          0,
+          428,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.78424
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.96948
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.78424
+          },
+          "both": {
+            "rank": 1,
+            "top": "cedar-horizontal.png",
+            "score": 0.96948
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "tikv-stacked.png",
+        "name": "tikv",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.1531,
+            "box": [
+              190,
+              574,
+              213,
+              591
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          389,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 0.89572
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 0.89572
+          },
+          "paired": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 0.89572
+          },
+          "both": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 0.89572
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "tikv-icon.png",
+        "name": "tikv",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "TOTiKV",
+            "confidence": 0.8904,
+            "box": [
+              5,
+              13,
+              640,
+              241
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          216,
+          249
+        ],
+        "exact_gallery_pixels": true,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          },
+          "paired": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          },
+          "both": {
+            "rank": 1,
+            "top": "tikv-horizontal.png",
+            "score": 1.0
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kairos-stacked.png",
+        "name": "kairos",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "20",
+            "confidence": 0.4407,
+            "box": [
+              258,
+              63,
+              314,
+              104
+            ]
+          },
+          {
+            "text": "Kairos",
+            "confidence": 0.9978,
+            "box": [
+              17,
+              469,
+              562,
+              635
+            ]
+          }
+        ],
+        "box": [
+          29,
+          11,
+          545,
+          614
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96919
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96919
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96919
+          },
+          "both": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96919
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kairos-icon.png",
+        "name": "kairos",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "¶",
+            "confidence": 0.2339,
+            "box": [
+              275,
+              191,
+              350,
+              240
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.2167,
+            "box": [
+              270,
+              407,
+              337,
+              446
+            ]
+          }
+        ],
+        "box": [
+          129,
+          144,
+          496,
+          496
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.83112
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96944
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.83112
+          },
+          "both": {
+            "rank": 1,
+            "top": "kairos-horizontal.png",
+            "score": 0.96944
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "sermant-stacked.png",
+        "name": "sermant",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Serman",
+            "confidence": 0.9751,
+            "box": [
+              22,
+              432,
+              587,
+              563
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          563
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.92932
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.93328
+          },
+          "paired": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.92932
+          },
+          "both": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.93328
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "sermant-icon.png",
+        "name": "sermant",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "’",
+            "confidence": 0.2111,
+            "box": [
+              357,
+              171,
+              371,
+              179
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          538
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.59008
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.96785
+          },
+          "paired": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.59008
+          },
+          "both": {
+            "rank": 1,
+            "top": "sermant-horizontal.png",
+            "score": 0.96785
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kuadrant-stacked.png",
+        "name": "kuadrant",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Kuadrant",
+            "confidence": 0.9981,
+            "box": [
+              0,
+              518,
+              637,
+              637
+            ]
+          }
+        ],
+        "box": [
+          0,
+          11,
+          640,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.93279
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.95534
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.93279
+          },
+          "both": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.95534
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kuadrant-icon.png",
+        "name": "kuadrant",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          640,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 17,
+            "top": "cedar-horizontal.png",
+            "score": 0.76025
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.95027
+          },
+          "paired": {
+            "rank": 17,
+            "top": "cedar-horizontal.png",
+            "score": 0.76025
+          },
+          "both": {
+            "rank": 1,
+            "top": "kuadrant-horizontal.png",
+            "score": 0.95027
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "telepresence-stacked.png",
+        "name": "telepresence",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.5685,
+            "box": [
+              75,
+              124,
+              97,
+              145
+            ]
+          },
+          {
+            "text": "TELEPRESENCE",
+            "confidence": 0.999,
+            "box": [
+              83,
+              169,
+              425,
+              208
+            ]
+          },
+          {
+            "text": "SR-71",
+            "confidence": 0.9977,
+            "box": [
+              293,
+              421,
+              400,
+              487
+            ]
+          }
+        ],
+        "box": [
+          5,
+          6,
+          499,
+          618
+        ],
+        "exact_gallery_pixels": true,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          },
+          "paired": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          },
+          "both": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 1.0
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "telepresence-icon.png",
+        "name": "telepresence",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.8911,
+            "box": [
+              138,
+              121,
+              170,
+              153
+            ]
+          },
+          {
+            "text": "TELEPRESENCE",
+            "confidence": 0.9989,
+            "box": [
+              151,
+              171,
+              484,
+              210
+            ]
+          },
+          {
+            "text": "SR-71",
+            "confidence": 0.9955,
+            "box": [
+              355,
+              417,
+              463,
+              483
+            ]
+          }
+        ],
+        "box": [
+          74,
+          11,
+          560,
+          611
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.99638
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.99638
+          },
+          "paired": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.99638
+          },
+          "both": {
+            "rank": 1,
+            "top": "telepresence-horizontal.png",
+            "score": 0.99638
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "krkn-stacked.png",
+        "name": "krkn",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "krkn",
+            "confidence": 0.9983,
+            "box": [
+              184,
+              191,
+              458,
+              324
+            ]
+          }
+        ],
+        "box": [
+          200,
+          77,
+          440,
+          301
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.97608
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.97608
+          },
+          "paired": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.97608
+          },
+          "both": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.97608
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "krkn-icon.png",
+        "name": "krkn",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "–",
+            "confidence": 0.1336,
+            "box": [
+              401,
+              415,
+              412,
+              426
+            ]
+          }
+        ],
+        "box": [
+          46,
+          106,
+          547,
+          555
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 7,
+            "top": "kyverno-horizontal.png",
+            "score": 0.52439
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.95391
+          },
+          "paired": {
+            "rank": 7,
+            "top": "kyverno-horizontal.png",
+            "score": 0.52439
+          },
+          "both": {
+            "rank": 1,
+            "top": "krkn-horizontal.png",
+            "score": 0.95391
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "schemahero-stacked.png",
+        "name": "schemahero",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "CHEMAHERO",
+            "confidence": 0.9954,
+            "box": [
+              39,
+              537,
+              598,
+              638
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          604,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.8246
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.96931
+          },
+          "paired": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.8246
+          },
+          "both": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.96931
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "schemahero-icon.png",
+        "name": "schemahero",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "−",
+            "confidence": 0.3541,
+            "box": [
+              331,
+              377,
+              340,
+              389
+            ]
+          },
+          {
+            "text": "0",
+            "confidence": 0.2473,
+            "box": [
+              335,
+              398,
+              343,
+              404
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          635,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 13,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.52368
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.95366
+          },
+          "paired": {
+            "rank": 13,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.52368
+          },
+          "both": {
+            "rank": 1,
+            "top": "schemahero-horizontal.png",
+            "score": 0.95366
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "jaeger-stacked.png",
+        "name": "jaeger",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "JAEGER",
+            "confidence": 0.9984,
+            "box": [
+              33,
+              368,
+              287,
+              437
+            ]
+          }
+        ],
+        "box": [
+          9,
+          9,
+          318,
+          430
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.91665
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.97675
+          },
+          "paired": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.91665
+          },
+          "both": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.97675
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "jaeger-icon.png",
+        "name": "jaeger",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          13,
+          13,
+          551,
+          629
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "telepresence-horizontal.png",
+            "score": 0.6187
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.95832
+          },
+          "paired": {
+            "rank": 2,
+            "top": "telepresence-horizontal.png",
+            "score": 0.6187
+          },
+          "both": {
+            "rank": 1,
+            "top": "jaeger-horizontal.png",
+            "score": 0.95832
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "litmus-stacked.png",
+        "name": "litmus",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "it",
+            "confidence": 0.8675,
+            "box": [
+              63,
+              476,
+              178,
+              565
+            ]
+          },
+          {
+            "text": "m",
+            "confidence": 0.8207,
+            "box": [
+              163,
+              484,
+              316,
+              569
+            ]
+          },
+          {
+            "text": "ㅇ",
+            "confidence": 0.1321,
+            "box": [
+              311,
+              501,
+              406,
+              566
+            ]
+          }
+        ],
+        "box": [
+          4,
+          0,
+          483,
+          578
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.84459
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.85806
+          },
+          "paired": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.84459
+          },
+          "both": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.85806
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "litmus-icon.png",
+        "name": "litmus",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          56,
+          351,
+          441
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.65627
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.93217
+          },
+          "paired": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.65627
+          },
+          "both": {
+            "rank": 1,
+            "top": "litmus-horizontal.png",
+            "score": 0.93217
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "koordinator-stacked.png",
+        "name": "koordinator",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "koordinator",
+            "confidence": 0.9995,
+            "box": [
+              95,
+              449,
+              551,
+              540
+            ]
+          }
+        ],
+        "box": [
+          104,
+          99,
+          541,
+          525
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.89818
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.96034
+          },
+          "paired": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.89818
+          },
+          "both": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.96034
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "koordinator-icon.png",
+        "name": "koordinator",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "L",
+            "confidence": 0.5663,
+            "box": [
+              343,
+              307,
+              349,
+              313
+            ]
+          }
+        ],
+        "box": [
+          178,
+          152,
+          461,
+          488
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.62312
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.95077
+          },
+          "paired": {
+            "rank": 2,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.62312
+          },
+          "both": {
+            "rank": 1,
+            "top": "koordinator-horizontal.png",
+            "score": 0.95077
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "tuf-stacked.png",
+        "name": "tuf",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.515,
+            "box": [
+              379,
+              157,
+              429,
+              205
+            ]
+          },
+          {
+            "text": ".",
+            "confidence": 0.3233,
+            "box": [
+              177,
+              395,
+              225,
+              441
+            ]
+          },
+          {
+            "text": "TUF",
+            "confidence": 0.9995,
+            "box": [
+              148,
+              568,
+              340,
+              640
+            ]
+          }
+        ],
+        "box": [
+          3,
+          5,
+          490,
+          637
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.92993
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.98314
+          },
+          "paired": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.92993
+          },
+          "both": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.98314
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "tuf-icon.png",
+        "name": "tuf",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "•",
+            "confidence": 0.4043,
+            "box": [
+              470,
+              181,
+              524,
+              234
+            ]
+          }
+        ],
+        "box": [
+          37,
+          3,
+          594,
+          635
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.70902
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.96717
+          },
+          "paired": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.70902
+          },
+          "both": {
+            "rank": 1,
+            "top": "tuf-horizontal.png",
+            "score": 0.96717
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "virtualkubelet-stacked.png",
+        "name": "virtualkubelet",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": ">",
+            "confidence": 0.4779,
+            "box": [
+              29,
+              0,
+              616,
+              539
+            ]
+          },
+          {
+            "text": "Kubelet",
+            "confidence": 0.9993,
+            "box": [
+              294,
+              559,
+              618,
+              636
+            ]
+          },
+          {
+            "text": "Virtual",
+            "confidence": 0.9974,
+            "box": [
+              17,
+              560,
+              267,
+              638
+            ]
+          }
+        ],
+        "box": [
+          8,
+          10,
+          616,
+          630
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.90215
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.9642
+          },
+          "paired": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.94488
+          },
+          "both": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.97983
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "virtualkubelet-icon.png",
+        "name": "virtualkubelet",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "<",
+            "confidence": 0.4298,
+            "box": [
+              0,
+              0,
+              640,
+              594
+            ]
+          },
+          {
+            "text": "7",
+            "confidence": 0.1475,
+            "box": [
+              227,
+              388,
+              403,
+              550
+            ]
+          }
+        ],
+        "box": [
+          3,
+          6,
+          637,
+          626
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70213
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.9686
+          },
+          "paired": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.70213
+          },
+          "both": {
+            "rank": 1,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.9686
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "prometheus-stacked.png",
+        "name": "prometheus",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "0",
+            "confidence": 0.1337,
+            "box": [
+              114,
+              0,
+              524,
+              423
+            ]
+          },
+          {
+            "text": "Prometheus",
+            "confidence": 0.9995,
+            "box": [
+              0,
+              452,
+              640,
+              553
+            ]
+          }
+        ],
+        "box": [
+          6,
+          6,
+          634,
+          548
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.91067
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.96047
+          },
+          "paired": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.91067
+          },
+          "both": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.96047
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "prometheus-icon.png",
+        "name": "prometheus",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          6,
+          10,
+          632,
+          627
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 28,
+            "top": "cedar-horizontal.png",
+            "score": 0.69503
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.95347
+          },
+          "paired": {
+            "rank": 28,
+            "top": "cedar-horizontal.png",
+            "score": 0.69503
+          },
+          "both": {
+            "rank": 1,
+            "top": "prometheus-horizontal.png",
+            "score": 0.95347
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "emissary-ingress-stacked.png",
+        "name": "emissary-ingress",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "EMISSARY",
+            "confidence": 0.9985,
+            "box": [
+              0,
+              390,
+              636,
+              487
+            ]
+          },
+          {
+            "text": "NGRESS",
+            "confidence": 0.9987,
+            "box": [
+              16,
+              484,
+              637,
+              606
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          606
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.91141
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.91141
+          },
+          "paired": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.94786
+          },
+          "both": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.94786
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "emissary-ingress-icon.png",
+        "name": "emissary-ingress",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          640,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "telepresence-horizontal.png",
+            "score": 0.58972
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.96561
+          },
+          "paired": {
+            "rank": 5,
+            "top": "telepresence-horizontal.png",
+            "score": 0.58972
+          },
+          "both": {
+            "rank": 1,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.96561
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pixie-stacked.png",
+        "name": "pixie",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "기IE",
+            "confidence": 0.9532,
+            "box": [
+              0,
+              186,
+              251,
+              261
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          251,
+          261
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "tikv-horizontal.png",
+            "score": 0.82111
+          },
+          "emblem": {
+            "rank": 4,
+            "top": "opengitops-horizontal.png",
+            "score": 0.82882
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pixie-horizontal.png",
+            "score": 0.91781
+          },
+          "both": {
+            "rank": 1,
+            "top": "pixie-horizontal.png",
+            "score": 0.91781
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pixie-icon.png",
+        "name": "pixie",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          143,
+          150
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 4,
+            "top": "tikv-horizontal.png",
+            "score": 0.77044
+          },
+          "emblem": {
+            "rank": 2,
+            "top": "opengitops-horizontal.png",
+            "score": 0.85196
+          },
+          "paired": {
+            "rank": 4,
+            "top": "tikv-horizontal.png",
+            "score": 0.77044
+          },
+          "both": {
+            "rank": 2,
+            "top": "opengitops-horizontal.png",
+            "score": 0.85196
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "konveyor-stacked.png",
+        "name": "konveyor",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "KONVEYOR",
+            "confidence": 0.9986,
+            "box": [
+              3,
+              131,
+              570,
+              220
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.9748
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.9748
+          },
+          "paired": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.9748
+          },
+          "both": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.9748
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "konveyor-icon.png",
+        "name": "konveyor",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "KONVEYOR",
+            "confidence": 0.9982,
+            "box": [
+              2,
+              127,
+              170,
+              154
+            ]
+          }
+        ],
+        "box": [
+          2,
+          18,
+          168,
+          153
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.93564
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.94807
+          },
+          "paired": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.93564
+          },
+          "both": {
+            "rank": 1,
+            "top": "konveyor-horizontal.png",
+            "score": 0.94807
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kyverno-stacked.png",
+        "name": "kyverno",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Kyverno",
+            "confidence": 0.9977,
+            "box": [
+              8,
+              337,
+              640,
+              490
+            ]
+          },
+          {
+            "text": "–",
+            "confidence": 0.5543,
+            "box": [
+              129,
+              396,
+              163,
+              404
+            ]
+          },
+          {
+            "text": "¶",
+            "confidence": 0.2869,
+            "box": [
+              149,
+              401,
+              163,
+              408
+            ]
+          }
+        ],
+        "box": [
+          5,
+          2,
+          637,
+          498
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.94663
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.94663
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.94663
+          },
+          "both": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.94663
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kyverno-icon.png",
+        "name": "kyverno",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "ㅇ",
+            "confidence": 0.6637,
+            "box": [
+              14,
+              479,
+              152,
+              605
+            ]
+          },
+          {
+            "text": "ㅇ",
+            "confidence": 0.8471,
+            "box": [
+              251,
+              486,
+              385,
+              594
+            ]
+          },
+          {
+            "text": "ㅇ",
+            "confidence": 0.4208,
+            "box": [
+              498,
+              486,
+              619,
+              599
+            ]
+          }
+        ],
+        "box": [
+          14,
+          30,
+          626,
+          600
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.50494
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.96347
+          },
+          "paired": {
+            "rank": 2,
+            "top": "cedar-horizontal.png",
+            "score": 0.50494
+          },
+          "both": {
+            "rank": 1,
+            "top": "kyverno-horizontal.png",
+            "score": 0.96347
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kubeflow-pipelines-stacked.png",
+        "name": "kubeflow-pipelines",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "o",
+            "confidence": 0.5209,
+            "box": [
+              165,
+              184,
+              212,
+              234
+            ]
+          },
+          {
+            "text": "X",
+            "confidence": 0.9086,
+            "box": [
+              220,
+              270,
+              285,
+              353
+            ]
+          },
+          {
+            "text": "o",
+            "confidence": 0.4313,
+            "box": [
+              350,
+              301,
+              394,
+              349
+            ]
+          },
+          {
+            "text": "Kubeflow",
+            "confidence": 0.999,
+            "box": [
+              7,
+              420,
+              554,
+              549
+            ]
+          },
+          {
+            "text": "PIPELINES",
+            "confidence": 0.9984,
+            "box": [
+              133,
+              566,
+              436,
+              605
+            ]
+          }
+        ],
+        "box": [
+          21,
+          21,
+          546,
+          621
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.90755
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.91109
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.94601
+          },
+          "both": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.94808
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "kubeflow-pipelines-icon.png",
+        "name": "kubeflow-pipelines",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "Q",
+            "confidence": 0.8751,
+            "box": [
+              224,
+              99,
+              310,
+              182
+            ]
+          },
+          {
+            "text": "&",
+            "confidence": 0.1795,
+            "box": [
+              103,
+              208,
+              275,
+              381
+            ]
+          },
+          {
+            "text": "e",
+            "confidence": 0.6399,
+            "box": [
+              420,
+              452,
+              484,
+              524
+            ]
+          }
+        ],
+        "box": [
+          14,
+          24,
+          626,
+          616
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.6339
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.96727
+          },
+          "paired": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.6339
+          },
+          "both": {
+            "rank": 1,
+            "top": "kubeflow-pipelines-horizontal.png",
+            "score": 0.96727
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "opengitops-stacked.png",
+        "name": "opengitops",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "−",
+            "confidence": 0.2337,
+            "box": [
+              231,
+              272,
+              239,
+              285
+            ]
+          },
+          {
+            "text": "OpenGitOps",
+            "confidence": 0.9972,
+            "box": [
+              67,
+              437,
+              583,
+              555
+            ]
+          }
+        ],
+        "box": [
+          40,
+          40,
+          598,
+          538
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.91529
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.97134
+          },
+          "paired": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.91529
+          },
+          "both": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.97134
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "opengitops-icon.png",
+        "name": "opengitops",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "G",
+            "confidence": 0.6901,
+            "box": [
+              1,
+              0,
+              589,
+              429
+            ]
+          },
+          {
+            "text": "2",
+            "confidence": 0.0976,
+            "box": [
+              148,
+              251,
+              160,
+              262
+            ]
+          }
+        ],
+        "box": [
+          37,
+          29,
+          600,
+          405
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 20,
+            "top": "dex-horizontal.png",
+            "score": 0.80531
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.96756
+          },
+          "paired": {
+            "rank": 20,
+            "top": "dex-horizontal.png",
+            "score": 0.80531
+          },
+          "both": {
+            "rank": 1,
+            "top": "opengitops-horizontal.png",
+            "score": 0.96756
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "backstage-stacked.png",
+        "name": "backstage",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Backstage",
+            "confidence": 0.9994,
+            "box": [
+              0,
+              208,
+              640,
+              357
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.96323
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.96323
+          },
+          "paired": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.96323
+          },
+          "both": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.96323
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "backstage-icon.png",
+        "name": "backstage",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "©",
+            "confidence": 0.1616,
+            "box": [
+              254,
+              433,
+              267,
+              441
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          505,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 32,
+            "top": "cedar-horizontal.png",
+            "score": 0.67472
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.85892
+          },
+          "paired": {
+            "rank": 32,
+            "top": "cedar-horizontal.png",
+            "score": 0.67472
+          },
+          "both": {
+            "rank": 1,
+            "top": "backstage-horizontal.png",
+            "score": 0.85892
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ratify-stacked.png",
+        "name": "ratify",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Ratif",
+            "confidence": 0.9993,
+            "box": [
+              0,
+              409,
+              559,
+              637
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          633,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.94661
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.94661
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.94661
+          },
+          "both": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.94661
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ratify-icon.png",
+        "name": "ratify",
+        "variant": "icon",
+        "words": [],
+        "box": [
+          0,
+          0,
+          360,
+          360
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.74254
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.96626
+          },
+          "paired": {
+            "rank": 3,
+            "top": "cedar-horizontal.png",
+            "score": 0.74254
+          },
+          "both": {
+            "rank": 1,
+            "top": "ratify-horizontal.png",
+            "score": 0.96626
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "llm-d-stacked.png",
+        "name": "llm-d",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Q8",
+            "confidence": 0.3581,
+            "box": [
+              160,
+              34,
+              430,
+              312
+            ]
+          },
+          {
+            "text": "llm-d",
+            "confidence": 0.9522,
+            "box": [
+              55,
+              250,
+              532,
+              439
+            ]
+          }
+        ],
+        "box": [
+          79,
+          54,
+          506,
+          407
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.97707
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.97707
+          },
+          "paired": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.97707
+          },
+          "both": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.97707
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "llm-d-icon.png",
+        "name": "llm-d",
+        "variant": "icon",
+        "words": [
+          {
+            "text": "Q9",
+            "confidence": 0.4114,
+            "box": [
+              36,
+              1,
+              301,
+              280
+            ]
+          }
+        ],
+        "box": [
+          68,
+          28,
+          266,
+          252
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.81108
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.96765
+          },
+          "paired": {
+            "rank": 5,
+            "top": "kairos-horizontal.png",
+            "score": 0.81108
+          },
+          "both": {
+            "rank": 1,
+            "top": "llm-d-horizontal.png",
+            "score": 0.96765
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "parsec-stacked.png",
+        "name": "parsec",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "PARSEC",
+            "confidence": 0.9953,
+            "box": [
+              18,
+              201,
+              625,
+              326
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.84442
+          },
+          "emblem": {
+            "rank": null,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.84442
+          },
+          "paired": {
+            "rank": null,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.84442
+          },
+          "both": {
+            "rank": null,
+            "top": "emissary-ingress-horizontal.png",
+            "score": 0.84442
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "cloudcustodian-stacked.png",
+        "name": "cloudcustodian",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "Cloud",
+            "confidence": 0.9961,
+            "box": [
+              145,
+              291,
+              487,
+              422
+            ]
+          },
+          {
+            "text": "Custodian",
+            "confidence": 0.9994,
+            "box": [
+              14,
+              413,
+              615,
+              545
+            ]
+          },
+          {
+            "text": "SM",
+            "confidence": 0.9968,
+            "box": [
+              606,
+              521,
+              620,
+              531
+            ]
+          }
+        ],
+        "box": [
+          21,
+          13,
+          621,
+          532
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.80385
+          },
+          "emblem": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.80385
+          },
+          "paired": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.80385
+          },
+          "both": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.80385
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "velero-stacked.png",
+        "name": "velero",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "VEL",
+            "confidence": 0.921,
+            "box": [
+              26,
+              361,
+              302,
+              475
+            ]
+          },
+          {
+            "text": "ERC",
+            "confidence": 0.8899,
+            "box": [
+              254,
+              361,
+              618,
+              473
+            ]
+          }
+        ],
+        "box": [
+          3,
+          2,
+          637,
+          481
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.79595
+          },
+          "emblem": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.79595
+          },
+          "paired": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.79595
+          },
+          "both": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.79595
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "linkerd-stacked.png",
+        "name": "linkerd",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "LINKERD",
+            "confidence": 0.999,
+            "box": [
+              3,
+              398,
+              640,
+              524
+            ]
+          }
+        ],
+        "box": [
+          6,
+          6,
+          637,
+          516
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "tikv-horizontal.png",
+            "score": 0.86087
+          },
+          "emblem": {
+            "rank": null,
+            "top": "tikv-horizontal.png",
+            "score": 0.86087
+          },
+          "paired": {
+            "rank": null,
+            "top": "tikv-horizontal.png",
+            "score": 0.86087
+          },
+          "both": {
+            "rank": null,
+            "top": "tikv-horizontal.png",
+            "score": 0.86087
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "agones-stacked.png",
+        "name": "agones",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "agones",
+            "confidence": 0.9886,
+            "box": [
+              0,
+              231,
+              640,
+              391
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.84661
+          },
+          "emblem": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.84661
+          },
+          "paired": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.84661
+          },
+          "both": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.84661
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "loxilb-stacked.png",
+        "name": "loxilb",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "So",
+            "confidence": 0.3911,
+            "box": [
+              1,
+              3,
+              55,
+              46
+            ]
+          },
+          {
+            "text": "P",
+            "confidence": 0.307,
+            "box": [
+              49,
+              16,
+              67,
+              31
+            ]
+          },
+          {
+            "text": "?",
+            "confidence": 0.2812,
+            "box": [
+              2,
+              24,
+              30,
+              49
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          68,
+          93
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "kyverno-horizontal.png",
+            "score": 0.73086
+          },
+          "emblem": {
+            "rank": null,
+            "top": "kyverno-horizontal.png",
+            "score": 0.73086
+          },
+          "paired": {
+            "rank": null,
+            "top": "kyverno-horizontal.png",
+            "score": 0.73086
+          },
+          "both": {
+            "rank": null,
+            "top": "kyverno-horizontal.png",
+            "score": 0.73086
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "kubeedge-stacked.png",
+        "name": "kubeedge",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "KubeEdge",
+            "confidence": 0.9995,
+            "box": [
+              0,
+              484,
+              640,
+              640
+            ]
+          }
+        ],
+        "box": [
+          5,
+          6,
+          637,
+          635
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.81074
+          },
+          "emblem": {
+            "rank": null,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.81074
+          },
+          "paired": {
+            "rank": null,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.899
+          },
+          "both": {
+            "rank": null,
+            "top": "virtualkubelet-horizontal.png",
+            "score": 0.899
+          }
+        },
+        "absent": true
+      },
+      {
+        "id": "k8sgpt-stacked.png",
+        "name": "k8sgpt",
+        "variant": "stacked",
+        "words": [
+          {
+            "text": "K8SGPT",
+            "confidence": 0.9988,
+            "box": [
+              25,
+              455,
+              445,
+              640
+            ]
+          }
+        ],
+        "box": [
+          10,
+          14,
+          459,
+          619
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.70745
+          },
+          "emblem": {
+            "rank": null,
+            "top": "opengitops-horizontal.png",
+            "score": 0.70989
+          },
+          "paired": {
+            "rank": null,
+            "top": "dex-horizontal.png",
+            "score": 0.70745
+          },
+          "both": {
+            "rank": null,
+            "top": "opengitops-horizontal.png",
+            "score": 0.70989
+          }
+        },
+        "absent": true
+      }
+    ],
+    "gallery": [
+      "karmada-horizontal.png",
+      "dex-horizontal.png",
+      "aerakimesh-horizontal.png",
+      "kube-burner-horizontal.png",
+      "kubeslice-horizontal.png",
+      "fluid-horizontal.png",
+      "cartography-horizontal.png",
+      "werf-horizontal.png",
+      "kubearmor-horizontal.png",
+      "radius-horizontal.png",
+      "keycloak-horizontal.png",
+      "buildpacks-horizontal.png",
+      "falco-horizontal.png",
+      "cedar-horizontal.png",
+      "tikv-horizontal.png",
+      "kairos-horizontal.png",
+      "sermant-horizontal.png",
+      "kuadrant-horizontal.png",
+      "telepresence-horizontal.png",
+      "krkn-horizontal.png",
+      "schemahero-horizontal.png",
+      "jaeger-horizontal.png",
+      "litmus-horizontal.png",
+      "koordinator-horizontal.png",
+      "tuf-horizontal.png",
+      "virtualkubelet-horizontal.png",
+      "prometheus-horizontal.png",
+      "emissary-ingress-horizontal.png",
+      "pixie-horizontal.png",
+      "konveyor-horizontal.png",
+      "kyverno-horizontal.png",
+      "kubeflow-pipelines-horizontal.png",
+      "opengitops-horizontal.png",
+      "backstage-horizontal.png",
+      "ratify-horizontal.png",
+      "llm-d-horizontal.png"
+    ]
+  },
+  "brands": {
+    "summary": {
+      "wordmark": {
+        "whole": {
+          "top1": 6,
+          "top5": 7
+        },
+        "emblem": {
+          "top1": 6,
+          "top5": 7
+        },
+        "paired": {
+          "top1": 7,
+          "top5": 8
+        },
+        "both": {
+          "top1": 7,
+          "top5": 8
+        },
+        "n": 9
+      }
+    },
+    "queries": [
+      {
+        "id": "brands/00-query.png",
+        "name": "대한항공",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "대 한항 공",
+            "confidence": 0.7979,
+            "box": [
+              142,
+              13,
+              640,
+              103
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          114,
+          113
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.95162
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.95162
+          },
+          "paired": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.95162
+          },
+          "both": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.95162
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "brands/01-query.png",
+        "name": "농심",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "ㅇ",
+            "confidence": 0.5544,
+            "box": [
+              4,
+              4,
+              251,
+              197
+            ]
+          },
+          {
+            "text": "농심",
+            "confidence": 0.9901,
+            "box": [
+              237,
+              20,
+              640,
+              200
+            ]
+          }
+        ],
+        "box": [
+          8,
+          6,
+          234,
+          200
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.96483
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.98984
+          },
+          "paired": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.96483
+          },
+          "both": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.98984
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "brands/02-query.png",
+        "name": "신한은행",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "신한은행",
+            "confidence": 0.9996,
+            "box": [
+              184,
+              11,
+              578,
+              121
+            ]
+          },
+          {
+            "text": "SHINHAN BANK",
+            "confidence": 0.9913,
+            "box": [
+              200,
+              119,
+              577,
+              158
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          169,
+          168
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.96121
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.98416
+          },
+          "paired": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.96121
+          },
+          "both": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.98416
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "brands/03-query.png",
+        "name": "하나은행",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "하나은행",
+            "confidence": 0.987,
+            "box": [
+              189,
+              27,
+              640,
+              171
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          194,
+          173
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.97451
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.97451
+          },
+          "paired": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.97451
+          },
+          "both": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.97451
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "brands/04-query.png",
+        "name": "현대자동차",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "현대자동차",
+            "confidence": 0.9908,
+            "box": [
+              167,
+              4,
+              636,
+              72
+            ]
+          },
+          {
+            "text": "H",
+            "confidence": 0.882,
+            "box": [
+              13,
+              11,
+              147,
+              69
+            ]
+          }
+        ],
+        "box": [
+          544,
+          6,
+          638,
+          72
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.97642
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.97642
+          },
+          "paired": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.97642
+          },
+          "both": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.97642
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "brands/05-query.png",
+        "name": "삼성전자",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "SAMSUNG",
+            "confidence": 0.9982,
+            "box": [
+              61,
+              48,
+              443,
+              116
+            ]
+          },
+          {
+            "text": "1전지",
+            "confidence": 0.8253,
+            "box": [
+              498,
+              157,
+              631,
+              229
+            ]
+          },
+          {
+            "text": "©",
+            "confidence": 0.4132,
+            "box": [
+              523,
+              201,
+              535,
+              209
+            ]
+          }
+        ],
+        "box": null,
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 10,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.89546
+          },
+          "emblem": {
+            "rank": 10,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.89546
+          },
+          "paired": {
+            "rank": 1,
+            "top": "extra-brands/12-gallery.png",
+            "score": 0.94524
+          },
+          "both": {
+            "rank": 1,
+            "top": "extra-brands/12-gallery.png",
+            "score": 0.94524
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "brands/06-query.png",
+        "name": "중앙일보",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "이r일",
+            "confidence": 0.5448,
+            "box": [
+              51,
+              4,
+              166,
+              29
+            ]
+          }
+        ],
+        "box": [
+          169,
+          5,
+          214,
+          50
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 17,
+            "top": "brands/10-gallery.png",
+            "score": 0.95442
+          },
+          "emblem": {
+            "rank": 18,
+            "top": "brands/10-gallery.png",
+            "score": 0.95442
+          },
+          "paired": {
+            "rank": 17,
+            "top": "brands/10-gallery.png",
+            "score": 0.95442
+          },
+          "both": {
+            "rank": 18,
+            "top": "brands/10-gallery.png",
+            "score": 0.95442
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "extra-brands/00-query.png",
+        "name": "한국은행",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "80",
+            "confidence": 0.3992,
+            "box": [
+              294,
+              135,
+              346,
+              158
+            ]
+          }
+        ],
+        "box": [
+          0,
+          0,
+          640,
+          640
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "brands/12-gallery.png",
+            "score": 0.53301
+          },
+          "emblem": {
+            "rank": 5,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.581
+          },
+          "paired": {
+            "rank": 3,
+            "top": "brands/12-gallery.png",
+            "score": 0.53301
+          },
+          "both": {
+            "rank": 5,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.581
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "extra-brands/01-query.png",
+        "name": "기업은행",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "C",
+            "confidence": 0.6367,
+            "box": [
+              0,
+              0,
+              141,
+              141
+            ]
+          },
+          {
+            "text": "참!",
+            "confidence": 0.9986,
+            "box": [
+              156,
+              0,
+              209,
+              34
+            ]
+          },
+          {
+            "text": "좋은 은행",
+            "confidence": 0.9682,
+            "box": [
+              209,
+              0,
+              370,
+              38
+            ]
+          },
+          {
+            "text": "IBK 기업은행",
+            "confidence": 0.939,
+            "box": [
+              154,
+              41,
+              640,
+              136
+            ]
+          }
+        ],
+        "box": [
+          5,
+          16,
+          130,
+          136
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.91575
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.98199
+          },
+          "paired": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.91575
+          },
+          "both": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.98199
+          }
+        },
+        "absent": false
+      }
+    ],
+    "gallery": [
+      "brands/00-gallery.png",
+      "brands/01-gallery.png",
+      "brands/02-gallery.png",
+      "brands/03-gallery.png",
+      "brands/04-gallery.png",
+      "brands/06-gallery.png",
+      "brands/08-gallery.png",
+      "brands/09-gallery.png",
+      "brands/10-gallery.png",
+      "brands/12-gallery.png",
+      "brands/14-gallery.png",
+      "brands/15-gallery.png",
+      "brands/17-gallery.png",
+      "extra-brands/00-gallery.png",
+      "extra-brands/01-gallery.png",
+      "extra-brands/02-gallery.png",
+      "extra-brands/10-gallery.png",
+      "extra-brands/12-gallery.png"
+    ]
+  },
+  "composites": {
+    "summary": {
+      "wordmark": {
+        "whole": {
+          "top1": 24,
+          "top5": 24
+        },
+        "emblem": {
+          "top1": 24,
+          "top5": 24
+        },
+        "paired": {
+          "top1": 24,
+          "top5": 24
+        },
+        "both": {
+          "top1": 24,
+          "top5": 24
+        },
+        "n": 24
+      }
+    },
+    "queries": [
+      {
+        "id": "pair-0-0-query",
+        "name": "모아",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9998,
+            "box": [
+              14,
+              12,
+              115,
+              66
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-0-0-ref",
+            "score": 0.95023
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-0-0-ref",
+            "score": 0.97973
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-0-0-ref",
+            "score": 0.95023
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-0-0-ref",
+            "score": 0.97973
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-0-1-query",
+        "name": "모야",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              14,
+              13,
+              114,
+              66
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-0-1-ref",
+            "score": 0.95438
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-0-1-ref",
+            "score": 0.97974
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-0-1-ref",
+            "score": 0.95438
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-0-1-ref",
+            "score": 0.97974
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-0-2-query",
+        "name": "다온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.9972,
+            "box": [
+              14,
+              8,
+              111,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.95444
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.97961
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.95444
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.97961
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-0-3-query",
+        "name": "라온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              10,
+              111,
+              68
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-0-3-ref",
+            "score": 0.94389
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-0-3-ref",
+            "score": 0.97974
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-0-3-ref",
+            "score": 0.94389
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-0-3-ref",
+            "score": 0.97974
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-1-0-query",
+        "name": "모아",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3103,
+            "box": [
+              144,
+              5,
+              225,
+              90
+            ]
+          },
+          {
+            "text": "모아",
+            "confidence": 0.9999,
+            "box": [
+              12,
+              11,
+              116,
+              71
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.96599
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.96599
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.96599
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.96599
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-1-1-query",
+        "name": "모야",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3769,
+            "box": [
+              144,
+              4,
+              225,
+              90
+            ]
+          },
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              13,
+              12,
+              115,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-1-1-ref",
+            "score": 0.96709
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-1-1-ref",
+            "score": 0.96709
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-1-1-ref",
+            "score": 0.96709
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-1-1-ref",
+            "score": 0.96709
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-1-2-query",
+        "name": "다온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3364,
+            "box": [
+              144,
+              4,
+              225,
+              91
+            ]
+          },
+          {
+            "text": "다온",
+            "confidence": 0.9994,
+            "box": [
+              13,
+              10,
+              113,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-1-2-ref",
+            "score": 0.96935
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-1-2-ref",
+            "score": 0.96935
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-1-2-ref",
+            "score": 0.96935
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-1-2-ref",
+            "score": 0.96935
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-1-3-query",
+        "name": "라온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3364,
+            "box": [
+              144,
+              4,
+              225,
+              91
+            ]
+          },
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              13,
+              10,
+              113,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-1-3-ref",
+            "score": 0.96624
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-1-3-ref",
+            "score": 0.96624
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-1-3-ref",
+            "score": 0.96624
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-1-3-ref",
+            "score": 0.96624
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-2-0-query",
+        "name": "모아",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9999,
+            "box": [
+              13,
+              11,
+              115,
+              68
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          214,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-2-0-ref",
+            "score": 0.97002
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-2-0-ref",
+            "score": 0.97775
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-2-0-ref",
+            "score": 0.97002
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-2-0-ref",
+            "score": 0.97775
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-2-1-query",
+        "name": "모야",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.9192,
+            "box": [
+              144,
+              8,
+              221,
+              87
+            ]
+          },
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              12,
+              11,
+              116,
+              71
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          214,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-2-1-ref",
+            "score": 0.97064
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-2-1-ref",
+            "score": 0.97775
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-2-1-ref",
+            "score": 0.97064
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-2-1-ref",
+            "score": 0.97775
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-2-2-query",
+        "name": "다온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.9994,
+            "box": [
+              13,
+              10,
+              111,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          214,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-2-2-ref",
+            "score": 0.97167
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-2-2-ref",
+            "score": 0.97772
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-2-2-ref",
+            "score": 0.97167
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-2-2-ref",
+            "score": 0.97772
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-2-3-query",
+        "name": "라온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9998,
+            "box": [
+              13,
+              10,
+              111,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          214,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-2-3-ref",
+            "score": 0.96591
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-2-3-ref",
+            "score": 0.97774
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-2-3-ref",
+            "score": 0.96591
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-2-3-ref",
+            "score": 0.97774
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-3-0-query",
+        "name": "모아",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.9993,
+            "box": [
+              143,
+              9,
+              222,
+              87
+            ]
+          },
+          {
+            "text": "모아",
+            "confidence": 0.9998,
+            "box": [
+              14,
+              12,
+              116,
+              66
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-3-0-ref",
+            "score": 0.95444
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-3-0-ref",
+            "score": 0.95444
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-3-0-ref",
+            "score": 0.95444
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-3-0-ref",
+            "score": 0.95444
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-3-1-query",
+        "name": "모야",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.9991,
+            "box": [
+              143,
+              9,
+              223,
+              88
+            ]
+          },
+          {
+            "text": "모야",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              13,
+              116,
+              67
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-3-1-ref",
+            "score": 0.95371
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-3-1-ref",
+            "score": 0.95371
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-3-1-ref",
+            "score": 0.95371
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-3-1-ref",
+            "score": 0.95371
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-3-2-query",
+        "name": "다온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.9995,
+            "box": [
+              14,
+              10,
+              113,
+              69
+            ]
+          },
+          {
+            "text": "+",
+            "confidence": 0.9989,
+            "box": [
+              146,
+              11,
+              222,
+              86
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-3-2-ref",
+            "score": 0.95308
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-3-2-ref",
+            "score": 0.95308
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-3-2-ref",
+            "score": 0.95308
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-3-2-ref",
+            "score": 0.95308
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-3-3-query",
+        "name": "라온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.9992,
+            "box": [
+              144,
+              8,
+              224,
+              90
+            ]
+          },
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              11,
+              113,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-3-3-ref",
+            "score": 0.95415
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-3-3-ref",
+            "score": 0.95415
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-3-3-ref",
+            "score": 0.95415
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-3-3-ref",
+            "score": 0.95415
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-4-0-query",
+        "name": "모아",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9999,
+            "box": [
+              13,
+              11,
+              115,
+              68
+            ]
+          }
+        ],
+        "box": [
+          158,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.97033
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.97033
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.97033
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.97033
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-4-1-query",
+        "name": "모야",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              13,
+              12,
+              116,
+              69
+            ]
+          }
+        ],
+        "box": [
+          158,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-4-1-ref",
+            "score": 0.97257
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-4-1-ref",
+            "score": 0.97257
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-4-1-ref",
+            "score": 0.97257
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-4-1-ref",
+            "score": 0.97257
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-4-2-query",
+        "name": "다온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.997,
+            "box": [
+              13,
+              9,
+              113,
+              71
+            ]
+          }
+        ],
+        "box": [
+          158,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-4-2-ref",
+            "score": 0.97111
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-4-2-ref",
+            "score": 0.97111
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-4-2-ref",
+            "score": 0.97111
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-4-2-ref",
+            "score": 0.97111
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-4-3-query",
+        "name": "라온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9993,
+            "box": [
+              13,
+              9,
+              113,
+              71
+            ]
+          }
+        ],
+        "box": [
+          158,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-4-3-ref",
+            "score": 0.96575
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-4-3-ref",
+            "score": 0.96575
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-4-3-ref",
+            "score": 0.96575
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-4-3-ref",
+            "score": 0.96575
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-5-0-query",
+        "name": "모아",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9998,
+            "box": [
+              14,
+              12,
+              115,
+              66
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-5-0-ref",
+            "score": 0.96121
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-5-0-ref",
+            "score": 0.96121
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-5-0-ref",
+            "score": 0.96121
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-5-0-ref",
+            "score": 0.96121
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-5-1-query",
+        "name": "모야",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              14,
+              12,
+              115,
+              66
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-5-1-ref",
+            "score": 0.96108
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-5-1-ref",
+            "score": 0.96108
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-5-1-ref",
+            "score": 0.96108
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-5-1-ref",
+            "score": 0.96108
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-5-2-query",
+        "name": "다온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.999,
+            "box": [
+              15,
+              10,
+              111,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-5-2-ref",
+            "score": 0.95992
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-5-2-ref",
+            "score": 0.95992
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-5-2-ref",
+            "score": 0.95992
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-5-2-ref",
+            "score": 0.95992
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "pair-5-3-query",
+        "name": "라온",
+        "variant": "wordmark",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              10,
+              110,
+              69
+            ]
+          }
+        ],
+        "box": [
+          152,
+          16,
+          216,
+          80
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "pair-5-3-ref",
+            "score": 0.95686
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "pair-5-3-ref",
+            "score": 0.95686
+          },
+          "paired": {
+            "rank": 1,
+            "top": "pair-5-3-ref",
+            "score": 0.95686
+          },
+          "both": {
+            "rank": 1,
+            "top": "pair-5-3-ref",
+            "score": 0.95686
+          }
+        },
+        "absent": false
+      }
+    ],
+    "gallery": [
+      "pair-0-0-ref",
+      "pair-0-1-ref",
+      "pair-0-2-ref",
+      "pair-0-3-ref",
+      "pair-1-0-ref",
+      "pair-1-1-ref",
+      "pair-1-2-ref",
+      "pair-1-3-ref",
+      "pair-2-0-ref",
+      "pair-2-1-ref",
+      "pair-2-2-ref",
+      "pair-2-3-ref",
+      "pair-3-0-ref",
+      "pair-3-1-ref",
+      "pair-3-2-ref",
+      "pair-3-3-ref",
+      "pair-4-0-ref",
+      "pair-4-1-ref",
+      "pair-4-2-ref",
+      "pair-4-3-ref",
+      "pair-5-0-ref",
+      "pair-5-1-ref",
+      "pair-5-2-ref",
+      "pair-5-3-ref"
+    ]
+  },
+  "korean": {
+    "summary": {
+      "unseen-korean": {
+        "whole": {
+          "top1": 30,
+          "top5": 36
+        },
+        "emblem": {
+          "top1": 34,
+          "top5": 36
+        },
+        "paired": {
+          "top1": 30,
+          "top5": 36
+        },
+        "both": {
+          "top1": 34,
+          "top5": 36
+        },
+        "n": 36
+      }
+    },
+    "queries": [
+      {
+        "id": "ring-0-new",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9995,
+            "box": [
+              8,
+              20,
+              100,
+              78
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ring-0-ref",
+            "score": 0.96082
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ring-0-ref",
+            "score": 0.97958
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ring-0-ref",
+            "score": 0.96082
+          },
+          "both": {
+            "rank": 1,
+            "top": "ring-0-ref",
+            "score": 0.97958
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ring-1-new",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              19,
+              100,
+              78
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ring-1-ref",
+            "score": 0.96326
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ring-1-ref",
+            "score": 0.9796
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ring-1-ref",
+            "score": 0.96326
+          },
+          "both": {
+            "rank": 1,
+            "top": "ring-1-ref",
+            "score": 0.9796
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ring-2-new",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "누리",
+            "confidence": 0.9999,
+            "box": [
+              10,
+              18,
+              95,
+              77
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ring-2-ref",
+            "score": 0.96687
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ring-2-ref",
+            "score": 0.9796
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ring-2-ref",
+            "score": 0.96687
+          },
+          "both": {
+            "rank": 1,
+            "top": "ring-2-ref",
+            "score": 0.9796
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ring-3-new",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.7854,
+            "box": [
+              154,
+              16,
+              220,
+              86
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              19,
+              94,
+              77
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ring-3-ref",
+            "score": 0.96499
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ring-3-ref",
+            "score": 0.9796
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ring-3-ref",
+            "score": 0.96499
+          },
+          "both": {
+            "rank": 1,
+            "top": "ring-3-ref",
+            "score": 0.9796
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ring-4-new",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9992,
+            "box": [
+              11,
+              20,
+              99,
+              77
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ring-4-ref",
+            "score": 0.97406
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ring-4-ref",
+            "score": 0.97956
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ring-4-ref",
+            "score": 0.97406
+          },
+          "both": {
+            "rank": 1,
+            "top": "ring-4-ref",
+            "score": 0.97956
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "ring-5-new",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "O",
+            "confidence": 0.8002,
+            "box": [
+              154,
+              16,
+              220,
+              85
+            ]
+          },
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              20,
+              99,
+              77
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "ring-5-ref",
+            "score": 0.96883
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "ring-5-ref",
+            "score": 0.9796
+          },
+          "paired": {
+            "rank": 1,
+            "top": "ring-5-ref",
+            "score": 0.96883
+          },
+          "both": {
+            "rank": 1,
+            "top": "ring-5-ref",
+            "score": 0.9796
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "diamond-0-new",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              9,
+              21,
+              99,
+              77
+            ]
+          }
+        ],
+        "box": [
+          159,
+          23,
+          214,
+          78
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "diamond-0-ref",
+            "score": 0.94713
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "diamond-0-ref",
+            "score": 0.95355
+          },
+          "paired": {
+            "rank": 1,
+            "top": "diamond-0-ref",
+            "score": 0.94713
+          },
+          "both": {
+            "rank": 1,
+            "top": "diamond-0-ref",
+            "score": 0.95355
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "diamond-1-new",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "나람",
+            "confidence": 0.9998,
+            "box": [
+              10,
+              21,
+              99,
+              78
+            ]
+          }
+        ],
+        "box": [
+          159,
+          23,
+          214,
+          78
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "diamond-1-ref",
+            "score": 0.95285
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "diamond-1-ref",
+            "score": 0.95357
+          },
+          "paired": {
+            "rank": 1,
+            "top": "diamond-1-ref",
+            "score": 0.95285
+          },
+          "both": {
+            "rank": 1,
+            "top": "diamond-1-ref",
+            "score": 0.95357
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "diamond-2-new",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              22,
+              93,
+              76
+            ]
+          }
+        ],
+        "box": [
+          159,
+          23,
+          214,
+          78
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "diamond-2-ref",
+            "score": 0.95293
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "diamond-2-ref",
+            "score": 0.95359
+          },
+          "paired": {
+            "rank": 1,
+            "top": "diamond-2-ref",
+            "score": 0.95293
+          },
+          "both": {
+            "rank": 1,
+            "top": "diamond-2-ref",
+            "score": 0.95359
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "diamond-3-new",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              22,
+              94,
+              78
+            ]
+          }
+        ],
+        "box": [
+          159,
+          23,
+          214,
+          78
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "diamond-3-ref",
+            "score": 0.95869
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "diamond-3-ref",
+            "score": 0.95869
+          },
+          "paired": {
+            "rank": 1,
+            "top": "diamond-3-ref",
+            "score": 0.95869
+          },
+          "both": {
+            "rank": 1,
+            "top": "diamond-3-ref",
+            "score": 0.95869
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "diamond-4-new",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9997,
+            "box": [
+              12,
+              23,
+              98,
+              76
+            ]
+          }
+        ],
+        "box": [
+          159,
+          23,
+          214,
+          78
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "diamond-4-ref",
+            "score": 0.9642
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "diamond-4-ref",
+            "score": 0.9642
+          },
+          "paired": {
+            "rank": 1,
+            "top": "diamond-4-ref",
+            "score": 0.9642
+          },
+          "both": {
+            "rank": 1,
+            "top": "diamond-4-ref",
+            "score": 0.9642
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "diamond-5-new",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "!",
+            "confidence": 0.3194,
+            "box": [
+              154,
+              15,
+              220,
+              84
+            ]
+          },
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              21,
+              99,
+              78
+            ]
+          }
+        ],
+        "box": [
+          159,
+          23,
+          214,
+          78
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "diamond-5-ref",
+            "score": 0.9615
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "diamond-5-ref",
+            "score": 0.9615
+          },
+          "paired": {
+            "rank": 1,
+            "top": "diamond-5-ref",
+            "score": 0.9615
+          },
+          "both": {
+            "rank": 1,
+            "top": "diamond-5-ref",
+            "score": 0.9615
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "triangle-0-new",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "box": [
+          158,
+          23,
+          204,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "star-0-ref",
+            "score": 0.9451
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "triangle-0-ref",
+            "score": 0.95768
+          },
+          "paired": {
+            "rank": 5,
+            "top": "star-0-ref",
+            "score": 0.9451
+          },
+          "both": {
+            "rank": 1,
+            "top": "triangle-0-ref",
+            "score": 0.95768
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "triangle-1-new",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "box": [
+          158,
+          23,
+          204,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "star-1-ref",
+            "score": 0.95177
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "triangle-1-ref",
+            "score": 0.9577
+          },
+          "paired": {
+            "rank": 3,
+            "top": "star-1-ref",
+            "score": 0.95177
+          },
+          "both": {
+            "rank": 1,
+            "top": "triangle-1-ref",
+            "score": 0.9577
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "triangle-2-new",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              10,
+              20,
+              94,
+              76
+            ]
+          }
+        ],
+        "box": [
+          158,
+          23,
+          204,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "star-2-ref",
+            "score": 0.95683
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "triangle-2-ref",
+            "score": 0.95771
+          },
+          "paired": {
+            "rank": 3,
+            "top": "star-2-ref",
+            "score": 0.95683
+          },
+          "both": {
+            "rank": 1,
+            "top": "triangle-2-ref",
+            "score": 0.95771
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "triangle-3-new",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "우리",
+            "confidence": 0.9999,
+            "box": [
+              12,
+              22,
+              93,
+              76
+            ]
+          }
+        ],
+        "box": [
+          158,
+          23,
+          204,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "diamond-3-ref",
+            "score": 0.95561
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "triangle-3-ref",
+            "score": 0.9577
+          },
+          "paired": {
+            "rank": 3,
+            "top": "diamond-3-ref",
+            "score": 0.95561
+          },
+          "both": {
+            "rank": 1,
+            "top": "triangle-3-ref",
+            "score": 0.9577
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "triangle-4-new",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "보람",
+            "confidence": 0.9998,
+            "box": [
+              12,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "box": [
+          158,
+          23,
+          204,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 3,
+            "top": "star-4-ref",
+            "score": 0.96416
+          },
+          "emblem": {
+            "rank": 3,
+            "top": "star-4-ref",
+            "score": 0.96416
+          },
+          "paired": {
+            "rank": 3,
+            "top": "star-4-ref",
+            "score": 0.96416
+          },
+          "both": {
+            "rank": 3,
+            "top": "star-4-ref",
+            "score": 0.96416
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "triangle-5-new",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              9,
+              20,
+              99,
+              76
+            ]
+          }
+        ],
+        "box": [
+          158,
+          23,
+          204,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 5,
+            "top": "star-5-ref",
+            "score": 0.96167
+          },
+          "emblem": {
+            "rank": 4,
+            "top": "star-5-ref",
+            "score": 0.96167
+          },
+          "paired": {
+            "rank": 5,
+            "top": "star-5-ref",
+            "score": 0.96167
+          },
+          "both": {
+            "rank": 4,
+            "top": "star-5-ref",
+            "score": 0.96167
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cross-0-new",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              23,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cross-0-ref",
+            "score": 0.94248
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cross-0-ref",
+            "score": 0.94536
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cross-0-ref",
+            "score": 0.94248
+          },
+          "both": {
+            "rank": 1,
+            "top": "cross-0-ref",
+            "score": 0.94536
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cross-1-new",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              21,
+              99,
+              75
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cross-1-ref",
+            "score": 0.94207
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cross-1-ref",
+            "score": 0.94539
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cross-1-ref",
+            "score": 0.94207
+          },
+          "both": {
+            "rank": 1,
+            "top": "cross-1-ref",
+            "score": 0.94539
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cross-2-new",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              21,
+              93,
+              73
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cross-2-ref",
+            "score": 0.94708
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cross-2-ref",
+            "score": 0.94708
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cross-2-ref",
+            "score": 0.94708
+          },
+          "both": {
+            "rank": 1,
+            "top": "cross-2-ref",
+            "score": 0.94708
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cross-3-new",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8582,
+            "box": [
+              153,
+              17,
+              221,
+              83
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              22,
+              93,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cross-3-ref",
+            "score": 0.94917
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cross-3-ref",
+            "score": 0.94917
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cross-3-ref",
+            "score": 0.94917
+          },
+          "both": {
+            "rank": 1,
+            "top": "cross-3-ref",
+            "score": 0.94917
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cross-4-new",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9998,
+            "box": [
+              12,
+              23,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cross-4-ref",
+            "score": 0.94993
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cross-4-ref",
+            "score": 0.94993
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cross-4-ref",
+            "score": 0.94993
+          },
+          "both": {
+            "rank": 1,
+            "top": "cross-4-ref",
+            "score": 0.94993
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "cross-5-new",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.8293,
+            "box": [
+              155,
+              17,
+              220,
+              82
+            ]
+          },
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              21,
+              99,
+              75
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "cross-5-ref",
+            "score": 0.95357
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "cross-5-ref",
+            "score": 0.95357
+          },
+          "paired": {
+            "rank": 1,
+            "top": "cross-5-ref",
+            "score": 0.95357
+          },
+          "both": {
+            "rank": 1,
+            "top": "cross-5-ref",
+            "score": 0.95357
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bars-0-new",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bars-0-ref",
+            "score": 0.9434
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bars-0-ref",
+            "score": 0.9434
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bars-0-ref",
+            "score": 0.9434
+          },
+          "both": {
+            "rank": 1,
+            "top": "bars-0-ref",
+            "score": 0.9434
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bars-1-new",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              12,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bars-1-ref",
+            "score": 0.94549
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bars-1-ref",
+            "score": 0.94549
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bars-1-ref",
+            "score": 0.94549
+          },
+          "both": {
+            "rank": 1,
+            "top": "bars-1-ref",
+            "score": 0.94549
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bars-2-new",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              19,
+              94,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bars-2-ref",
+            "score": 0.94155
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bars-2-ref",
+            "score": 0.94155
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bars-2-ref",
+            "score": 0.94155
+          },
+          "both": {
+            "rank": 1,
+            "top": "bars-2-ref",
+            "score": 0.94155
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bars-3-new",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              20,
+              93,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bars-3-ref",
+            "score": 0.95297
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bars-3-ref",
+            "score": 0.95297
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bars-3-ref",
+            "score": 0.95297
+          },
+          "both": {
+            "rank": 1,
+            "top": "bars-3-ref",
+            "score": 0.95297
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bars-4-new",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "보람",
+            "confidence": 0.9996,
+            "box": [
+              12,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bars-4-ref",
+            "score": 0.95575
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bars-4-ref",
+            "score": 0.95575
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bars-4-ref",
+            "score": 0.95575
+          },
+          "both": {
+            "rank": 1,
+            "top": "bars-4-ref",
+            "score": 0.95575
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "bars-5-new",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              11,
+              21,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          158,
+          22,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "bars-5-ref",
+            "score": 0.95916
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "bars-5-ref",
+            "score": 0.95916
+          },
+          "paired": {
+            "rank": 1,
+            "top": "bars-5-ref",
+            "score": 0.95916
+          },
+          "both": {
+            "rank": 1,
+            "top": "bars-5-ref",
+            "score": 0.95916
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "star-0-new",
+        "name": "가람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "×",
+            "confidence": 0.448,
+            "box": [
+              156,
+              16,
+              216,
+              85
+            ]
+          },
+          {
+            "text": "가람",
+            "confidence": 0.9996,
+            "box": [
+              10,
+              22,
+              98,
+              75
+            ]
+          }
+        ],
+        "box": [
+          161,
+          23,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "star-0-ref",
+            "score": 0.9659
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "star-0-ref",
+            "score": 0.97817
+          },
+          "paired": {
+            "rank": 1,
+            "top": "star-0-ref",
+            "score": 0.9659
+          },
+          "both": {
+            "rank": 1,
+            "top": "star-0-ref",
+            "score": 0.97817
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "star-1-new",
+        "name": "나람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "나람",
+            "confidence": 0.9999,
+            "box": [
+              10,
+              20,
+              99,
+              76
+            ]
+          }
+        ],
+        "box": [
+          161,
+          23,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "star-1-ref",
+            "score": 0.96786
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "star-1-ref",
+            "score": 0.97818
+          },
+          "paired": {
+            "rank": 1,
+            "top": "star-1-ref",
+            "score": 0.96786
+          },
+          "both": {
+            "rank": 1,
+            "top": "star-1-ref",
+            "score": 0.97818
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "star-2-new",
+        "name": "누리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "누리",
+            "confidence": 1.0,
+            "box": [
+              11,
+              20,
+              94,
+              74
+            ]
+          }
+        ],
+        "box": [
+          161,
+          23,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "star-2-ref",
+            "score": 0.97218
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "star-2-ref",
+            "score": 0.97819
+          },
+          "paired": {
+            "rank": 1,
+            "top": "star-2-ref",
+            "score": 0.97218
+          },
+          "both": {
+            "rank": 1,
+            "top": "star-2-ref",
+            "score": 0.97819
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "star-3-new",
+        "name": "우리",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "×",
+            "confidence": 0.3302,
+            "box": [
+              155,
+              15,
+              219,
+              87
+            ]
+          },
+          {
+            "text": "우리",
+            "confidence": 1.0,
+            "box": [
+              12,
+              22,
+              93,
+              74
+            ]
+          }
+        ],
+        "box": [
+          161,
+          23,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "star-3-ref",
+            "score": 0.97203
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "star-3-ref",
+            "score": 0.97819
+          },
+          "paired": {
+            "rank": 1,
+            "top": "star-3-ref",
+            "score": 0.97203
+          },
+          "both": {
+            "rank": 1,
+            "top": "star-3-ref",
+            "score": 0.97819
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "star-4-new",
+        "name": "보람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "×",
+            "confidence": 0.4018,
+            "box": [
+              157,
+              17,
+              215,
+              84
+            ]
+          },
+          {
+            "text": "보람",
+            "confidence": 0.9998,
+            "box": [
+              12,
+              23,
+              98,
+              74
+            ]
+          }
+        ],
+        "box": [
+          161,
+          23,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "star-4-ref",
+            "score": 0.97459
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "star-4-ref",
+            "score": 0.97818
+          },
+          "paired": {
+            "rank": 1,
+            "top": "star-4-ref",
+            "score": 0.97459
+          },
+          "both": {
+            "rank": 1,
+            "top": "star-4-ref",
+            "score": 0.97818
+          }
+        },
+        "absent": false
+      },
+      {
+        "id": "star-5-new",
+        "name": "사람",
+        "variant": "unseen-korean",
+        "words": [
+          {
+            "text": "사람",
+            "confidence": 0.9999,
+            "box": [
+              10,
+              21,
+              99,
+              76
+            ]
+          }
+        ],
+        "box": [
+          161,
+          23,
+          215,
+          79
+        ],
+        "exact_gallery_pixels": false,
+        "methods": {
+          "whole": {
+            "rank": 1,
+            "top": "star-5-ref",
+            "score": 0.97588
+          },
+          "emblem": {
+            "rank": 1,
+            "top": "star-5-ref",
+            "score": 0.97818
+          },
+          "paired": {
+            "rank": 1,
+            "top": "star-5-ref",
+            "score": 0.97588
+          },
+          "both": {
+            "rank": 1,
+            "top": "star-5-ref",
+            "score": 0.97818
+          }
+        },
+        "absent": false
+      }
+    ],
+    "gallery": [
+      "ring-0-ref",
+      "ring-1-ref",
+      "ring-2-ref",
+      "ring-3-ref",
+      "ring-4-ref",
+      "ring-5-ref",
+      "diamond-0-ref",
+      "diamond-1-ref",
+      "diamond-2-ref",
+      "diamond-3-ref",
+      "diamond-4-ref",
+      "diamond-5-ref",
+      "triangle-0-ref",
+      "triangle-1-ref",
+      "triangle-2-ref",
+      "triangle-3-ref",
+      "triangle-4-ref",
+      "triangle-5-ref",
+      "cross-0-ref",
+      "cross-1-ref",
+      "cross-2-ref",
+      "cross-3-ref",
+      "cross-4-ref",
+      "cross-5-ref",
+      "bars-0-ref",
+      "bars-1-ref",
+      "bars-2-ref",
+      "bars-3-ref",
+      "bars-4-ref",
+      "bars-5-ref",
+      "star-0-ref",
+      "star-1-ref",
+      "star-2-ref",
+      "star-3-ref",
+      "star-4-ref",
+      "star-5-ref"
+    ]
+  }
+}

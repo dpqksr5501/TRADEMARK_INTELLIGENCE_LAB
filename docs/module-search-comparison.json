@@ -1,0 +1,2653 @@
+{
+  "brands": {
+    "gallery": [
+      {
+        "name": "대한항공",
+        "role": "gallery",
+        "file": "00-gallery.png",
+        "title": "File:Korean Air 2025.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Korean_Air_2025.svg",
+        "license": "Public domain",
+        "author": "Korean Air (designed by Lippincott)",
+        "raw_sha": "1f6d4689232d0d4c216ddbc4d45a76c672cee8b239fb284eb42e07b1424c618d",
+        "pixels": "050d53481af9bac73c9570edcc778e561da7d05a5bbc68787142ae6c24274dd1",
+        "id": "brands/00-gallery.png"
+      },
+      {
+        "name": "농심",
+        "role": "gallery",
+        "file": "01-gallery.png",
+        "title": "File:Nongshim Logo (english).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nongshim_Logo_(english).svg",
+        "license": "Public domain",
+        "author": "Nong Shim Ltd.",
+        "raw_sha": "63f1a72a61532f482c83d0ffcef348615862ab9fc48d4999410743111f7b2c07",
+        "pixels": "e57379edb8a66ab8d0b8c147cd11a5c861230c6a64dc85cafc1c908839618d9f",
+        "id": "brands/01-gallery.png"
+      },
+      {
+        "name": "신한은행",
+        "role": "gallery",
+        "file": "02-gallery.png",
+        "title": "File:Shinhan Bank Logo (ENG).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Shinhan_Bank_Logo_(ENG).svg",
+        "license": "Public domain",
+        "author": "Shinhan Bank",
+        "raw_sha": "0d5dde9c7d8bc7281ee2e101b495ef56e475d72739b29c36f832d30f34b01806",
+        "pixels": "b2f2fdc02480e07ef90b6a4323bb84b010c27c125867eb4c3e518aa46f833992",
+        "id": "brands/02-gallery.png"
+      },
+      {
+        "name": "하나은행",
+        "role": "gallery",
+        "file": "03-gallery.png",
+        "title": "File:Hana Bank Logo (eng).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hana_Bank_Logo_(eng).svg",
+        "license": "Public domain",
+        "author": "Hana Bank",
+        "raw_sha": "ca4c322a78888dc5954f3de41d0c5ae12b0948c9417b40bf40608be23070bff9",
+        "pixels": "74f0e6c99bd35f1aaecc5201f202ebcad5996febfdf8b6bafe860fda6f041997",
+        "id": "brands/03-gallery.png"
+      },
+      {
+        "name": "현대자동차",
+        "role": "gallery",
+        "file": "04-gallery.png",
+        "title": "File:Hyundai Motor Company logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg",
+        "license": "Public domain",
+        "author": "Hyundai Motor Company",
+        "raw_sha": "03cda6235efc7bdac40c8c3eb34824d007fc69143e0b130dd45ec07d846cdfa0",
+        "pixels": "5b73b260a8d105b2d540cc1a7c68b52b544fd496b0b757b9a3e444b2cefb88bf",
+        "id": "brands/04-gallery.png"
+      },
+      {
+        "name": "중앙일보",
+        "role": "gallery",
+        "file": "06-gallery.png",
+        "title": "File:The JoongAng logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_JoongAng_logo.svg",
+        "license": "Public domain",
+        "author": "중앙일보",
+        "raw_sha": "f5cb72cb0e45ead00051245e3678ecb25d5edfb3af8ac69b783c981aaac754b2",
+        "pixels": "05fe9d679e754e1cfbd3377f684a5466b1d6ccfd09c1c1a08cbd74e2254924be",
+        "id": "brands/06-gallery.png"
+      },
+      {
+        "name": "카카오뱅크",
+        "role": "gallery",
+        "file": "08-gallery.png",
+        "title": "File:KakaoBank logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:KakaoBank_logo.svg",
+        "license": "Public domain",
+        "author": "Kakao Corp.",
+        "raw_sha": "49bce1fcad51e3c23812fd66338914ff9a1739c90e6da43c07ac3c28d632cbb8",
+        "pixels": "6cc9c09ae32a49e83b9c8ae803cd4af9735535f1e4d4212879471f389b72fede",
+        "id": "brands/08-gallery.png"
+      },
+      {
+        "name": "서울우유",
+        "role": "gallery",
+        "file": "09-gallery.png",
+        "title": "File:Seoul milk logo.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Seoul_milk_logo.png",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author",
+        "raw_sha": "e70a4d325bc899097134e40c7f3e1469ced19995b66eaf0e7bbce381541cb852",
+        "pixels": "c25e51d75bb02297b5f66817bb210c29cb00ac8052c6c6d7a2540e636148c26f",
+        "id": "brands/09-gallery.png"
+      },
+      {
+        "name": "경향신문",
+        "role": "gallery",
+        "file": "10-gallery.png",
+        "title": "File:The kyunghyang shinmun logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_kyunghyang_shinmun_logo.svg",
+        "license": "Public domain",
+        "author": "Kyunghyang Shinmun",
+        "raw_sha": "57d3d777d1f4897a839bf3b3fa71f85401192b9944b6ee1cf96cce3025bcd2d1",
+        "pixels": "cf747f27780d38d193403047dc56654cfcf97e0abf6b2373b2c920aead353629",
+        "id": "brands/10-gallery.png"
+      },
+      {
+        "name": "서울방송",
+        "role": "gallery",
+        "file": "12-gallery.png",
+        "title": "File:Seoul Broadcasting System logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Seoul_Broadcasting_System_logo.svg",
+        "license": "Public domain",
+        "author": "Seoul Broadcasting System",
+        "raw_sha": "4f8a7e86725c1c92b0988d1f5b2b66501e2e9e50088b6ba44a5f9cb8a98510e7",
+        "pixels": "82c5dfe0f862fbc838855c7458f963daa3c7aac002243d45289d1dcf03d4097b",
+        "id": "brands/12-gallery.png"
+      },
+      {
+        "name": "아시아나항공",
+        "role": "gallery",
+        "file": "14-gallery.png",
+        "title": "File:Asiana Airlines.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg",
+        "license": "Public domain",
+        "author": "Asiana Airlines",
+        "raw_sha": "64fac17da5f9e2c3d45c7441c1b9bcfa8ac33547326530d888d89bcbdc20d2d2",
+        "pixels": "0d92d91ebf59c65aa3022daac3c1608981ad3a322a5432fe7acef090cc2b32b4",
+        "id": "brands/14-gallery.png"
+      },
+      {
+        "name": "문화방송",
+        "role": "gallery",
+        "file": "15-gallery.png",
+        "title": "File:Munhwa Broadcasting Corporation.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Munhwa_Broadcasting_Corporation.svg",
+        "license": "Public domain",
+        "author": "Munhwa Broadcasting Corporation",
+        "raw_sha": "b9c98ff44d5cec3f5b8cb3a52382f7f29098802352d1957c675d5e53d5741ad9",
+        "pixels": "aa0b457e22eaa73027df477fb3f120e6c9a77c3d5c84a7f5cbd3afe9fb66139f",
+        "id": "brands/15-gallery.png"
+      },
+      {
+        "name": "동아일보",
+        "role": "gallery",
+        "file": "17-gallery.png",
+        "title": "File:Dong-a Ilbo logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Dong-a_Ilbo_logo.svg",
+        "license": "Public domain",
+        "author": "The Dong-a Ilbo",
+        "raw_sha": "6f19045256afffe121065dc99036ccada11cb8053db29b3a5d5593c57599c471",
+        "pixels": "dc6e4e992abac7a1e916bdca2547ad5c7a09dfd0d228c92d9fbdbe0b45f63929",
+        "id": "brands/17-gallery.png"
+      },
+      {
+        "name": "한국은행",
+        "role": "gallery",
+        "file": "00-gallery.png",
+        "title": "File:Bank of Korea Logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo.svg",
+        "license": "Public domain",
+        "author": "Bank of Korea",
+        "raw_sha": "549d78dca2fdf35030001803071169e6a731c59571810d02efa6deb4d3d85bae",
+        "pixels": "6d1751b38cdc18d464cbf6c2917165c284965acb5d8720bf836c42780d4705ba",
+        "id": "extra-brands/00-gallery.png"
+      },
+      {
+        "name": "기업은행",
+        "role": "gallery",
+        "file": "01-gallery.png",
+        "title": "File:Industrial Bank of Korea Logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Industrial_Bank_of_Korea_Logo.svg",
+        "license": "Public domain",
+        "author": "Industrial Bank of Korea",
+        "raw_sha": "a56ad0a0d66cc00fb5548280fd9bc077050e4e3c6a1638868043615ac91405d2",
+        "pixels": "e7ae9796f7ee2827826854f357c430a60677a54c08de6a4ba12dab4c5332197c",
+        "id": "extra-brands/01-gallery.png"
+      },
+      {
+        "name": "한국일보",
+        "role": "gallery",
+        "file": "02-gallery.png",
+        "title": "File:Hankook Ilbo Logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hankook_Ilbo_Logo.svg",
+        "license": "Public domain",
+        "author": "Hankook Ilbo",
+        "raw_sha": "bdeb8abdd2077df37e0bb598da6f299008913f656e78a5a2fc4f7b7c1a0e483a",
+        "pixels": "3fc710124e800cc44e51e6a6372aa4eb6ddad1ac383b4c7a2bfc0c74974262ef",
+        "id": "extra-brands/02-gallery.png"
+      },
+      {
+        "name": "조선일보",
+        "role": "gallery",
+        "file": "10-gallery.png",
+        "title": "File:Chosun IIbo Logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Chosun_IIbo_Logo.svg",
+        "license": "Public domain",
+        "author": "조선미디어그룹",
+        "raw_sha": "55fb21cc33fc4dc8c640ec57eb43d51aed528f637a6ef345fa1502c2c097e4ef",
+        "pixels": "f74d813b48efeaa773afddd632792035b205f826c0c3ef96b67e18f6e6259512",
+        "id": "extra-brands/10-gallery.png"
+      },
+      {
+        "name": "삼성전자",
+        "role": "gallery",
+        "file": "12-gallery.png",
+        "title": "File:Samsung wordmark.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+        "license": "Public domain",
+        "author": "Samsung",
+        "raw_sha": "7c1a09ef9076d86b6a0ce37b60dac50f666db4abf016f5dea7ae790b082f2575",
+        "pixels": "eab6db424c359f54787c8098131d597bb73810cac66338cdb363cbcee694ac21",
+        "id": "extra-brands/12-gallery.png"
+      }
+    ],
+    "sources": [
+      {
+        "name": "대한항공",
+        "role": "query",
+        "file": "00-query.png",
+        "title": "File:Korean Air logo (Hangul).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Korean_Air_logo_(Hangul).svg",
+        "license": "Public domain",
+        "author": "Korean Air",
+        "raw_sha": "c19a0293572ee38e2a2d11011c8e2aa440c8e25ab83f5080c92cd16e3e064ed9",
+        "pixels": "5862b0e83860fd794d3d8e5a54b1e377d39a889d2ba41337bbac4353613ceb07",
+        "id": "brands/00-query.png"
+      },
+      {
+        "name": "농심",
+        "role": "query",
+        "file": "01-query.png",
+        "title": "File:Nongshim Logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nongshim_Logo.svg",
+        "license": "Public domain",
+        "author": "Nong Shim Ltd.",
+        "raw_sha": "173f5ba943fb146de8e02ace40630e93c4573628e0c91ae2e317c129729e4baa",
+        "pixels": "ef61b02ea2140fae0580c320ac13b40e7e08837404a1abfc4193bd725fa84953",
+        "id": "brands/01-query.png"
+      },
+      {
+        "name": "신한은행",
+        "role": "query",
+        "file": "02-query.png",
+        "title": "File:Shinhan Bank logo.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Shinhan_Bank_logo.png",
+        "license": "Public domain",
+        "author": "Shinhan Bank",
+        "raw_sha": "b17cb5ad175b8d7934646066d2e51a7a15cd396d4de66a860835114d2bed6bf2",
+        "pixels": "82873bfce32a69f7c1c50a7430fb0a69bf52b58e434d5fefbc44076cc5c92ae3",
+        "id": "brands/02-query.png"
+      },
+      {
+        "name": "하나은행",
+        "role": "query",
+        "file": "03-query.png",
+        "title": "File:Hana Bank Logo (kor).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hana_Bank_Logo_(kor).svg",
+        "license": "Public domain",
+        "author": "Hana Bank",
+        "raw_sha": "b4e9c70f2f89c1a7e1aacf735b15c915845f5adc1c89780b75315c6bfa14a916",
+        "pixels": "87d832f8871023e2a262327c6e6a33f8d8a373fc8616eea55822c2e13f8bd28b",
+        "id": "brands/03-query.png"
+      },
+      {
+        "name": "현대자동차",
+        "role": "query",
+        "file": "04-query.png",
+        "title": "File:Hyundai Motor logo-Hangul (1984-1992).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_logo-Hangul_(1984-1992).svg",
+        "license": "CC0",
+        "author": "Hyundai Motor Company",
+        "raw_sha": "950f30c2478c6711d098e2e7e2e5a99147d37b4a5e96b9bb27362f1e14f44095",
+        "pixels": "9dadda94223c7485f4ff335fa89f6865dfc51efa74b2f07f920f623041bb2a19",
+        "id": "brands/04-query.png"
+      },
+      {
+        "name": "삼성전자",
+        "role": "query",
+        "file": "05-query.png",
+        "title": "File:Samsung Electronics logo (hangul).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Samsung_Electronics_logo_(hangul).svg",
+        "license": "Public domain",
+        "author": "Samsung Electronics",
+        "raw_sha": "158d044de04a66467e81373e2994ec32f8eed6501ccc4bf41cdc52142b9c1a5e",
+        "pixels": "1a20a0944c7598663d72bb71d9031a0a8919b4481a7c1f10759c5bb00427c1ca",
+        "id": "brands/05-query.png"
+      },
+      {
+        "name": "중앙일보",
+        "role": "query",
+        "file": "06-query.png",
+        "title": "File:중앙일보CI.png",
+        "source": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4CI.png",
+        "license": "CC BY-SA 4.0",
+        "author": "중앙일보사이트",
+        "raw_sha": "e2821df425098987a96ef78858a9498381b1c68d4683c5e524544ba6b26a5c39",
+        "pixels": "915e0ab70548837c4d8a22c27b231c7b4955c0702a8b38abfb2985e0d24c6f60",
+        "id": "brands/06-query.png"
+      },
+      {
+        "name": "한국은행",
+        "role": "query",
+        "file": "00-query.png",
+        "title": "File:Bank of Korea Logo (1946-2010).svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Logo_(1946-2010).svg",
+        "license": "Public domain",
+        "author": "한국은행",
+        "raw_sha": "8cb7d519b3e118611abae69311fcb889c6a72c6109bb7a17a19065ccd0580f20",
+        "pixels": "422c754ce653c4077bfdc572953f7e4012d9aa917c753fa4c252b5741f69ee7f",
+        "id": "extra-brands/00-query.png"
+      },
+      {
+        "name": "기업은행",
+        "role": "query",
+        "file": "01-query.png",
+        "title": "File:Industrial Bank of Korea Hangul logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Industrial_Bank_of_Korea_Hangul_logo.svg",
+        "license": "Public domain",
+        "author": "Industrial Bank of Korea",
+        "raw_sha": "1fae297baed6cf3e60a4c1f563f174d3995d0e6a87e114b3f4391b4238678e81",
+        "pixels": "49217116ae20385d41c5e3ab8ec8836665a7688176ea1594ed8e7546724c7069",
+        "id": "extra-brands/01-query.png"
+      }
+    ],
+    "queries": [
+      {
+        "query": "brands/00-query.png",
+        "expected": "대한항공",
+        "name": "대한항공",
+        "words": [
+          {
+            "text": "대 한항 공",
+            "confidence": 0.7979,
+            "box": [
+              142,
+              13,
+              640,
+              103
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.9267
+          },
+          "whole": {
+            "rank": 4,
+            "top": "brands/04-gallery.png",
+            "score": 0.927
+          },
+          "shared": {
+            "rank": 5,
+            "top": "brands/09-gallery.png",
+            "score": 0.8921
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.7979
+          },
+          "hybrid": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.9676
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.9516
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "brands/00-gallery.png",
+            "score": 0.9223
+          }
+        }
+      },
+      {
+        "query": "brands/01-query.png",
+        "expected": "농심",
+        "name": "농심",
+        "words": [
+          {
+            "text": "ㅇ",
+            "confidence": 0.5544,
+            "box": [
+              4,
+              4,
+              251,
+              197
+            ]
+          },
+          {
+            "text": "농심",
+            "confidence": 0.9901,
+            "box": [
+              237,
+              20,
+              640,
+              200
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 11,
+            "top": "brands/17-gallery.png",
+            "score": 0.7284
+          },
+          "whole": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.8854
+          },
+          "shared": {
+            "rank": 2,
+            "top": "brands/10-gallery.png",
+            "score": 0.8354
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.9901
+          },
+          "hybrid": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.8788
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.9648
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "brands/01-gallery.png",
+            "score": 0.9424
+          }
+        }
+      },
+      {
+        "query": "brands/02-query.png",
+        "expected": "신한은행",
+        "name": "신한은행",
+        "words": [
+          {
+            "text": "신한은행",
+            "confidence": 0.9996,
+            "box": [
+              184,
+              11,
+              578,
+              121
+            ]
+          },
+          {
+            "text": "SHINHAN BANK",
+            "confidence": 0.9913,
+            "box": [
+              200,
+              119,
+              577,
+              158
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 3,
+            "top": "extra-brands/12-gallery.png",
+            "score": 0.8844
+          },
+          "whole": {
+            "rank": 2,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.9073
+          },
+          "shared": {
+            "rank": 3,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.8602
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.9996
+          },
+          "hybrid": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.9623
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.9612
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "brands/02-gallery.png",
+            "score": 0.9417
+          }
+        }
+      },
+      {
+        "query": "brands/03-query.png",
+        "expected": "하나은행",
+        "name": "하나은행",
+        "words": [
+          {
+            "text": "하나은행",
+            "confidence": 0.987,
+            "box": [
+              189,
+              27,
+              640,
+              171
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 4,
+            "top": "extra-brands/12-gallery.png",
+            "score": 0.9341
+          },
+          "whole": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.9175
+          },
+          "shared": {
+            "rank": 2,
+            "top": "brands/10-gallery.png",
+            "score": 0.8602
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.987
+          },
+          "hybrid": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.97
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.9745
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "brands/03-gallery.png",
+            "score": 0.9523
+          }
+        }
+      },
+      {
+        "query": "brands/04-query.png",
+        "expected": "현대자동차",
+        "name": "현대자동차",
+        "words": [
+          {
+            "text": "현대자동차",
+            "confidence": 0.9908,
+            "box": [
+              167,
+              4,
+              636,
+              72
+            ]
+          },
+          {
+            "text": "H",
+            "confidence": 0.882,
+            "box": [
+              13,
+              11,
+              147,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 2,
+            "top": "brands/00-gallery.png",
+            "score": 0.9423
+          },
+          "whole": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.923
+          },
+          "shared": {
+            "rank": 2,
+            "top": "brands/09-gallery.png",
+            "score": 0.8812
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.9908
+          },
+          "hybrid": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.9791
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.9764
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "brands/04-gallery.png",
+            "score": 0.955
+          }
+        }
+      },
+      {
+        "query": "brands/05-query.png",
+        "expected": "삼성전자",
+        "name": "삼성전자",
+        "words": [
+          {
+            "text": "SAMSUNG",
+            "confidence": 0.9982,
+            "box": [
+              61,
+              48,
+              443,
+              116
+            ]
+          },
+          {
+            "text": "1전지",
+            "confidence": 0.8253,
+            "box": [
+              498,
+              157,
+              631,
+              229
+            ]
+          },
+          {
+            "text": "©",
+            "confidence": 0.4132,
+            "box": [
+              523,
+              201,
+              535,
+              209
+            ]
+          }
+        ],
+        "has_name": false,
+        "methods": {
+          "visual": {
+            "rank": 2,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.8487
+          },
+          "whole": {
+            "rank": 10,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.8955
+          },
+          "shared": {
+            "rank": 8,
+            "top": "brands/04-gallery.png",
+            "score": 0.7878
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "extra-brands/12-gallery.png",
+            "score": 0.2358
+          },
+          "hybrid": {
+            "rank": 2,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.8487
+          },
+          "whole_hybrid": {
+            "rank": 10,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.8955
+          },
+          "shared_hybrid": {
+            "rank": 8,
+            "top": "brands/04-gallery.png",
+            "score": 0.7878
+          }
+        }
+      },
+      {
+        "query": "brands/06-query.png",
+        "expected": "중앙일보",
+        "name": "중앙일보",
+        "words": [
+          {
+            "text": "이r일",
+            "confidence": 0.5448,
+            "box": [
+              51,
+              4,
+              166,
+              29
+            ]
+          }
+        ],
+        "has_name": false,
+        "methods": {
+          "visual": {
+            "rank": 14,
+            "top": "brands/03-gallery.png",
+            "score": 0.8979
+          },
+          "whole": {
+            "rank": 17,
+            "top": "brands/10-gallery.png",
+            "score": 0.9544
+          },
+          "shared": {
+            "rank": 18,
+            "top": "brands/10-gallery.png",
+            "score": 0.941
+          },
+          "ocr": {
+            "rank": 4,
+            "top": "brands/06-gallery.png",
+            "score": 0.1557
+          },
+          "hybrid": {
+            "rank": 14,
+            "top": "brands/03-gallery.png",
+            "score": 0.8979
+          },
+          "whole_hybrid": {
+            "rank": 17,
+            "top": "brands/10-gallery.png",
+            "score": 0.9544
+          },
+          "shared_hybrid": {
+            "rank": 18,
+            "top": "brands/10-gallery.png",
+            "score": 0.941
+          }
+        }
+      },
+      {
+        "query": "extra-brands/00-query.png",
+        "expected": "한국은행",
+        "name": "한국은행",
+        "words": [
+          {
+            "text": "80",
+            "confidence": 0.3992,
+            "box": [
+              294,
+              135,
+              346,
+              158
+            ]
+          }
+        ],
+        "has_name": false,
+        "methods": {
+          "visual": {
+            "rank": 7,
+            "top": "extra-brands/02-gallery.png",
+            "score": 0.5467
+          },
+          "whole": {
+            "rank": 3,
+            "top": "brands/12-gallery.png",
+            "score": 0.533
+          },
+          "shared": {
+            "rank": 3,
+            "top": "brands/12-gallery.png",
+            "score": 0.524
+          },
+          "ocr": {
+            "rank": 18,
+            "top": null,
+            "score": 0.0
+          },
+          "hybrid": {
+            "rank": 7,
+            "top": "extra-brands/02-gallery.png",
+            "score": 0.5467
+          },
+          "whole_hybrid": {
+            "rank": 3,
+            "top": "brands/12-gallery.png",
+            "score": 0.533
+          },
+          "shared_hybrid": {
+            "rank": 3,
+            "top": "brands/12-gallery.png",
+            "score": 0.524
+          }
+        }
+      },
+      {
+        "query": "extra-brands/01-query.png",
+        "expected": "기업은행",
+        "name": "기업은행",
+        "words": [
+          {
+            "text": "C",
+            "confidence": 0.6367,
+            "box": [
+              0,
+              0,
+              141,
+              141
+            ]
+          },
+          {
+            "text": "참!",
+            "confidence": 0.9986,
+            "box": [
+              156,
+              0,
+              209,
+              34
+            ]
+          },
+          {
+            "text": "좋은 은행",
+            "confidence": 0.9682,
+            "box": [
+              209,
+              0,
+              370,
+              38
+            ]
+          },
+          {
+            "text": "IBK 기업은행",
+            "confidence": 0.939,
+            "box": [
+              154,
+              41,
+              640,
+              136
+            ]
+          }
+        ],
+        "has_name": false,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.9028
+          },
+          "whole": {
+            "rank": 7,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.8882
+          },
+          "shared": {
+            "rank": 6,
+            "top": "brands/09-gallery.png",
+            "score": 0.8464
+          },
+          "ocr": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.6829
+          },
+          "hybrid": {
+            "rank": 3,
+            "top": "extra-brands/00-gallery.png",
+            "score": 0.9028
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.9157
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "extra-brands/01-gallery.png",
+            "score": 0.8679
+          }
+        }
+      }
+    ],
+    "metrics": {
+      "visual": {
+        "top1": 1,
+        "top3": 4,
+        "top5": 5
+      },
+      "whole": {
+        "top1": 3,
+        "top3": 5,
+        "top5": 6
+      },
+      "shared": {
+        "top1": 0,
+        "top3": 5,
+        "top5": 6
+      },
+      "ocr": {
+        "top1": 7,
+        "top3": 7,
+        "top5": 8
+      },
+      "hybrid": {
+        "top1": 5,
+        "top3": 7,
+        "top5": 7
+      },
+      "whole_hybrid": {
+        "top1": 6,
+        "top3": 7,
+        "top5": 7
+      },
+      "shared_hybrid": {
+        "top1": 6,
+        "top3": 7,
+        "top5": 7
+      }
+    },
+    "p50_ms": [
+      56.89,
+      60.91,
+      102.15
+    ],
+    "peak_mib": 739.4
+  },
+  "composites": {
+    "gallery": [
+      {
+        "id": "pair-0-0-ref",
+        "name": "모아",
+        "key": "pair-0-0"
+      },
+      {
+        "id": "pair-0-1-ref",
+        "name": "모야",
+        "key": "pair-0-1"
+      },
+      {
+        "id": "pair-0-2-ref",
+        "name": "다온",
+        "key": "pair-0-2"
+      },
+      {
+        "id": "pair-0-3-ref",
+        "name": "라온",
+        "key": "pair-0-3"
+      },
+      {
+        "id": "pair-1-0-ref",
+        "name": "모아",
+        "key": "pair-1-0"
+      },
+      {
+        "id": "pair-1-1-ref",
+        "name": "모야",
+        "key": "pair-1-1"
+      },
+      {
+        "id": "pair-1-2-ref",
+        "name": "다온",
+        "key": "pair-1-2"
+      },
+      {
+        "id": "pair-1-3-ref",
+        "name": "라온",
+        "key": "pair-1-3"
+      },
+      {
+        "id": "pair-2-0-ref",
+        "name": "모아",
+        "key": "pair-2-0"
+      },
+      {
+        "id": "pair-2-1-ref",
+        "name": "모야",
+        "key": "pair-2-1"
+      },
+      {
+        "id": "pair-2-2-ref",
+        "name": "다온",
+        "key": "pair-2-2"
+      },
+      {
+        "id": "pair-2-3-ref",
+        "name": "라온",
+        "key": "pair-2-3"
+      },
+      {
+        "id": "pair-3-0-ref",
+        "name": "모아",
+        "key": "pair-3-0"
+      },
+      {
+        "id": "pair-3-1-ref",
+        "name": "모야",
+        "key": "pair-3-1"
+      },
+      {
+        "id": "pair-3-2-ref",
+        "name": "다온",
+        "key": "pair-3-2"
+      },
+      {
+        "id": "pair-3-3-ref",
+        "name": "라온",
+        "key": "pair-3-3"
+      },
+      {
+        "id": "pair-4-0-ref",
+        "name": "모아",
+        "key": "pair-4-0"
+      },
+      {
+        "id": "pair-4-1-ref",
+        "name": "모야",
+        "key": "pair-4-1"
+      },
+      {
+        "id": "pair-4-2-ref",
+        "name": "다온",
+        "key": "pair-4-2"
+      },
+      {
+        "id": "pair-4-3-ref",
+        "name": "라온",
+        "key": "pair-4-3"
+      },
+      {
+        "id": "pair-5-0-ref",
+        "name": "모아",
+        "key": "pair-5-0"
+      },
+      {
+        "id": "pair-5-1-ref",
+        "name": "모야",
+        "key": "pair-5-1"
+      },
+      {
+        "id": "pair-5-2-ref",
+        "name": "다온",
+        "key": "pair-5-2"
+      },
+      {
+        "id": "pair-5-3-ref",
+        "name": "라온",
+        "key": "pair-5-3"
+      }
+    ],
+    "sources": [
+      {
+        "id": "pair-0-0-query",
+        "name": "모아",
+        "key": "pair-0-0"
+      },
+      {
+        "id": "pair-0-1-query",
+        "name": "모야",
+        "key": "pair-0-1"
+      },
+      {
+        "id": "pair-0-2-query",
+        "name": "다온",
+        "key": "pair-0-2"
+      },
+      {
+        "id": "pair-0-3-query",
+        "name": "라온",
+        "key": "pair-0-3"
+      },
+      {
+        "id": "pair-1-0-query",
+        "name": "모아",
+        "key": "pair-1-0"
+      },
+      {
+        "id": "pair-1-1-query",
+        "name": "모야",
+        "key": "pair-1-1"
+      },
+      {
+        "id": "pair-1-2-query",
+        "name": "다온",
+        "key": "pair-1-2"
+      },
+      {
+        "id": "pair-1-3-query",
+        "name": "라온",
+        "key": "pair-1-3"
+      },
+      {
+        "id": "pair-2-0-query",
+        "name": "모아",
+        "key": "pair-2-0"
+      },
+      {
+        "id": "pair-2-1-query",
+        "name": "모야",
+        "key": "pair-2-1"
+      },
+      {
+        "id": "pair-2-2-query",
+        "name": "다온",
+        "key": "pair-2-2"
+      },
+      {
+        "id": "pair-2-3-query",
+        "name": "라온",
+        "key": "pair-2-3"
+      },
+      {
+        "id": "pair-3-0-query",
+        "name": "모아",
+        "key": "pair-3-0"
+      },
+      {
+        "id": "pair-3-1-query",
+        "name": "모야",
+        "key": "pair-3-1"
+      },
+      {
+        "id": "pair-3-2-query",
+        "name": "다온",
+        "key": "pair-3-2"
+      },
+      {
+        "id": "pair-3-3-query",
+        "name": "라온",
+        "key": "pair-3-3"
+      },
+      {
+        "id": "pair-4-0-query",
+        "name": "모아",
+        "key": "pair-4-0"
+      },
+      {
+        "id": "pair-4-1-query",
+        "name": "모야",
+        "key": "pair-4-1"
+      },
+      {
+        "id": "pair-4-2-query",
+        "name": "다온",
+        "key": "pair-4-2"
+      },
+      {
+        "id": "pair-4-3-query",
+        "name": "라온",
+        "key": "pair-4-3"
+      },
+      {
+        "id": "pair-5-0-query",
+        "name": "모아",
+        "key": "pair-5-0"
+      },
+      {
+        "id": "pair-5-1-query",
+        "name": "모야",
+        "key": "pair-5-1"
+      },
+      {
+        "id": "pair-5-2-query",
+        "name": "다온",
+        "key": "pair-5-2"
+      },
+      {
+        "id": "pair-5-3-query",
+        "name": "라온",
+        "key": "pair-5-3"
+      }
+    ],
+    "queries": [
+      {
+        "query": "pair-0-0-query",
+        "expected": "pair-0-0",
+        "name": "모아",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9998,
+            "box": [
+              14,
+              12,
+              115,
+              66
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "pair-0-1-ref",
+            "score": 0.7826
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-0-2-ref",
+            "score": 0.8499
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-0-2-ref",
+            "score": 0.7917
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9998
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9346
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-0-0-ref",
+            "score": 0.9502
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-0-0-ref",
+            "score": 0.9303
+          }
+        }
+      },
+      {
+        "query": "pair-0-1-query",
+        "expected": "pair-0-1",
+        "name": "모야",
+        "words": [
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              14,
+              13,
+              114,
+              66
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.797
+          },
+          "whole": {
+            "rank": 4,
+            "top": "pair-0-2-ref",
+            "score": 0.861
+          },
+          "shared": {
+            "rank": 4,
+            "top": "pair-0-2-ref",
+            "score": 0.8033
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 1.0
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.9391
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-0-1-ref",
+            "score": 0.9544
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-0-1-ref",
+            "score": 0.934
+          }
+        }
+      },
+      {
+        "query": "pair-0-2-query",
+        "expected": "pair-0-2",
+        "name": "다온",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.9972,
+            "box": [
+              14,
+              8,
+              111,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 18,
+            "top": "pair-0-0-ref",
+            "score": 0.5965
+          },
+          "whole": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.8491
+          },
+          "shared": {
+            "rank": 2,
+            "top": "pair-0-1-ref",
+            "score": 0.7771
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.9972
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.8644
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.9544
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-0-2-ref",
+            "score": 0.9313
+          }
+        }
+      },
+      {
+        "query": "pair-0-3-query",
+        "expected": "pair-0-3",
+        "name": "라온",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              10,
+              111,
+              68
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 24,
+            "top": "pair-0-0-ref",
+            "score": 0.5965
+          },
+          "whole": {
+            "rank": 4,
+            "top": "pair-0-1-ref",
+            "score": 0.8218
+          },
+          "shared": {
+            "rank": 5,
+            "top": "pair-0-1-ref",
+            "score": 0.7477
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.8634
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-0-3-ref",
+            "score": 0.9439
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-0-3-ref",
+            "score": 0.9205
+          }
+        }
+      },
+      {
+        "query": "pair-1-0-query",
+        "expected": "pair-1-0",
+        "name": "모아",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3103,
+            "box": [
+              144,
+              5,
+              225,
+              90
+            ]
+          },
+          {
+            "text": "모아",
+            "confidence": 0.9999,
+            "box": [
+              12,
+              11,
+              116,
+              71
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.7043
+          },
+          "whole": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.8866
+          },
+          "shared": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.8208
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9113
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.966
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-1-0-ref",
+            "score": 0.9462
+          }
+        }
+      },
+      {
+        "query": "pair-1-1-query",
+        "expected": "pair-1-1",
+        "name": "모야",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3769,
+            "box": [
+              144,
+              4,
+              225,
+              90
+            ]
+          },
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              13,
+              12,
+              115,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "pair-0-0-ref",
+            "score": 0.7038
+          },
+          "whole": {
+            "rank": 2,
+            "top": "pair-1-0-ref",
+            "score": 0.8923
+          },
+          "shared": {
+            "rank": 2,
+            "top": "pair-1-0-ref",
+            "score": 0.83
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 1.0
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.9111
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-1-1-ref",
+            "score": 0.9671
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-1-1-ref",
+            "score": 0.9479
+          }
+        }
+      },
+      {
+        "query": "pair-1-2-query",
+        "expected": "pair-1-2",
+        "name": "다온",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3364,
+            "box": [
+              144,
+              4,
+              225,
+              91
+            ]
+          },
+          {
+            "text": "다온",
+            "confidence": 0.9994,
+            "box": [
+              13,
+              10,
+              113,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 24,
+            "top": "pair-0-0-ref",
+            "score": 0.5877
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-1-1-ref",
+            "score": 0.9132
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-1-1-ref",
+            "score": 0.8475
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.9994
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.8644
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-1-2-ref",
+            "score": 0.9694
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-1-2-ref",
+            "score": 0.9409
+          }
+        }
+      },
+      {
+        "query": "pair-1-3-query",
+        "expected": "pair-1-3",
+        "name": "라온",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.3364,
+            "box": [
+              144,
+              4,
+              225,
+              91
+            ]
+          },
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              13,
+              10,
+              113,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 18,
+            "top": "pair-0-0-ref",
+            "score": 0.5877
+          },
+          "whole": {
+            "rank": 4,
+            "top": "pair-1-1-ref",
+            "score": 0.9099
+          },
+          "shared": {
+            "rank": 4,
+            "top": "pair-1-1-ref",
+            "score": 0.8431
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.8652
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-1-3-ref",
+            "score": 0.9662
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-1-3-ref",
+            "score": 0.9386
+          }
+        }
+      },
+      {
+        "query": "pair-2-0-query",
+        "expected": "pair-2-0",
+        "name": "모아",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9999,
+            "box": [
+              13,
+              11,
+              115,
+              68
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.6351
+          },
+          "whole": {
+            "rank": 2,
+            "top": "pair-2-2-ref",
+            "score": 0.9068
+          },
+          "shared": {
+            "rank": 2,
+            "top": "pair-2-2-ref",
+            "score": 0.852
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.8905
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-2-0-ref",
+            "score": 0.97
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-2-0-ref",
+            "score": 0.9527
+          }
+        }
+      },
+      {
+        "query": "pair-2-1-query",
+        "expected": "pair-2-1",
+        "name": "모야",
+        "words": [
+          {
+            "text": "→",
+            "confidence": 0.9192,
+            "box": [
+              144,
+              8,
+              221,
+              87
+            ]
+          },
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              12,
+              11,
+              116,
+              71
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "pair-0-0-ref",
+            "score": 0.6758
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-2-2-ref",
+            "score": 0.9096
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-2-2-ref",
+            "score": 0.8559
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 1.0
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.9026
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-2-1-ref",
+            "score": 0.9706
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-2-1-ref",
+            "score": 0.9542
+          }
+        }
+      },
+      {
+        "query": "pair-2-2-query",
+        "expected": "pair-2-2",
+        "name": "다온",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.9994,
+            "box": [
+              13,
+              10,
+              111,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 18,
+            "top": "pair-0-0-ref",
+            "score": 0.5347
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-2-1-ref",
+            "score": 0.9158
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-2-1-ref",
+            "score": 0.8718
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.9994
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.851
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-2-2-ref",
+            "score": 0.9717
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-2-2-ref",
+            "score": 0.9476
+          }
+        }
+      },
+      {
+        "query": "pair-2-3-query",
+        "expected": "pair-2-3",
+        "name": "라온",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9998,
+            "box": [
+              13,
+              10,
+              111,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 24,
+            "top": "pair-0-0-ref",
+            "score": 0.5347
+          },
+          "whole": {
+            "rank": 4,
+            "top": "pair-2-1-ref",
+            "score": 0.9136
+          },
+          "shared": {
+            "rank": 4,
+            "top": "pair-2-1-ref",
+            "score": 0.8688
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.9998
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.851
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-2-3-ref",
+            "score": 0.9659
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-2-3-ref",
+            "score": 0.9437
+          }
+        }
+      },
+      {
+        "query": "pair-3-0-query",
+        "expected": "pair-3-0",
+        "name": "모아",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.9993,
+            "box": [
+              143,
+              9,
+              222,
+              87
+            ]
+          },
+          {
+            "text": "모아",
+            "confidence": 0.9998,
+            "box": [
+              14,
+              12,
+              116,
+              66
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 18,
+            "top": "pair-0-3-ref",
+            "score": 0.5259
+          },
+          "whole": {
+            "rank": 2,
+            "top": "pair-3-3-ref",
+            "score": 0.8533
+          },
+          "shared": {
+            "rank": 2,
+            "top": "pair-3-2-ref",
+            "score": 0.8028
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9998
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.8456
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-3-0-ref",
+            "score": 0.9544
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-3-0-ref",
+            "score": 0.9401
+          }
+        }
+      },
+      {
+        "query": "pair-3-1-query",
+        "expected": "pair-3-1",
+        "name": "모야",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.9991,
+            "box": [
+              143,
+              9,
+              223,
+              88
+            ]
+          },
+          {
+            "text": "모야",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              13,
+              116,
+              67
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 24,
+            "top": "pair-0-3-ref",
+            "score": 0.4874
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-3-3-ref",
+            "score": 0.8552
+          },
+          "shared": {
+            "rank": 2,
+            "top": "pair-3-0-ref",
+            "score": 0.814
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.8327
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-3-1-ref",
+            "score": 0.9537
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-3-1-ref",
+            "score": 0.9419
+          }
+        }
+      },
+      {
+        "query": "pair-3-2-query",
+        "expected": "pair-3-2",
+        "name": "다온",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.9995,
+            "box": [
+              14,
+              10,
+              113,
+              69
+            ]
+          },
+          {
+            "text": "+",
+            "confidence": 0.9989,
+            "box": [
+              146,
+              11,
+              222,
+              86
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "pair-0-3-ref",
+            "score": 0.4148
+          },
+          "whole": {
+            "rank": 4,
+            "top": "pair-3-1-ref",
+            "score": 0.871
+          },
+          "shared": {
+            "rank": 4,
+            "top": "pair-3-1-ref",
+            "score": 0.8353
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.9995
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.8229
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-3-2-ref",
+            "score": 0.9531
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-3-2-ref",
+            "score": 0.9309
+          }
+        }
+      },
+      {
+        "query": "pair-3-3-query",
+        "expected": "pair-3-3",
+        "name": "라온",
+        "words": [
+          {
+            "text": "+",
+            "confidence": 0.9992,
+            "box": [
+              144,
+              8,
+              224,
+              90
+            ]
+          },
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              11,
+              113,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.4148
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-3-1-ref",
+            "score": 0.8675
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-3-1-ref",
+            "score": 0.8332
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.8244
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-3-3-ref",
+            "score": 0.9542
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-3-3-ref",
+            "score": 0.9344
+          }
+        }
+      },
+      {
+        "query": "pair-4-0-query",
+        "expected": "pair-4-0",
+        "name": "모아",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9999,
+            "box": [
+              13,
+              11,
+              115,
+              68
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "pair-0-1-ref",
+            "score": 0.8182
+          },
+          "whole": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.9011
+          },
+          "shared": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.8412
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9453
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.9703
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-4-0-ref",
+            "score": 0.9524
+          }
+        }
+      },
+      {
+        "query": "pair-4-1-query",
+        "expected": "pair-4-1",
+        "name": "모야",
+        "words": [
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              13,
+              12,
+              116,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.8215
+          },
+          "whole": {
+            "rank": 2,
+            "top": "pair-4-0-ref",
+            "score": 0.9094
+          },
+          "shared": {
+            "rank": 2,
+            "top": "pair-4-0-ref",
+            "score": 0.8517
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 1.0
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.9465
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-4-1-ref",
+            "score": 0.9726
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-4-1-ref",
+            "score": 0.9546
+          }
+        }
+      },
+      {
+        "query": "pair-4-2-query",
+        "expected": "pair-4-2",
+        "name": "다온",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.997,
+            "box": [
+              13,
+              9,
+              113,
+              71
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 18,
+            "top": "pair-0-1-ref",
+            "score": 0.6577
+          },
+          "whole": {
+            "rank": 3,
+            "top": "pair-4-1-ref",
+            "score": 0.9225
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-4-1-ref",
+            "score": 0.8621
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.997
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.8798
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-4-2-ref",
+            "score": 0.9711
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-4-2-ref",
+            "score": 0.947
+          }
+        }
+      },
+      {
+        "query": "pair-4-3-query",
+        "expected": "pair-4-3",
+        "name": "라온",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9993,
+            "box": [
+              13,
+              9,
+              113,
+              71
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 24,
+            "top": "pair-0-1-ref",
+            "score": 0.6577
+          },
+          "whole": {
+            "rank": 6,
+            "top": "pair-4-1-ref",
+            "score": 0.915
+          },
+          "shared": {
+            "rank": 4,
+            "top": "pair-4-1-ref",
+            "score": 0.8541
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.9993
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.8804
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-4-3-ref",
+            "score": 0.9657
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-4-3-ref",
+            "score": 0.9407
+          }
+        }
+      },
+      {
+        "query": "pair-5-0-query",
+        "expected": "pair-5-0",
+        "name": "모아",
+        "words": [
+          {
+            "text": "모아",
+            "confidence": 0.9998,
+            "box": [
+              14,
+              12,
+              115,
+              66
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 24,
+            "top": "pair-0-3-ref",
+            "score": 0.6847
+          },
+          "whole": {
+            "rank": 2,
+            "top": "pair-5-2-ref",
+            "score": 0.872
+          },
+          "shared": {
+            "rank": 3,
+            "top": "pair-5-2-ref",
+            "score": 0.7813
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.9998
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-0-ref",
+            "score": 0.896
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-5-0-ref",
+            "score": 0.9612
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-5-0-ref",
+            "score": 0.9308
+          }
+        }
+      },
+      {
+        "query": "pair-5-1-query",
+        "expected": "pair-5-1",
+        "name": "모야",
+        "words": [
+          {
+            "text": "모야",
+            "confidence": 1.0,
+            "box": [
+              14,
+              12,
+              115,
+              66
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 18,
+            "top": "pair-0-3-ref",
+            "score": 0.6977
+          },
+          "whole": {
+            "rank": 4,
+            "top": "pair-5-2-ref",
+            "score": 0.8767
+          },
+          "shared": {
+            "rank": 4,
+            "top": "pair-5-2-ref",
+            "score": 0.7892
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 1.0
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-1-ref",
+            "score": 0.9005
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-5-1-ref",
+            "score": 0.9611
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-5-1-ref",
+            "score": 0.9313
+          }
+        }
+      },
+      {
+        "query": "pair-5-2-query",
+        "expected": "pair-5-2",
+        "name": "다온",
+        "words": [
+          {
+            "text": "다온",
+            "confidence": 0.999,
+            "box": [
+              15,
+              10,
+              111,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 12,
+            "top": "pair-0-3-ref",
+            "score": 0.4982
+          },
+          "whole": {
+            "rank": 5,
+            "top": "pair-5-1-ref",
+            "score": 0.8966
+          },
+          "shared": {
+            "rank": 7,
+            "top": "pair-5-1-ref",
+            "score": 0.8062
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-2-ref",
+            "score": 0.8484
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-5-2-ref",
+            "score": 0.9599
+          },
+          "shared_hybrid": {
+            "rank": 2,
+            "top": "pair-3-2-ref",
+            "score": 0.9257
+          }
+        }
+      },
+      {
+        "query": "pair-5-3-query",
+        "expected": "pair-5-3",
+        "name": "라온",
+        "words": [
+          {
+            "text": "라온",
+            "confidence": 0.9999,
+            "box": [
+              14,
+              10,
+              110,
+              69
+            ]
+          }
+        ],
+        "has_name": true,
+        "methods": {
+          "visual": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.4982
+          },
+          "whole": {
+            "rank": 5,
+            "top": "pair-5-1-ref",
+            "score": 0.8923
+          },
+          "shared": {
+            "rank": 5,
+            "top": "pair-5-1-ref",
+            "score": 0.7989
+          },
+          "ocr": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.9999
+          },
+          "hybrid": {
+            "rank": 6,
+            "top": "pair-0-3-ref",
+            "score": 0.8494
+          },
+          "whole_hybrid": {
+            "rank": 1,
+            "top": "pair-5-3-ref",
+            "score": 0.9569
+          },
+          "shared_hybrid": {
+            "rank": 1,
+            "top": "pair-5-3-ref",
+            "score": 0.9218
+          }
+        }
+      }
+    ],
+    "metrics": {
+      "visual": {
+        "top1": 0,
+        "top3": 0,
+        "top5": 0
+      },
+      "whole": {
+        "top1": 3,
+        "top3": 15,
+        "top5": 23
+      },
+      "shared": {
+        "top1": 2,
+        "top3": 15,
+        "top5": 23
+      },
+      "ocr": {
+        "top1": 0,
+        "top3": 0,
+        "top5": 0
+      },
+      "hybrid": {
+        "top1": 0,
+        "top3": 0,
+        "top5": 0
+      },
+      "whole_hybrid": {
+        "top1": 24,
+        "top3": 24,
+        "top5": 24
+      },
+      "shared_hybrid": {
+        "top1": 23,
+        "top3": 24,
+        "top5": 24
+      }
+    },
+    "p50_ms": [
+      55.92,
+      57.39,
+      44.03
+    ],
+    "peak_mib": 739.4
+  }
+}

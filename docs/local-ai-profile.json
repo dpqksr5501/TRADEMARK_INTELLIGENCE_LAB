@@ -1,0 +1,69 @@
+{
+  "scope": "API process tree RSS; excludes database, PHP, Nginx and browser",
+  "configured_idle_seconds": 60,
+  "startup": {
+    "pids": [
+      26304
+    ],
+    "rss_mib": 79.19
+  },
+  "basic_and_cached": {
+    "pids": [
+      26304
+    ],
+    "rss_mib": 79.45
+  },
+  "cpu_thread_limit": 4,
+  "cycles": [
+    {
+      "cold_http_ms": 4641.04,
+      "warm_http_ms": [
+        271.09,
+        301.7,
+        249.0,
+        285.43,
+        276.99,
+        275.87
+      ],
+      "warm_http_p95_ms": 297.63,
+      "active": {
+        "pids": [
+          23752,
+          26304
+        ],
+        "rss_mib": 598.27
+      },
+      "after_idle": {
+        "pids": [
+          26304
+        ],
+        "rss_mib": 82.02
+      }
+    },
+    {
+      "cold_http_ms": 3852.26,
+      "warm_http_ms": [
+        245.47,
+        254.62,
+        584.7,
+        227.51,
+        316.83,
+        256.57
+      ],
+      "warm_http_p95_ms": 517.73,
+      "active": {
+        "pids": [
+          22668,
+          26304
+        ],
+        "rss_mib": 599.57
+      },
+      "after_idle": {
+        "pids": [
+          26304
+        ],
+        "rss_mib": 82.61
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "model": "rf-detr-seg-small:1cfe10da7c4f13453d4ebb061f73e856fbbf563ca2e09d9035e0826d7c982a5b",
+  "shards": "0123",
+  "photos": 25,
+  "max_grid_side": 512,
+  "metric": "One-to-one correct class and visible-mask IoU >= 0.50 at score > 0.35",
+  "source": "https://storage.googleapis.com/openimages/web/download_v7.html",
+  "observations": [
+    {
+      "image_id": "023c7d986f64b55e",
+      "truth": 16,
+      "classes": {
+        "motorcycle": 16
+      },
+      "mask_hits": 6,
+      "rectangle_hits": 4
+    },
+    {
+      "image_id": "028c76143c64172c",
+      "truth": 2,
+      "classes": {
+        "bus": 2
+      },
+      "mask_hits": 2,
+      "rectangle_hits": 2
+    },
+    {
+      "image_id": "02ef4c2638e29d60",
+      "truth": 1,
+      "classes": {
+        "truck": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "0b4854f95ff858c7",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 0
+    },
+    {
+      "image_id": "0f9966ced9ba1c91",
+      "truth": 3,
+      "classes": {
+        "bus": 3
+      },
+      "mask_hits": 3,
+      "rectangle_hits": 3
+    },
+    {
+      "image_id": "160b331944f36bc1",
+      "truth": 1,
+      "classes": {
+        "truck": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "16780a956f31c531",
+      "truth": 2,
+      "classes": {
+        "bus": 2
+      },
+      "mask_hits": 2,
+      "rectangle_hits": 2
+    },
+    {
+      "image_id": "17f487f172878055",
+      "truth": 1,
+      "classes": {
+        "truck": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "1c1e557f2682c779",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "229825914163efcf",
+      "truth": 2,
+      "classes": {
+        "bus": 2
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "2663488abe4343d4",
+      "truth": 1,
+      "classes": {
+        "bus": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "2bdc6b0d948c0576",
+      "truth": 2,
+      "classes": {
+        "bus": 1,
+        "truck": 1
+      },
+      "mask_hits": 2,
+      "rectangle_hits": 2
+    },
+    {
+      "image_id": "2f40ab58547016e5",
+      "truth": 4,
+      "classes": {
+        "bus": 4
+      },
+      "mask_hits": 4,
+      "rectangle_hits": 3
+    },
+    {
+      "image_id": "31e9e28fd5dd60c7",
+      "truth": 3,
+      "classes": {
+        "motorcycle": 3
+      },
+      "mask_hits": 3,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "325aca6a6e4772fe",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 0
+    },
+    {
+      "image_id": "3385ecc4e3aa69de",
+      "truth": 1,
+      "classes": {
+        "truck": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "35e2c4b92694e748",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "387e9198a177fc85",
+      "truth": 1,
+      "classes": {
+        "truck": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 0
+    },
+    {
+      "image_id": "38ad43a236c5846c",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "39ce8608956a4ba1",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "3b23b0668f9e3569",
+      "truth": 2,
+      "classes": {
+        "bus": 2
+      },
+      "mask_hits": 2,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "3dc9d763270c26cc",
+      "truth": 2,
+      "classes": {
+        "bus": 2
+      },
+      "mask_hits": 2,
+      "rectangle_hits": 2
+    },
+    {
+      "image_id": "3e8fa06c722dcc2c",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "3f022da24d538782",
+      "truth": 1,
+      "classes": {
+        "motorcycle": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    },
+    {
+      "image_id": "3f45e3023be88309",
+      "truth": 1,
+      "classes": {
+        "truck": 1
+      },
+      "mask_hits": 1,
+      "rectangle_hits": 1
+    }
+  ],
+  "truth": 53,
+  "mask_hits": 42,
+  "rectangle_hits": 33
+}

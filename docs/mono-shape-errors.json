@@ -1,0 +1,158 @@
+{
+  "seed": 74029,
+  "package_sha256": "ff1057024d11d9eb36e2292433aa4c1488a7c29f2378dd42d8a0be2623cc3819",
+  "by_shape": {
+    "existing": {
+      "triangle": {
+        "objects": 3,
+        "proposed": 2,
+        "named_boxes": 2,
+        "named_masks": 2
+      },
+      "ring": {
+        "objects": 3,
+        "proposed": 3,
+        "named_boxes": 3,
+        "named_masks": 3
+      },
+      "cross": {
+        "objects": 3,
+        "proposed": 1,
+        "named_boxes": 1,
+        "named_masks": 1
+      },
+      "diamond": {
+        "objects": 3,
+        "proposed": 4,
+        "named_boxes": 3,
+        "named_masks": 3
+      },
+      "bars": {
+        "objects": 3,
+        "proposed": 2,
+        "named_boxes": 2,
+        "named_masks": 2
+      },
+      "star": {
+        "objects": 3,
+        "proposed": 3,
+        "named_boxes": 3,
+        "named_masks": 3
+      }
+    },
+    "independent": {
+      "triangle": {
+        "objects": 18,
+        "proposed": 10,
+        "named_boxes": 10,
+        "named_masks": 10
+      },
+      "ring": {
+        "objects": 18,
+        "proposed": 4,
+        "named_boxes": 4,
+        "named_masks": 1
+      },
+      "cross": {
+        "objects": 18,
+        "proposed": 6,
+        "named_boxes": 5,
+        "named_masks": 4
+      },
+      "diamond": {
+        "objects": 18,
+        "proposed": 7,
+        "named_boxes": 5,
+        "named_masks": 5
+      },
+      "bars": {
+        "objects": 18,
+        "proposed": 9,
+        "named_boxes": 9,
+        "named_masks": 4
+      },
+      "star": {
+        "objects": 18,
+        "proposed": 1,
+        "named_boxes": 1,
+        "named_masks": 1
+      }
+    },
+    "mixed": {
+      "triangle": {
+        "objects": 3,
+        "proposed": 1,
+        "named_boxes": 1,
+        "named_masks": 1
+      },
+      "ring": {
+        "objects": 4,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      },
+      "cross": {
+        "objects": 5,
+        "proposed": 1,
+        "named_boxes": 1,
+        "named_masks": 0
+      },
+      "diamond": {
+        "objects": 5,
+        "proposed": 3,
+        "named_boxes": 1,
+        "named_masks": 1
+      },
+      "bars": {
+        "objects": 4,
+        "proposed": 1,
+        "named_boxes": 1,
+        "named_masks": 0
+      },
+      "star": {
+        "objects": 3,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      }
+    },
+    "negative": {
+      "triangle": {
+        "objects": 0,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      },
+      "ring": {
+        "objects": 0,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      },
+      "cross": {
+        "objects": 0,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      },
+      "diamond": {
+        "objects": 0,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      },
+      "bars": {
+        "objects": 0,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      },
+      "star": {
+        "objects": 0,
+        "proposed": 0,
+        "named_boxes": 0,
+        "named_masks": 0
+      }
+    }
+  }
+}
