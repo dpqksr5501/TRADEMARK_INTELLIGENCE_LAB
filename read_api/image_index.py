@@ -35,7 +35,7 @@ def top_indices(scores, limit):
 
 def matrix(values):
     result = np.asarray(values, dtype=np.float32)
-    if result.ndim != 2 or result.shape[1] != DIMENSION or not np.isfinite(result).all():
+    if result.ndim != 2 or result.shape[1] < 16 or not np.isfinite(result).all():
         raise ValueError('Indexed vectors are invalid. Re-index affected images.')
     result.flags.writeable = False
     return result

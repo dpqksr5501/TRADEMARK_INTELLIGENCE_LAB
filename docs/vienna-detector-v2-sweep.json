@@ -1,0 +1,58 @@
+[
+  {
+    "threshold": 0.4,
+    "tp": 220,
+    "fp": 201,
+    "fn": 163,
+    "precision": 0.5226,
+    "recall": 0.5744,
+    "f1": 0.5473,
+    "overlap_pairs_both_hit": "69/267",
+    "overlap_both_hit_rate": 0.2584,
+    "negative_scenes_fp": 41,
+    "negative_scenes_count": 24,
+    "ms_per_image": 31.75
+  },
+  {
+    "threshold": 0.5,
+    "tp": 210,
+    "fp": 158,
+    "fn": 173,
+    "precision": 0.5707,
+    "recall": 0.5483,
+    "f1": 0.5593,
+    "overlap_pairs_both_hit": "63/267",
+    "overlap_both_hit_rate": 0.236,
+    "negative_scenes_fp": 32,
+    "negative_scenes_count": 24,
+    "ms_per_image": 19.41
+  },
+  {
+    "threshold": 0.6,
+    "tp": 205,
+    "fp": 120,
+    "fn": 178,
+    "precision": 0.6308,
+    "recall": 0.5352,
+    "f1": 0.5791,
+    "overlap_pairs_both_hit": "58/267",
+    "overlap_both_hit_rate": 0.2172,
+    "negative_scenes_fp": 29,
+    "negative_scenes_count": 24,
+    "ms_per_image": 19.37
+  },
+  {
+    "threshold": 0.7,
+    "tp": 199,
+    "fp": 98,
+    "fn": 184,
+    "precision": 0.67,
+    "recall": 0.5196,
+    "f1": 0.5853,
+    "overlap_pairs_both_hit": "53/267",
+    "overlap_both_hit_rate": 0.1985,
+    "negative_scenes_fp": 22,
+    "negative_scenes_count": 24,
+    "ms_per_image": 19.41
+  }
+]

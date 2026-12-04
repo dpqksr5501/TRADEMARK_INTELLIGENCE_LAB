@@ -1,0 +1,136 @@
+{
+  "model": "siglip2-base:d768:aspect-pad-v2",
+  "gallery_pure_icons": 357,
+  "n_queries": 14,
+  "recall@1": 0.7857,
+  "recall@5": 0.8571,
+  "recall@10": 0.9286,
+  "details": [
+    {
+      "query": "apple fruit",
+      "lang": "en",
+      "target_brand": "si:apple",
+      "rank": 1,
+      "gold_score": 0.1188,
+      "top1_pred": "si:apple",
+      "top1_score": 0.1188
+    },
+    {
+      "query": "사과 모양 로고",
+      "lang": "ko",
+      "target_brand": "si:apple",
+      "rank": 1,
+      "gold_score": 0.1536,
+      "top1_pred": "si:apple",
+      "top1_score": 0.1536
+    },
+    {
+      "query": "quả táo",
+      "lang": "vi",
+      "target_brand": "si:apple",
+      "rank": 1,
+      "gold_score": 0.1143,
+      "top1_pred": "si:apple",
+      "top1_score": 0.1143
+    },
+    {
+      "query": "whale carrying containers ship",
+      "lang": "en",
+      "target_brand": "si:docker",
+      "rank": 1,
+      "gold_score": 0.1451,
+      "top1_pred": "si:docker",
+      "top1_score": 0.1451
+    },
+    {
+      "query": "고래와 컨테이너 로고",
+      "lang": "ko",
+      "target_brand": "si:docker",
+      "rank": 1,
+      "gold_score": 0.1947,
+      "top1_pred": "si:docker",
+      "top1_score": 0.1947
+    },
+    {
+      "query": "cat silhouette octocat",
+      "lang": "en",
+      "target_brand": "si:github",
+      "rank": 1,
+      "gold_score": 0.141,
+      "top1_pred": "si:github",
+      "top1_score": 0.141
+    },
+    {
+      "query": "orange cloud",
+      "lang": "en",
+      "target_brand": "si:cloudflare",
+      "rank": 1,
+      "gold_score": 0.1806,
+      "top1_pred": "si:cloudflare",
+      "top1_score": 0.1806
+    },
+    {
+      "query": "주황색 구름 아이콘",
+      "lang": "ko",
+      "target_brand": "si:cloudflare",
+      "rank": 1,
+      "gold_score": 0.195,
+      "top1_pred": "si:cloudflare",
+      "top1_score": 0.195
+    },
+    {
+      "query": "jumping wild cat puma",
+      "lang": "en",
+      "target_brand": "si:puma",
+      "rank": 1,
+      "gold_score": 0.1288,
+      "top1_pred": "si:puma",
+      "top1_score": 0.1288
+    },
+    {
+      "query": "뛰어오르는 퓨마 동물",
+      "lang": "ko",
+      "target_brand": "si:puma",
+      "rank": 1,
+      "gold_score": 0.1252,
+      "top1_pred": "si:puma",
+      "top1_score": 0.1252
+    },
+    {
+      "query": "three stripes mountain",
+      "lang": "en",
+      "target_brand": "si:adidas",
+      "rank": 1,
+      "gold_score": 0.1216,
+      "top1_pred": "si:adidas",
+      "top1_score": 0.1216
+    },
+    {
+      "query": "play button triangle video",
+      "lang": "en",
+      "target_brand": "si:youtube",
+      "rank": 4,
+      "gold_score": 0.1369,
+      "top1_pred": "si:asciinema",
+      "top1_score": 0.1656
+    },
+    {
+      "query": "sound waves music circle",
+      "lang": "en",
+      "target_brand": "si:spotify",
+      "rank": 21,
+      "gold_score": 0.0856,
+      "top1_pred": "cncf:k8sgpt",
+      "top1_score": 0.1226
+    },
+    {
+      "query": "camera lens square",
+      "lang": "en",
+      "target_brand": "si:instagram",
+      "rank": 7,
+      "gold_score": 0.1075,
+      "top1_pred": "si:chase",
+      "top1_score": 0.1205
+    }
+  ]
+}

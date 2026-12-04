@@ -1,14 +1,36 @@
-"""Search keys for original trademark names and documented alternate spellings."""
+"""Search keys for original trademark names, phonetic equivalents, and documented alternate spellings."""
 
+import re
 import unicodedata
 
 from rapidfuzz.fuzz import ratio
 
 
 MIN_NAME_SIMILARITY = 0.55
+MIN_PHONETIC_SIMILARITY = 0.80
 NAME_MATCH_ORDER = {
-    'exact': 0, 'alias': 1, 'latin-fold': 2, 'alias-latin-fold': 3, 'contains': 4, 'fuzzy': 5,
+    'exact': 0,
+    'alias': 1,
+    'latin-fold': 2,
+    'alias-latin-fold': 3,
+    'phonetic': 4,
+    'contains': 5,
+    'fuzzy': 6,
 }
+
+# Cross-lingual phonetic normalization rules tailored for ASEAN (VN/ID/TH/PH/MY) + English Latinized marks.
+_PHONETIC_SUBS = (
+    (re.compile(r'ph'), 'f'),
+    (re.compile(r'gh|kh'), 'k'),
+    (re.compile(r'ch|sh|th'), 's'),
+    (re.compile(r'[cq]'), 'k'),
+    (re.compile(r'[vw]'), 'v'),
+    (re.compile(r'[sz]'), 's'),
+    (re.compile(r'[yij]'), 'i'),
+    (re.compile(r'oo|ou'), 'u'),
+    (re.compile(r'ee|ea'), 'i'),
+    (re.compile(r'([a-z])\1+'), r'\1'),
+)
 
 
 def normalize_name(name):
@@ -29,6 +51,18 @@ def latin_fold(normalized):
         latin = unicodedata.name(char, '').startswith('LATIN ')
         output.append('d' if char == 'đ' else char)
     return unicodedata.normalize('NFC', ''.join(output))
+
+
+def phonetic_key(text):
+    """Fold common cross-lingual Latin consonant/vowel confusions (e.g., KAFE <-> CAFE, PHARM <-> FARM)."""
+    folded = latin_fold(normalize_name(text))
+    cleaned = ''.join(ch for ch in folded if 'a' <= ch <= 'z' or '0' <= ch <= '9')
+    if len(cleaned) < 3:
+        return ''
+    key = cleaned
+    for pattern, repl in _PHONETIC_SUBS:
+        key = pattern.sub(repl, key)
+    return key
 
 
 def word_key(text):
@@ -69,6 +103,19 @@ def match_name(query, folded_query, name, aliases=()):
         for form, alias in forms:
             if folded_query == latin_fold(form):
                 return 'alias-latin-fold', 0.97, alias
+    q_phone = phonetic_key(query)
+    if q_phone:
+        n_phone = phonetic_key(normalized)
+        if n_phone and q_phone == n_phone:
+            return 'phonetic', 0.94, None
+        for form, alias in forms:
+            a_phone = phonetic_key(form)
+            if a_phone and q_phone == a_phone:
+                return 'phonetic', 0.92, alias
+        if n_phone:
+            p_score = ratio(q_phone, n_phone) / 100
+            if p_score >= MIN_PHONETIC_SIMILARITY:
+                return 'phonetic', round(0.90 * p_score, 4), None
     score = ratio(query, normalized) / 100
     if query in normalized:
         return 'contains', score, None

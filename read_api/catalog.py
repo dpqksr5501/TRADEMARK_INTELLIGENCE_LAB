@@ -293,9 +293,9 @@ class Catalog:
                         return self._attach_names(matches)
         return self._attach_names(matches)
 
-    def search_image(self, mode, k, code=None, raw=None, roi=None, expected_pixels=None, roi_context=None):
-        if roi_context is not None and (mode != 'region' or roi_context != 'car'):
-            raise ValueError('Car context requires a region search.')
+    def search_image(self, mode, k, code=None, raw=None, roi=None, expected_pixels=None, roi_context=None, nice_classes=None):
+        if roi_context is not None and (mode != 'region' or roi_context not in ('car', 'context')):
+            raise ValueError('Context expansion requires a region search.')
         selected = None
         metadata = {'raw_sha': 1, 'pixel_sha': 1, 'phash': 1} if mode == 'hash' else {
             'raw_sha': 1, 'pixel_sha': 1, 'embedding_model': 1, 'size': 1,
@@ -346,7 +346,7 @@ class Catalog:
                         image = decode_image(original['raw'])
                     cached = self.encoder.embed([image.crop(candidate)])[0]
                     calls += 1
-                ranking = self._vector_results(cached, mode, k)
+                ranking = self._vector_results(cached, mode, k, nice_classes=nice_classes)
                 if not ranking:
                     break
                 if not results or ranking[0]['score'] >= results[0]['score'] + CAR_CONTEXT_GAIN:
@@ -360,7 +360,7 @@ class Catalog:
         else:
             query, calls = self.encoder.embed([image])[0], 1
         return {'mode': mode, 'model': self.encoder.version, 'query_inferences': calls,
-                'results': self._vector_results(query, mode, k)}
+                'results': self._vector_results(query, mode, k, nice_classes=nice_classes)}
 
     def _search_wordmarks(self, selected, image, k):
         if self.reader is None or self.encoder is None:
@@ -425,16 +425,33 @@ class Catalog:
                       for order, distance, code in nsmallest(k, ranking(rows))]
         return {'mode': 'hash', 'query_inferences': 0, 'results': self._attach_names(output)}
 
-    def _vector_results(self, query, mode, k):
+    def _vector_results(self, query, mode, k, nice_classes=None):
         query = np.asarray(query, dtype=np.float32)
-        if query.shape != (DIMENSION,) or not np.isfinite(query).all():
+        expected_dim = getattr(self.encoder, 'embed_dim', DIMENSION)
+        if query.ndim != 1 or query.shape[0] != expected_dim or not np.isfinite(query).all():
             raise ValueError('Invalid image query vector.')
         blocks = self.image_search.blocks(mode, self.encoder.version)
-        ordered = nsmallest(k, (hit for block in blocks for hit in block.vector_hits(query, k)),
+        fetch_k = k * 5 if nice_classes else k
+        ordered = nsmallest(fetch_k, (hit for block in blocks for hit in block.vector_hits(query, fetch_k)),
                             key=lambda hit: (-hit[0], hit[1]))
-        return self._attach_names([{'code': code, 'score': max(-1., min(1., score)), 'roi': list(box) if box else None,
-                                    **({'component': label} if label else {})}
-                                   for score, code, box, label in ordered])
+        calibrator = getattr(self.encoder, 'calibrator', None)
+        rows = []
+        for score, code, box, label in ordered:
+            clipped = max(-1., min(1., score))
+            item = {'code': code, 'score': clipped, 'roi': list(box) if box else None,
+                    **({'component': label} if label else {})}
+            if calibrator is not None:
+                item['match_probability'] = round(float(calibrator.predict_proba(clipped)), 4)
+            rows.append(item)
+        attached = self._attach_names(rows)
+        if nice_classes:
+            wanted = set(nice_classes)
+            nice_map = {
+                doc['_id']: set(doc.get('nice_classes', []))
+                for doc in self.trademarks.find({'_id': {'$in': [r['code'] for r in attached]}}, {'nice_classes': 1})
+            }
+            attached = [r for r in attached if not nice_map.get(r['code']) or (nice_map[r['code']] & wanted)]
+        return attached[:k]
 
     def _attach_names(self, records):
         names = self._names([row['code'] for row in records])

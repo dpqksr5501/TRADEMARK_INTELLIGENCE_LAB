@@ -8,6 +8,9 @@
 
 ## 프로젝트 문서
 
+- [v2 모델 아키텍처 개편 및 벤치마크 보고서](docs/MODEL_BENCHMARK_REPORT.md)는 실제 브랜드 357개 DB 기반 LoRA Metric Learning(`R@1 26.9% → 92.9%`), SigLIP 2 다국어 관념 검색, 비엔나 16종 NMS-free DETR 다중·겹침 객체 탐지 개선 결과를 정리합니다.
+- [라이선스 및 상용 컴플라이언스 가이드](docs/LICENSES_AND_COMPLIANCE.md)는 Apache-2.0 중심 상용 안전 모델 선정, 데이터셋 저작권 vs 상표권 고지, NVIDIA CUDA / AMD ROCm / CPU 벤더 중립 설치법을 정리합니다.
+- [재현형 실제 브랜드 DB (`data/`)](data/README.md)는 GitHub에서 내려받아 회사 PC에서도 1줄 명령으로 동일한 브랜드 DB·SQLite·MongoDB 시드를 복원하는 방법을 안내합니다.
 - [맥락과 학습 목표](docs/PROJECT_CONTEXT.md)는 여러 관할의 공보 확인, 정제, 검색, 경보, 공동 검토까지 공부할 흐름과 현재 구현을 기록합니다.
 - [실험과 기술 선택 기록](docs/ENGINEERING_LOG.md)은 비교한 방식, 적용한 방식의 비용과 단점, 실패를 재현한 조건, 다음 검증 기준을 설명합니다.
 - [프로젝트 인계](docs/HANDOFF.md)는 다음 작업에서 먼저 확인할 실행 경로, 모델 준비, 최근 실측을 연결합니다.

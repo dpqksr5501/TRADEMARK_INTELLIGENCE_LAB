@@ -1,0 +1,353 @@
+{
+  "leakage_audit": {
+    "leakage_free": true,
+    "brand_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "models": [
+    {
+      "name": "dinov2-small",
+      "version": "dinov2-small:d384:aspect-pad-v2",
+      "embed_dim": 384,
+      "device": "rocm:AMD Radeon RX 9070 XT",
+      "gallery_size": 340,
+      "test_queries": 227,
+      "absent_queries": 97,
+      "stage1": {
+        "n_queries": 227,
+        "recall@1": 0.2687,
+        "recall@5": 0.4449,
+        "recall@10": 0.4934,
+        "mrr": 0.3571,
+        "pos_mean": 0.7094,
+        "hard_neg_mean": 0.7682,
+        "by_variant": {
+          "horizontal_black": {
+            "top1": 10,
+            "top5": 12,
+            "n": 15,
+            "top1_pct": 66.7
+          },
+          "icon_black": {
+            "top1": 7,
+            "top5": 15,
+            "n": 53,
+            "top1_pct": 13.2
+          },
+          "icon_color": {
+            "top1": 13,
+            "top5": 19,
+            "n": 54,
+            "top1_pct": 24.1
+          },
+          "icon_inverted": {
+            "top1": 4,
+            "top5": 10,
+            "n": 38,
+            "top1_pct": 10.5
+          },
+          "stacked_black": {
+            "top1": 6,
+            "top5": 10,
+            "n": 14,
+            "top1_pct": 42.9
+          },
+          "stacked_color": {
+            "top1": 21,
+            "top5": 35,
+            "n": 53,
+            "top1_pct": 39.6
+          }
+        }
+      },
+      "stage2_patch_rerank": {
+        "recall@1": 0.3436,
+        "recall@5": 0.489,
+        "recall@10": 0.5154,
+        "mrr": 0.4132,
+        "rerank_ms_per_query": 6.33
+      },
+      "stress_tests": {
+        "rotated_20deg_recall@1": 0.175,
+        "rotated_20deg_recall@5": 0.275,
+        "inverted_color_recall@1": 0.15,
+        "inverted_color_recall@5": 0.25,
+        "n_stress": 40
+      },
+      "calibration_and_fpr": {
+        "auroc_pos_vs_hard_and_absent": 0.3829,
+        "absent_max_mean": 0.7786,
+        "absent_fpr_at_raw_0.90": 0.2268,
+        "calibrated_threshold_fpr05": 0.75,
+        "absent_fpr_at_calibrated": 0.6186,
+        "true_positive_rate_at_calibrated": 0.4097,
+        "tpr_at_empirical_5pct_absent_fpr": 0.0573,
+        "empirical_5pct_threshold": 0.9439
+      },
+      "latency": {
+        "gallery_embed_sec": 17.09,
+        "ms_per_query_embed": 3.3
+      }
+    },
+    {
+      "name": "dinov2-base-reg",
+      "version": "dinov2-base-reg:d768:aspect-pad-v2",
+      "embed_dim": 768,
+      "device": "rocm:AMD Radeon RX 9070 XT",
+      "gallery_size": 340,
+      "test_queries": 227,
+      "absent_queries": 97,
+      "stage1": {
+        "n_queries": 227,
+        "recall@1": 0.4493,
+        "recall@5": 0.6167,
+        "recall@10": 0.7048,
+        "mrr": 0.5337,
+        "pos_mean": 0.6786,
+        "hard_neg_mean": 0.6972,
+        "by_variant": {
+          "horizontal_black": {
+            "top1": 13,
+            "top5": 14,
+            "n": 15,
+            "top1_pct": 86.7
+          },
+          "icon_black": {
+            "top1": 13,
+            "top5": 24,
+            "n": 53,
+            "top1_pct": 24.5
+          },
+          "icon_color": {
+            "top1": 20,
+            "top5": 29,
+            "n": 54,
+            "top1_pct": 37.0
+          },
+          "icon_inverted": {
+            "top1": 10,
+            "top5": 17,
+            "n": 38,
+            "top1_pct": 26.3
+          },
+          "stacked_black": {
+            "top1": 6,
+            "top5": 11,
+            "n": 14,
+            "top1_pct": 42.9
+          },
+          "stacked_color": {
+            "top1": 40,
+            "top5": 45,
+            "n": 53,
+            "top1_pct": 75.5
+          }
+        }
+      },
+      "stage2_patch_rerank": {
+        "recall@1": 0.5463,
+        "recall@5": 0.7093,
+        "recall@10": 0.7489,
+        "mrr": 0.6206,
+        "rerank_ms_per_query": 10.41
+      },
+      "stress_tests": {
+        "rotated_20deg_recall@1": 0.15,
+        "rotated_20deg_recall@5": 0.275,
+        "inverted_color_recall@1": 0.2,
+        "inverted_color_recall@5": 0.3,
+        "n_stress": 40
+      },
+      "calibration_and_fpr": {
+        "auroc_pos_vs_hard_and_absent": 0.4499,
+        "absent_max_mean": 0.7223,
+        "absent_fpr_at_raw_0.90": 0.0825,
+        "calibrated_threshold_fpr05": 0.75,
+        "absent_fpr_at_calibrated": 0.4742,
+        "true_positive_rate_at_calibrated": 0.37,
+        "tpr_at_empirical_5pct_absent_fpr": 0.0661,
+        "empirical_5pct_threshold": 0.9135
+      },
+      "latency": {
+        "gallery_embed_sec": 2.29,
+        "ms_per_query_embed": 4.23
+      }
+    },
+    {
+      "name": "siglip2-base",
+      "version": "siglip2-base:d768:aspect-pad-v2",
+      "embed_dim": 768,
+      "device": "rocm:AMD Radeon RX 9070 XT",
+      "gallery_size": 340,
+      "test_queries": 227,
+      "absent_queries": 97,
+      "stage1": {
+        "n_queries": 227,
+        "recall@1": 0.7445,
+        "recall@5": 0.859,
+        "recall@10": 0.8943,
+        "mrr": 0.7986,
+        "pos_mean": 0.8551,
+        "hard_neg_mean": 0.7588,
+        "by_variant": {
+          "horizontal_black": {
+            "top1": 15,
+            "top5": 15,
+            "n": 15,
+            "top1_pct": 100.0
+          },
+          "icon_black": {
+            "top1": 24,
+            "top5": 35,
+            "n": 53,
+            "top1_pct": 45.3
+          },
+          "icon_color": {
+            "top1": 34,
+            "top5": 44,
+            "n": 54,
+            "top1_pct": 63.0
+          },
+          "icon_inverted": {
+            "top1": 29,
+            "top5": 34,
+            "n": 38,
+            "top1_pct": 76.3
+          },
+          "stacked_black": {
+            "top1": 14,
+            "top5": 14,
+            "n": 14,
+            "top1_pct": 100.0
+          },
+          "stacked_color": {
+            "top1": 53,
+            "top5": 53,
+            "n": 53,
+            "top1_pct": 100.0
+          }
+        }
+      },
+      "stage2_patch_rerank": {
+        "recall@1": 0.8282,
+        "recall@5": 0.8811,
+        "recall@10": 0.8943,
+        "mrr": 0.8539,
+        "rerank_ms_per_query": 7.82
+      },
+      "stress_tests": {
+        "rotated_20deg_recall@1": 0.35,
+        "rotated_20deg_recall@5": 0.475,
+        "inverted_color_recall@1": 0.375,
+        "inverted_color_recall@5": 0.45,
+        "n_stress": 40
+      },
+      "calibration_and_fpr": {
+        "auroc_pos_vs_hard_and_absent": 0.7264,
+        "absent_max_mean": 0.7587,
+        "absent_fpr_at_raw_0.90": 0.0,
+        "calibrated_threshold_fpr05": 0.75,
+        "absent_fpr_at_calibrated": 0.567,
+        "true_positive_rate_at_calibrated": 0.7533,
+        "tpr_at_empirical_5pct_absent_fpr": 0.5683,
+        "empirical_5pct_threshold": 0.8216
+      },
+      "latency": {
+        "gallery_embed_sec": 180.77,
+        "ms_per_query_embed": 4.3
+      }
+    },
+    {
+      "name": "trademark-lora",
+      "version": "trademark-lora:dinov2-base-reg:20261204-050906:d512",
+      "embed_dim": 512,
+      "device": "rocm:AMD Radeon RX 9070 XT",
+      "gallery_size": 340,
+      "test_queries": 227,
+      "absent_queries": 97,
+      "stage1": {
+        "n_queries": 227,
+        "recall@1": 0.9207,
+        "recall@5": 0.9736,
+        "recall@10": 0.9868,
+        "mrr": 0.9449,
+        "pos_mean": 0.7778,
+        "hard_neg_mean": 0.472,
+        "by_variant": {
+          "horizontal_black": {
+            "top1": 14,
+            "top5": 15,
+            "n": 15,
+            "top1_pct": 93.3
+          },
+          "icon_black": {
+            "top1": 48,
+            "top5": 51,
+            "n": 53,
+            "top1_pct": 90.6
+          },
+          "icon_color": {
+            "top1": 48,
+            "top5": 51,
+            "n": 54,
+            "top1_pct": 88.9
+          },
+          "icon_inverted": {
+            "top1": 36,
+            "top5": 37,
+            "n": 38,
+            "top1_pct": 94.7
+          },
+          "stacked_black": {
+            "top1": 12,
+            "top5": 14,
+            "n": 14,
+            "top1_pct": 85.7
+          },
+          "stacked_color": {
+            "top1": 51,
+            "top5": 53,
+            "n": 53,
+            "top1_pct": 96.2
+          }
+        }
+      },
+      "stage2_patch_rerank": {
+        "recall@1": 0.9295,
+        "recall@5": 0.978,
+        "recall@10": 0.978,
+        "mrr": 0.9505,
+        "rerank_ms_per_query": 9.18
+      },
+      "stress_tests": {
+        "rotated_20deg_recall@1": 0.775,
+        "rotated_20deg_recall@5": 0.95,
+        "inverted_color_recall@1": 0.85,
+        "inverted_color_recall@5": 0.925,
+        "n_stress": 40
+      },
+      "calibration_and_fpr": {
+        "auroc_pos_vs_hard_and_absent": 0.9375,
+        "absent_max_mean": 0.4248,
+        "absent_fpr_at_raw_0.90": 0.0,
+        "calibrated_threshold_fpr05": 0.6801,
+        "absent_fpr_at_calibrated": 0.0103,
+        "true_positive_rate_at_calibrated": 0.7885,
+        "tpr_at_empirical_5pct_absent_fpr": 0.9295,
+        "empirical_5pct_threshold": 0.5437
+      },
+      "latency": {
+        "gallery_embed_sec": 2.53,
+        "ms_per_query_embed": 3.52
+      }
+    }
+  ]
+}

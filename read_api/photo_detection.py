@@ -41,8 +41,17 @@ LABEL_ALIASES = {'motorbike': 'motorcycle'}
 
 
 class PhotoDetector:
-    def __init__(self, path):
+    def __init__(self, path, *, device: str = 'auto'):
         self.path = path.resolve(strict=True)
+        self._device_pref = device
+        self.is_vienna = (self.path / 'vienna_detector_meta.json').exists()
+        if self.is_vienna:
+            self.segmenter = False
+            self.supports_high_detail = False
+            self.version = f'vienna-detr:{self.path.name}'
+            self._lock = Lock()
+            self._model = None
+            return
         with (self.path / 'config.json').open('rb') as source:
             config = file_digest(source, 'sha256').hexdigest()
         if config == RTDETR_FILES['config.json']:
@@ -76,10 +85,10 @@ class PhotoDetector:
             if self._model is None:
                 import torch
                 from transformers import AutoImageProcessor, AutoModelForObjectDetection
+                from ml.runtime import select_device
 
-                threads = min(os.cpu_count() or 1, int(os.environ.get('LAB_CPU_THREADS', 4)))
-                if torch.get_num_threads() != threads:
-                    torch.set_num_threads(threads)
+                runtime = select_device(self._device_pref)
+                self._device = runtime.device
                 self._torch = torch
                 self._processor = AutoImageProcessor.from_pretrained(self.path, local_files_only=True)
                 factory = AutoModelForObjectDetection
@@ -87,10 +96,11 @@ class PhotoDetector:
                     from transformers import RfDetrForInstanceSegmentation
                     factory = RfDetrForInstanceSegmentation
                 self._model = factory.from_pretrained(self.path, local_files_only=True,
-                    use_safetensors=True, trust_remote_code=False).to('cpu').eval()
+                    use_safetensors=True, trust_remote_code=False).to(self._device).eval()
             with self._torch.inference_mode():
                 resize = {'size': {'height': 640, 'width': 640}} if high_detail else {}
                 inputs = self._processor(images=image, return_tensors='pt', **resize)
+                inputs = {k: v.to(self._device) for k, v in inputs.items()}
                 outputs = self._model(**inputs)
                 decoded = self._processor.post_process_object_detection(outputs, threshold=threshold,
                     target_sizes=[(image.height, image.width)])[0]

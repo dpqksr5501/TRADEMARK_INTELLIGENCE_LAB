@@ -189,13 +189,15 @@ def propose_regions(image, *, method=PROPOSAL_METHOD):
     return boxes
 
 
-def unit_rows(values):
+def unit_rows(values, expected_dim=None):
     matrix = np.asarray(values, dtype=np.float32)
-    if matrix.ndim != 2 or matrix.shape[1] != DIMENSION or not np.isfinite(matrix).all():
-        raise ValueError('Invalid 384-dimensional image embeddings.')
+    if matrix.ndim != 2 or matrix.shape[1] < 16 or not np.isfinite(matrix).all():
+        raise ValueError('Invalid image embeddings.')
+    if expected_dim is not None and matrix.shape[1] != expected_dim:
+        raise ValueError(f'Expected {expected_dim}-dimensional image embeddings, got {matrix.shape[1]}.')
     norms = np.linalg.norm(matrix, axis=1, keepdims=True)
     if not np.isfinite(norms).all() or np.any(norms <= 0):
-        raise ValueError('Invalid 384-dimensional image embeddings.')
+        raise ValueError('Invalid image embeddings.')
     return matrix / norms
 
 
@@ -212,16 +214,42 @@ def model_canvas(image):
 
 
 class DinoEncoder:
-    def __init__(self, model_dir: Path):
+    """Backward-compatible visual encoder supporting frozen DINOv2, SigLIP 2, and fine-tuned LoRA checkpoints."""
+
+    def __init__(self, model_dir: Path, *, device: str = 'auto'):
         self.path = model_dir.resolve(strict=True)
-        with (self.path / 'model.safetensors').open('rb') as weights:
-            if file_digest(weights, 'sha256').hexdigest() != WEIGHTS_SHA:
-                raise ValueError('DINOv2 weights do not match the official SHA-256.')
-        configs = b''.join((self.path / filename).read_bytes()
-                           for filename in ('config.json', 'preprocessor_config.json'))
-        self.version = f'dinov2-small:{WEIGHTS_SHA}:{sha256(configs).hexdigest()}:{PREPROCESS_VERSION}'
+        self._device_pref = device
         self._lock = Lock()
         self._model = None
+        self._pluggable = None
+        self.embed_dim = DIMENSION
+        self.calibrator = None
+
+        if (self.path / 'trademark_meta.json').exists():
+            from ml.retrieval.encoders import PluggableVisualEncoder
+            default_cache = Path(os.environ['LAB_HF_CACHE']) if 'LAB_HF_CACHE' in os.environ else (
+                self.path.parents[1] / 'hf-cache' if (self.path.parents[1] / 'hf-cache').exists() else None
+            )
+            self._pluggable = PluggableVisualEncoder(
+                'trademark-lora', checkpoint_dir=self.path, cache_dir=default_cache, device=device
+            )
+            self.version = self._pluggable.version
+            self.embed_dim = self._pluggable.embed_dim
+            self.calibrator = self._pluggable.calibrator
+            return
+
+        with (self.path / 'model.safetensors').open('rb') as weights:
+            digest = file_digest(weights, 'sha256').hexdigest()
+        configs = b''.join((self.path / filename).read_bytes()
+                           for filename in ('config.json', 'preprocessor_config.json'))
+        if digest == WEIGHTS_SHA:
+            self.version = f'dinov2-small:{WEIGHTS_SHA}:{sha256(configs).hexdigest()}:{PREPROCESS_VERSION}'
+        else:
+            import json
+            cfg = json.loads((self.path / 'config.json').read_text(encoding='utf-8'))
+            self.embed_dim = int(cfg.get('hidden_size', cfg.get('vision_config', {}).get('hidden_size', DIMENSION)))
+            model_type = cfg.get('model_type', 'vision')
+            self.version = f'{model_type}-d{self.embed_dim}:{digest[:16]}:{sha256(configs).hexdigest()[:16]}:{PREPROCESS_VERSION}'
 
     def _forward(self, images):
         with self._lock:
@@ -230,21 +258,28 @@ class DinoEncoder:
                 os.environ['TRANSFORMERS_OFFLINE'] = '1'
                 import torch
                 from transformers import AutoImageProcessor, AutoModel
+                from ml.runtime import select_device
 
-                torch.set_num_threads(min(os.cpu_count() or 1, int(os.environ.get('LAB_CPU_THREADS', 4))))
+                runtime = select_device(self._device_pref)
+                self._device = runtime.device
                 self._torch = torch
                 self._processor = AutoImageProcessor.from_pretrained(self.path, local_files_only=True)
                 self._model = AutoModel.from_pretrained(self.path, local_files_only=True,
                                                         use_safetensors=True, trust_remote_code=False)
-                self._model.to('cpu').eval()
+                self._model.to(self._device).eval()
             with self._torch.inference_mode():
                 inputs = self._processor(images=[model_canvas(image)[0] for image in images], return_tensors='pt')
+                inputs = {k: v.to(self._device) for k, v in inputs.items()}
                 return self._model(**inputs).last_hidden_state.float().cpu().numpy()
 
     def embed(self, images):
-        return unit_rows(self._forward(images)[:, 0, :])
+        if self._pluggable is not None:
+            return self._pluggable.embed(images)
+        return unit_rows(self._forward(images)[:, 0, :], expected_dim=self.embed_dim)
 
     def wordmark_vector(self, image):
+        if self._pluggable is not None:
+            return self._pluggable.wordmark_vector(image)
         # Keep long text inside the official center crop, bounding the working canvas.
         if max(image.size) > 1024:
             image = image.copy()

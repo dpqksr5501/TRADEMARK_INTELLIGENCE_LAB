@@ -88,7 +88,8 @@ class ImageQuery(BaseModel):
     code: str | None = Field(default=None, max_length=32)
     expected_pixels: str | None = Field(default=None, pattern=r'^[0-9a-f]{64}$')
     roi: Box | None = None
-    roi_context: Literal['car'] | None = None
+    roi_context: Literal['car', 'context'] | None = None
+    nice_classes: list[StrictInt] | None = Field(default=None, max_length=15)
     limit: int = Field(default=10, ge=1, le=30)
 
 
@@ -313,6 +314,7 @@ def image_search(request: Request, payload: ImageQuery, actor: Actor):
             payload.mode, payload.limit, code=checked_code(payload.code) if payload.code else None,
             raw=image_bytes(payload.image) if payload.image is not None else None, roi=payload.roi,
             expected_pixels=payload.expected_pixels, roi_context=payload.roi_context,
+            nice_classes=payload.nice_classes,
         )
     except ImageChanged as error:
         raise HTTPException(409, str(error)) from error

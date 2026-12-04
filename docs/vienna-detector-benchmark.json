@@ -1,0 +1,231 @@
+{
+  "base_model": "PekingU/rtdetr_r18vd",
+  "license": "Apache-2.0",
+  "trained_device": "rocm:AMD Radeon RX 9070 XT",
+  "num_classes": 16,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 18.6103,
+      "val_f1": 0.1836,
+      "val_recall": 0.1199,
+      "val_precision": 0.3918,
+      "val_overlap_both_hit": "5/243",
+      "elapsed_sec": 64.4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 12.8263,
+      "val_f1": 0.5136,
+      "val_recall": 0.5079,
+      "val_precision": 0.5194,
+      "val_overlap_both_hit": "58/243",
+      "elapsed_sec": 87.7
+    },
+    {
+      "epoch": 3,
+      "train_loss": 10.8504,
+      "val_f1": 0.5776,
+      "val_recall": 0.6278,
+      "val_precision": 0.5349,
+      "val_overlap_both_hit": "102/243",
+      "elapsed_sec": 113.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 9.4657,
+      "val_f1": 0.6126,
+      "val_recall": 0.6309,
+      "val_precision": 0.5952,
+      "val_overlap_both_hit": "106/243",
+      "elapsed_sec": 144.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 8.3644,
+      "val_f1": 0.6291,
+      "val_recall": 0.6877,
+      "val_precision": 0.5798,
+      "val_overlap_both_hit": "126/243",
+      "elapsed_sec": 173.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 7.6417,
+      "val_f1": 0.64,
+      "val_recall": 0.6814,
+      "val_precision": 0.6034,
+      "val_overlap_both_hit": "127/243",
+      "elapsed_sec": 203.8
+    },
+    {
+      "epoch": 7,
+      "train_loss": 6.9567,
+      "val_f1": 0.6519,
+      "val_recall": 0.694,
+      "val_precision": 0.6145,
+      "val_overlap_both_hit": "135/243",
+      "elapsed_sec": 232.7
+    },
+    {
+      "epoch": 8,
+      "train_loss": 6.4453,
+      "val_f1": 0.6817,
+      "val_recall": 0.7129,
+      "val_precision": 0.6532,
+      "val_overlap_both_hit": "142/243",
+      "elapsed_sec": 261.9
+    },
+    {
+      "epoch": 9,
+      "train_loss": 6.0362,
+      "val_f1": 0.6759,
+      "val_recall": 0.694,
+      "val_precision": 0.6587,
+      "val_overlap_both_hit": "131/243",
+      "elapsed_sec": 290.9
+    },
+    {
+      "epoch": 10,
+      "train_loss": 5.7149,
+      "val_f1": 0.6728,
+      "val_recall": 0.694,
+      "val_precision": 0.6528,
+      "val_overlap_both_hit": "133/243",
+      "elapsed_sec": 316.1
+    },
+    {
+      "epoch": 11,
+      "train_loss": 5.4012,
+      "val_f1": 0.6769,
+      "val_recall": 0.6972,
+      "val_precision": 0.6577,
+      "val_overlap_both_hit": "138/243",
+      "elapsed_sec": 333.3
+    },
+    {
+      "epoch": 12,
+      "train_loss": 5.2566,
+      "val_f1": 0.6872,
+      "val_recall": 0.7035,
+      "val_precision": 0.6717,
+      "val_overlap_both_hit": "139/243",
+      "elapsed_sec": 355.4
+    },
+    {
+      "epoch": 13,
+      "train_loss": 5.1455,
+      "val_f1": 0.6769,
+      "val_recall": 0.6972,
+      "val_precision": 0.6577,
+      "val_overlap_both_hit": "140/243",
+      "elapsed_sec": 385.4
+    },
+    {
+      "epoch": 14,
+      "train_loss": 5.0725,
+      "val_f1": 0.6759,
+      "val_recall": 0.694,
+      "val_precision": 0.6587,
+      "val_overlap_both_hit": "137/243",
+      "elapsed_sec": 402.3
+    }
+  ],
+  "best_val_f1": 0.6872,
+  "cross_family_test": {
+    "threshold": 0.4,
+    "tp": 162,
+    "fp": 191,
+    "fn": 221,
+    "precision": 0.4589,
+    "recall": 0.423,
+    "f1": 0.4402,
+    "overlap_pairs_both_hit": "57/267",
+    "overlap_both_hit_rate": 0.2135,
+    "negative_scenes_fp": 45,
+    "negative_scenes_count": 24,
+    "ms_per_image": 16.32,
+    "per_class": {
+      "star": {
+        "tp": 12,
+        "gt": 26,
+        "pred": 22
+      },
+      "sun_moon": {
+        "tp": 9,
+        "gt": 20,
+        "pred": 13
+      },
+      "flame_drop": {
+        "tp": 7,
+        "gt": 18,
+        "pred": 10
+      },
+      "heart": {
+        "tp": 13,
+        "gt": 21,
+        "pred": 15
+      },
+      "bird_wing": {
+        "tp": 11,
+        "gt": 19,
+        "pred": 27
+      },
+      "fish_animal": {
+        "tp": 0,
+        "gt": 32,
+        "pred": 0
+      },
+      "leaf_plant": {
+        "tp": 8,
+        "gt": 19,
+        "pred": 17
+      },
+      "shield": {
+        "tp": 12,
+        "gt": 23,
+        "pred": 21
+      },
+      "crown": {
+        "tp": 7,
+        "gt": 11,
+        "pred": 22
+      },
+      "cross": {
+        "tp": 8,
+        "gt": 25,
+        "pred": 12
+      },
+      "arrow": {
+        "tp": 11,
+        "gt": 27,
+        "pred": 27
+      },
+      "circle_ring": {
+        "tp": 20,
+        "gt": 24,
+        "pred": 24
+      },
+      "triangle": {
+        "tp": 11,
+        "gt": 21,
+        "pred": 42
+      },
+      "diamond_square": {
+        "tp": 29,
+        "gt": 34,
+        "pred": 96
+      },
+      "stripes_wave": {
+        "tp": 4,
+        "gt": 15,
+        "pred": 5
+      },
+      "text_block": {
+        "tp": 0,
+        "gt": 48,
+        "pred": 0
+      }
+    }
+  }
+}

@@ -2,6 +2,11 @@
 
 KOREAN_NAMES = {
     'triangle': '삼각형', 'ring': '고리', 'cross': '십자', 'diamond': '마름모', 'bars': '세 줄', 'star': '별',
+    # WIPO Vienna Classification figurative categories
+    'sun_moon': '해·달', 'flame_drop': '불꽃·물방울', 'heart': '하트', 'bird_wing': '새·날개',
+    'fish_animal': '물고기·동물', 'leaf_plant': '잎·식물', 'shield': '방패', 'crown': '왕관',
+    'arrow': '화살표', 'circle_ring': '원·고리', 'diamond_square': '마름모·사각형',
+    'stripes_wave': '줄무늬·물결', 'text_block': '문자 영역',
     'person': '사람', 'bicycle': '자전거', 'car': '자동차', 'motorcycle': '오토바이', 'airplane': '비행기',
     'bus': '버스', 'train': '기차', 'truck': '트럭', 'boat': '배', 'traffic light': '신호등',
     'fire hydrant': '소화전', 'stop sign': '정지 표지판', 'parking meter': '주차 요금기', 'bench': '벤치',
