@@ -72,6 +72,25 @@
 
 ---
 
+### 3-4. 대규모 상표 DB 벡터 검색 가속 (10만~50만 건 × 512차원 · `faiss-cpu` MIT)
+
+원자료: [docs/ann-scale-benchmark.json](ann-scale-benchmark.json) · 구현: [ml/retrieval/ann_index.py](../ml/retrieval/ann_index.py) · 서비스 통합: [read_api/image_index.py](../read_api/image_index.py) (`LAB_ANN_BACKEND=auto`, 디스크 저장/즉시 로드 지원)
+
+| DB 규모 (512d) | 검색 방식 | 인덱스 구축 | 쿼리 p50 | **쿼리 p95** | Exact 대비 속도 | **Recall@10** | Recall@50 | 추정 인덱스 RAM |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| **100,000건** | 기존 NumPy Exact | 0.00 s | 3.477 ms | 3.673 ms | 1.0× | 100.0% | 100.0% | 195.3 MiB |
+| **100,000건** | Faiss FlatIP (SIMD Exact) | 0.02 s | 2.568 ms | 2.819 ms | 1.3× | 100.0% | 100.0% | 195.3 MiB |
+| **100,000건** | **Faiss HNSW32 (`L2→Cosine`)** | 6.64 s | **0.220 ms** | **0.247 ms** | **14.9×** | **100.0%** | **95.2%** | 219.7 MiB |
+| **100,000건** | **Faiss IVF-SQ8 (4× RAM 압축)** | 1.15 s | 0.912 ms | 0.993 ms | 3.7× | 98.4% | 88.2% | **48.8 MiB** |
+| **500,000건** | 기존 NumPy Exact | 0.00 s | 19.533 ms | 19.962 ms | 1.0× | 100.0% | 100.0% | 976.6 MiB |
+| **500,000건** | Faiss FlatIP (SIMD Exact) | 0.10 s | 16.779 ms | 17.101 ms | 1.2× | 100.0% | 100.0% | 976.6 MiB |
+| **500,000건** | **Faiss HNSW32 (`L2→Cosine`)** | 71.31 s | **0.298 ms** | **0.337 ms** | **59.2×** | **100.0%** | **91.2%** | 1,098.6 MiB |
+| **500,000건** | **Faiss IVF-SQ8 (4× RAM 압축)** | 5.27 s | 1.987 ms | 2.108 ms | 9.5× | 92.0% | 70.8% | **244.1 MiB** |
+
+- **실무 권장 구성**: 5개국 공보 합산 10만~50만 건 기준 RAM 여유가 있으면 **HNSW32**(`0.34 ms`, Top-10 무손실)를, 저메모리 서버에서는 **IVF-SQ8**(`244 MiB`, `2.1 ms`)로 상위 후보를 뽑은 뒤 2단계 Dense Patch MaxSim 재정렬을 적용하는 2단 파이프라인이 최적입니다.
+
+---
+
 ## 4. 회사 PC(NVIDIA CUDA / CPU)에서 100% 재현 및 도입 절차
 
 ```powershell

@@ -3,6 +3,7 @@
 from collections import OrderedDict
 from dataclasses import dataclass
 from itertools import islice
+import os
 from sys import getsizeof
 from threading import Lock
 from time import monotonic
@@ -148,6 +149,7 @@ class Snapshot:
     expires: float
     blocks: tuple | None
     resident_bytes: int
+    ann_index: object | None = None
 
 
 class ImageSearchIndex:
@@ -158,6 +160,8 @@ class ImageSearchIndex:
         self.revisions = revisions
         self.capacity_bytes = capacity_bytes
         self.refresh_seconds = refresh_seconds
+        self.ann_backend = os.environ.get('LAB_ANN_BACKEND', 'auto').strip().lower()
+        self.ann_min_rows = int(os.environ.get('LAB_ANN_MIN_ROWS', '10000'))
         self._lock = Lock()
         self._snapshots = OrderedDict()
 
@@ -192,6 +196,18 @@ class ImageSearchIndex:
             self._snapshots.move_to_end(key)
         return entry.blocks if entry.blocks is not None else read_blocks(self.images, mode, version)
 
+    def search_global(self, query, version, limit):
+        """Use Faiss ANN snapshot when available for large corpora, else exact block scan."""
+        if self.capacity_bytes > 0:
+            key = ('global', version)
+            _ = self.blocks('global', version)
+            with self._lock:
+                entry = self._snapshots.get(key)
+                ann = entry.ann_index if entry is not None else None
+            if ann is not None:
+                return [(score, code, None, '') for score, code, _ in ann.search(query, limit)]
+        return None
+
     def _load(self, mode, version, revision):
         blocks = []
         used = 0
@@ -208,4 +224,16 @@ class ImageSearchIndex:
                 blocks.append(block)
         finally:
             loader.close()
-        return Snapshot(revision, monotonic() + self.refresh_seconds, tuple(blocks), used)
+        ann_index = None
+        if mode == 'global' and blocks and self.ann_backend != 'numpy':
+            total_rows = sum(len(b.codes) for b in blocks)
+            if total_rows >= self.ann_min_rows:
+                try:
+                    from ml.retrieval.ann_index import ScalableVectorIndex, faiss_available
+                    if faiss_available():
+                        all_vecs = np.concatenate([b.vectors for b in blocks], axis=0)
+                        all_codes = [code for b in blocks for code in b.codes]
+                        ann_index = ScalableVectorIndex(all_vecs.shape[1], backend=self.ann_backend).build(all_vecs, all_codes)
+                except Exception:
+                    ann_index = None
+        return Snapshot(revision, monotonic() + self.refresh_seconds, tuple(blocks), used, ann_index=ann_index)

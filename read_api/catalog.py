@@ -430,10 +430,14 @@ class Catalog:
         expected_dim = getattr(self.encoder, 'embed_dim', DIMENSION)
         if query.ndim != 1 or query.shape[0] != expected_dim or not np.isfinite(query).all():
             raise ValueError('Invalid image query vector.')
-        blocks = self.image_search.blocks(mode, self.encoder.version)
         fetch_k = k * 5 if nice_classes else k
-        ordered = nsmallest(fetch_k, (hit for block in blocks for hit in block.vector_hits(query, fetch_k)),
-                            key=lambda hit: (-hit[0], hit[1]))
+        ann_hits = self.image_search.search_global(query, self.encoder.version, fetch_k) if mode == 'global' else None
+        if ann_hits is not None:
+            ordered = ann_hits
+        else:
+            blocks = self.image_search.blocks(mode, self.encoder.version)
+            ordered = nsmallest(fetch_k, (hit for block in blocks for hit in block.vector_hits(query, fetch_k)),
+                                key=lambda hit: (-hit[0], hit[1]))
         calibrator = getattr(self.encoder, 'calibrator', None)
         rows = []
         for score, code, box, label in ordered:

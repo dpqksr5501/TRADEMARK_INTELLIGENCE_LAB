@@ -80,6 +80,14 @@ LICENSE_REGISTRY: dict[str, AssetLicense] = {
         source_url="https://huggingface.co/PaddlePaddle",
         notes="Lightweight text detection and recognition for wordmarks.",
     ),
+    "facebookresearch/faiss": AssetLicense(
+        asset_id="facebookresearch/faiss",
+        kind="model",
+        license_name="MIT",
+        commercial_safe=True,
+        source_url="https://github.com/facebookresearch/faiss",
+        notes="High-speed SIMD/HNSW/IVF-SQ8 vector similarity search engine for 100K-10M+ trademark registries.",
+    ),
     "cncf/artwork": AssetLicense(
         asset_id="cncf/artwork",
         kind="dataset",

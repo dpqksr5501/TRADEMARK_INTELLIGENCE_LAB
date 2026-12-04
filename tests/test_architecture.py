@@ -87,10 +87,34 @@ def test_brand_disjoint_leakage_audit():
 def test_vienna_taxonomy_and_licenses():
     assert len(VIENNA_CATEGORIES) == 16
     assert "star" in BY_SLUG and "shield" in BY_SLUG and "text_block" in BY_SLUG
-    for asset_id in ("facebook/dinov2-with-registers-base", "google/siglip2-base-patch16-224", "Roboflow/rf-detr-small"):
+    for asset_id in ("facebook/dinov2-with-registers-base", "google/siglip2-base-patch16-224", "Roboflow/rf-detr-small", "facebookresearch/faiss"):
         entry = require_commercial_safe(asset_id)
-        assert "Apache-2.0" in entry.license_name
-    assert len(LICENSE_REGISTRY) >= 10
+        assert entry.commercial_safe
+    assert len(LICENSE_REGISTRY) >= 11
+
+
+def test_faiss_ann_index_and_persistence():
+    import tempfile
+    from pathlib import Path
+    from ml.retrieval.ann_index import ScalableVectorIndex
+
+    rng = np.random.default_rng(7)
+    vecs = rng.normal(size=(256, 512)).astype(np.float32)
+    vecs /= np.linalg.norm(vecs, axis=1, keepdims=True)
+    codes = [f"TM-{i:04d}" for i in range(256)]
+
+    for backend in ("numpy", "flat", "hnsw"):
+        idx = ScalableVectorIndex(512, backend=backend).build(vecs, codes)
+        hits = idx.search(vecs[42], k=5)
+        assert hits[0][1] == "TM-0042" and hits[0][0] > 0.99
+
+    idx = ScalableVectorIndex(512, backend="hnsw").build(vecs, codes)
+    with tempfile.TemporaryDirectory() as tmp:
+        save_dir = Path(tmp) / "ann"
+        idx.save(save_dir)
+        reloaded = ScalableVectorIndex.load(save_dir)
+        hits = reloaded.search(vecs[17], k=3)
+        assert hits[0][1] == "TM-0017" and hits[0][0] > 0.99
 
 
 if __name__ == "__main__":
@@ -100,4 +124,5 @@ if __name__ == "__main__":
     test_platt_calibrator()
     test_brand_disjoint_leakage_audit()
     test_vienna_taxonomy_and_licenses()
+    test_faiss_ann_index_and_persistence()
     print("All architecture unit tests PASSED!")

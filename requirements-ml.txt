@@ -14,4 +14,5 @@ fastapi>=0.115.0
 uvicorn[standard]>=0.34.0
 httpx>=0.28.0
 resvg-py>=0.2.0
+faiss-cpu>=1.9.0
 tqdm>=4.67.0
