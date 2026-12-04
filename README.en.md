@@ -8,6 +8,9 @@ The optional workspace supports name, image, region, wordmark and symbol, and co
 
 ## Project notes
 
+- [v2 Model Architecture & Benchmark Report](docs/MODEL_BENCHMARK_REPORT.md) summarizes the refactor from frozen 384d CPU-only search to vendor-neutral LoRA metric learning (`R@1 26.9% → 92.9%`), multilingual SigLIP 2 conceptual search, Vienna 16-class NMS-free DETR, and Faiss HNSW/IVF-SQ8 benchmarks (100K–500K vectors).
+- [Licenses & Commercial Compliance](docs/LICENSES_AND_COMPLIANCE.md) documents Apache-2.0/MIT model choices, copyright vs. trademark notices, and NVIDIA CUDA / AMD ROCm / CPU setup.
+- [Reproducible Brand DB (`data/`)](data/README.md) provides pinned manifests and lightweight SQLite seeding for one-command reproduction on any workstation.
 - [Project context and learning goals](docs/PROJECT_CONTEXT.md) outlines the multi-jurisdiction publication, retrieval, monitoring, and review workflow and its implementation status.
 - [Engineering log](docs/ENGINEERING_LOG.md) records the alternatives tested, the trade-offs of the selected approaches, observed failures, and the remaining validation work.
 - [Project handoff](docs/HANDOFF.md) points to the current runtime, local model setup, and evidence for resuming the work. The detailed notes are in Korean.

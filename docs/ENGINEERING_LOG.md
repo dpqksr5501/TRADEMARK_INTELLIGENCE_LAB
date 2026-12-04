@@ -1,6 +1,6 @@
 # 실험과 기술 선택 기록
 
-2026-12-03 KST 기준. 시스템을 공부하는 이유와 목표 흐름은 [프로젝트 맥락](PROJECT_CONTEXT.md), 현재 실행과 모델 설치는 [프로젝트 인계](HANDOFF.md)에 있다. 이 문서는 로컬에서 구현·비교한 방식과 관측 결과를 연결한다. 각 수치는 연결된 실험의 표본, 버전, 입력, 채점 조건에서 해석한다.
+2026-12-04 KST 기준. 시스템을 공부하는 이유와 목표 흐름은 [프로젝트 맥락](PROJECT_CONTEXT.md), 현재 실행과 모델 설치는 [프로젝트 인계](HANDOFF.md), v2 아키텍처 실측은 [v2 모델 벤치마크 보고서](MODEL_BENCHMARK_REPORT.md)에 있다. 이 문서는 로컬에서 구현·비교한 방식과 관측 결과를 연결한다. 각 수치는 연결된 실험의 표본, 버전, 입력, 채점 조건에서 해석한다.
 
 ## 1. PHP 사이트 이전, API 전환과 데이터 복구
 
@@ -119,3 +119,15 @@
 | 단일 특징 맵의 ROIAlign, 패치 클러스터링, 집중 영역 | 배치 crop의 위치·시간·메모리와 비교한다. 라벨이 있는 작은 도형에서 좌표가 보존되는지와 배경에 끌리는 정도를 같이 잰다. |
 | PCA·IVF/PQ·HNSW, Faiss·hnswlib, MongoDB Vector Search·Milvus·Elasticsearch | 384차원 exact와 같은 갤러리에서 상위 후보 재현율을 비교한다. 차원 축소, 코드북 fitting, 색인 갱신·삭제와 복구 비용이 운영 요구에 맞는지 측정한다. |
 | ONNX Runtime·OpenVINO·가속기 실행, FP16/INT8 | CPU 기준의 동일 입력과 출력·순위 동등성을 확인한다. 대체 backend의 실제 연산 배정, 재색인 필요성과 메모리 이득을 정한다. 이번 배포의 모델 추론 실측은 Windows 로컬 CPU에서 수행했다. |
+
+## 10. 2026-12-04 v2 아키텍처 개편, Metric Learning, 비엔나 DETR 및 Faiss ANN
+
+기존 코드의 구조적 한계(384차원·단일 SHA·CPU 하드코딩, 미보정 유사도 점수, 단일 스타일 과적합, 소규모 NumPy 전수 검색)를 해결하기 위해 `ml/` 모듈과 `read_api/`를 전면 개편하고, 모든 모델·데이터셋을 Apache-2.0/MIT/CC0 상용 안전 기준으로 통일했다. [v2 보고서](MODEL_BENCHMARK_REPORT.md) · [라이선스 가이드](LICENSES_AND_COMPLIANCE.md)
+
+| 문제와 진단 | 적용한 해결책 | 실측 결과 및 교훈 |
+|---|---|---|
+| **벤더 종속성 및 iGPU 오선택.** 로컬 AMD RX 9070 XT 환경에서 `cuda:0`이 Ryzen 내장 iGPU(`gfx1036`)로 잡혀 커널 오류가 발생했고, 회사 NVIDIA GPU 이식성도 보장해야 했다. | [ml/runtime.py](../ml/runtime.py)에서 VRAM 내림차순 정렬 + Linear self-test로 검증된 외장 GPU만 자동 선택(`CUDA`/`ROCm`/`CPU` 공용). 모든 체크포인트는 표준 `safetensors`/LoRA로 저장. | 로컬 ROCm 7.2.1 (`bfloat16`)에서 학습·검증 완료; 코드·가중치 수정 없이 NVIDIA CUDA / CPU 이식 가능. |
+| **숨겨진 리브랜딩 데이터 누수.** CNCF 공식 저장소에서 이름만 바뀐 `chubaofs`와 `cubefs`가 동일 이미지 5장을 공유해 `train`/`val`에 나뉘어 들어갔다. | `audit_leakage`로 픽셀·브랜드 중복을 자동 차단하고, [build_brand_db.py](../ml/datasets/build_brand_db.py)에 정규화 이름 + 픽셀 해시 교차 중복 제거를 추가. | 357개 실제 브랜드(1,905장)에서 `train`/`val`/`test` 간 브랜드·픽셀 누수 `0`건 달성. |
+| **Frozen 백본의 레이아웃 편향과 미등록 오탐.** 기존 DINOv2-S는 340개 갤러리에서 미지 브랜드 71개 대상 `R@1 26.9%`, 색 반전 심벌 `10.5%`, 미등록 `0.90` 오탐 `22.7%`였다. | `DINOv2-Base-with-Registers` + LoRA(`r=16`, 2.22% 파라미터) + `DualStatPool`(512d) + **Sub-center ArcFace($K=3$) + Multi-Similarity Loss** + Platt Calibration + **2단계 Dense Patch MaxSim 재정렬** 적용. | 봉인 테스트 **`R@1 92.9%`**, **`R@5 97.8%`**, **`AUROC 0.9375`**, 미등록 보정 오탐 **`1.03%`**, 20° 회전 **`77.5%`**, 쿼리 지연 `12.7 ms`. SigLIP 2 다국어 관념 검색도 `R@10 92.9%` 확인. |
+| **DETR 1차 단일 스타일 과적합 & CDN 빈 타깃 크래시.** Lucide 단독 학습 시 Tabler 교차 `F1 0.440`, 미지원 오탐 `45/24`였고, `RT-DETR v2`에 완전 빈 타깃 이미지를 넣으면 CDN `split_with_sizes` 오류가 발생했다. | Lucide + Bootstrap Icons(선화+솔리드) 다중 스타일 혼합 + 학습 양성 장면의 55%에 미지원 방해 도형(1~2개)을 배경으로 주입하고 `RT-DETR v2 R50vd`로 학습. | `Val F1 0.687 → 0.847`, 봉인 Cross-Family(Tabler) **`F1 0.440 → 0.585`**(`thr=0.70`), 미지원 오탐 `45 → 22건`, 추론 `19.4 ms/장`. |
+| **대규모 DB(10만~50만 건) 검색 및 Faiss HNSW 메트릭 선택.** 정규화 벡터에서 `IndexHNSWFlat`에 `METRIC_INNER_PRODUCT`를 쓰면 그래프 탐색 재현율이 불안정했다. | [ml/retrieval/ann_index.py](../ml/retrieval/ann_index.py)에서 정규화 벡터용 HNSW를 **`METRIC_L2`**($\cos = 1 - d^2/2$)로 전환하고, `read_api/image_index.py`에 자동 전환(`LAB_ANN_BACKEND=auto`) 및 디스크 영속화 통합. | 50만 건×512d 기준 **`HNSW32 p95 0.337 ms` (59.2× 가속, `Recall@10 100.0%`)**, **`IVF-SQ8` RAM 4배 압축(`244.1 MiB`, `p95 2.108 ms`)** 실측. |
