@@ -12,6 +12,7 @@ Measures:
 from __future__ import annotations
 
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 import time
@@ -22,7 +23,7 @@ from sklearn.metrics import roc_auc_score
 
 from ..runtime import clear_device_cache
 from .encoders import PluggableVisualEncoder
-from .reranker import dense_patch_maxsim
+from .reranker import prepare_salient_patches, prepared_patch_maxsim
 
 
 def audit_leakage(manifest: dict) -> dict:
@@ -56,6 +57,16 @@ def load_images(rows: list[dict], image_root: Path, transform=None) -> list[Imag
     return imgs
 
 
+def verify_manifest_images(manifest: dict, image_root: Path) -> None:
+    """Fail when the local images differ from the inputs covered by the split audit."""
+    for row in manifest["records"]:
+        path = image_root / row["rel_path"]
+        with Image.open(path) as image:
+            pixel_sha = sha256(image.convert("RGB").tobytes()).hexdigest()
+            if list(image.size) != row["size"] or pixel_sha != row["pixel_sha"]:
+                raise ValueError(f"Image differs from benchmark manifest: {path}")
+
+
 def evaluate_encoder(
     name: str,
     encoder: PluggableVisualEncoder,
@@ -66,7 +77,7 @@ def evaluate_encoder(
     rerank_weight: float = 0.35,
     batch_size: int = 24,
 ) -> dict:
-    records = [r for r in manifest["records"] if (image_root / r["rel_path"]).exists()]
+    records = manifest["records"]
     # Build a realistic gallery: ALL registered (non-absent) gallery logos across train+val+test
     # so test queries must find their match amidst the full multi-hundred brand registry!
     gallery = [r for r in records if r["role"] == "gallery" and not r.get("is_absent_brand")]
@@ -136,10 +147,13 @@ def evaluate_encoder(
     reranked_sim = sim.copy()
     if rerank_top_k > 1 and g_patches and q_patches:
         t_rr = time.perf_counter()
+        prepared_gallery = [prepare_salient_patches(grid) for grid in g_patches]
+        del g_patches
         for i in range(len(test_queries)):
             top_cands = np.argsort(-sim[i])[:rerank_top_k]
+            query = prepare_salient_patches(q_patches[i])
             for cidx in top_cands:
-                patch_score, _, _ = dense_patch_maxsim(q_patches[i], g_patches[cidx])
+                patch_score, _, _ = prepared_patch_maxsim(query, prepared_gallery[cidx])
                 reranked_sim[i, cidx] = (1.0 - rerank_weight) * sim[i, cidx] + rerank_weight * patch_score
         rerank_ms = round(1000.0 * (time.perf_counter() - t_rr) / max(1, len(test_queries)), 2)
         stage2 = summarize_ranks(reranked_sim, test_queries)
@@ -182,6 +196,7 @@ def evaluate_encoder(
     absent_fpr_090 = float((absent_max_scores >= 0.90).mean()) if len(absent_max_scores) else 0.0
     absent_fpr_cal = float((absent_max_scores >= thr_cal).mean()) if len(absent_max_scores) else 0.0
     pos_tpr_cal = float((pos_scores >= thr_cal).mean()) if len(pos_scores) else 0.0
+    accepted_correct = (sim.argmax(axis=1) == [brand_to_gidx[row["brand_id"]] for row in test_queries]) & (sim.max(axis=1) >= thr_cal)
 
     # Compute Recall at exact 5% FPR on absent brands (threshold-independent operating point)
     if len(absent_max_scores):
@@ -215,6 +230,7 @@ def evaluate_encoder(
             "calibrated_threshold_fpr05": round(thr_cal, 4),
             "absent_fpr_at_calibrated": round(absent_fpr_cal, 4),
             "true_positive_rate_at_calibrated": round(pos_tpr_cal, 4),
+            "correct_top1_accept_rate_at_calibrated": round(float(accepted_correct.mean()), 4),
             "tpr_at_empirical_5pct_absent_fpr": round(tpr_at_fpr05, 4),
             "empirical_5pct_threshold": round(thr_empirical_05, 4),
         },
@@ -232,9 +248,11 @@ def main() -> None:
     parser.add_argument("--manifest", type=Path, default=Path("data/brand_catalog_manifest.json"))
     parser.add_argument("--image-root", type=Path, default=Path(".lab/datasets/brands/images"))
     parser.add_argument("--hf-cache", type=Path, default=Path(".lab/hf-cache"))
-    parser.add_argument("--lora-dir", type=Path, default=Path(".lab/models/trademark-lora-v2"))
+    parser.add_argument("--lora-dir", type=Path, default=Path(".lab/models/trademark-lora-v4"))
     parser.add_argument("--output", type=Path, default=Path("docs/retrieval-v2-benchmark.json"))
     parser.add_argument("--device", default="auto")
+    parser.add_argument("--single-item-batchnorm", action="store_true",
+                        help="Compare v4 with evaluation BatchNorm on singleton batches (separate model version).")
     parser.add_argument("--models", nargs="+", default=["dinov2-small", "dinov2-base-reg", "siglip2-base", "trademark-lora"])
     args = parser.parse_args()
 
@@ -243,14 +261,15 @@ def main() -> None:
     print("Leakage audit:", leakage)
     if not leakage["leakage_free"]:
         raise RuntimeError(f"Data leakage detected: {leakage}")
+    verify_manifest_images(manifest, args.image_root)
 
     reports = []
     for key in args.models:
         if key == "trademark-lora":
             if not (args.lora_dir / "trademark_meta.json").exists():
-                print(f"[skip] LoRA checkpoint not found at {args.lora_dir}")
-                continue
-            enc = PluggableVisualEncoder("trademark-lora", checkpoint_dir=args.lora_dir, cache_dir=args.hf_cache, device=args.device)
+                raise FileNotFoundError(f"LoRA checkpoint not found at {args.lora_dir}")
+            enc = PluggableVisualEncoder("trademark-lora", checkpoint_dir=args.lora_dir, cache_dir=args.hf_cache,
+                                         device=args.device, single_item_batchnorm=args.single_item_batchnorm)
         else:
             enc = PluggableVisualEncoder(key, cache_dir=args.hf_cache, device=args.device)
         res = evaluate_encoder(key, enc, manifest, args.image_root)

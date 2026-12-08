@@ -1,0 +1,140 @@
+{
+  "edition": "NCL 13-2026",
+  "effective_date": "2026-01-01",
+  "notes": "Dynamic external Nice Classification taxonomy reflecting NCL 13-2026 shifts (eyewear/sunglasses -> Cl.10, emergency vehicles -> Cl.12, tongue scrapers -> Cl.21).",
+  "classes": [
+    {
+      "nice_class": 3,
+      "title_ko": "화장품·세면용품·향수",
+      "title_en": "Cosmetics, skincare, perfumes, toiletries",
+      "similar_groups": ["G0301", "G0302"],
+      "keywords": ["화장품", "스킨케어", "세럼", "로션", "선크림", "샴푸", "비누", "향수", "마스크팩", "뷰티", "cosmetics", "skincare", "perfume", "shampoo"]
+    },
+    {
+      "nice_class": 5,
+      "title_ko": "의약품·건강기능식품·영양제",
+      "title_en": "Pharmaceuticals, dietary supplements, medical preparations",
+      "similar_groups": ["G0501", "G0502"],
+      "keywords": ["의약품", "영양제", "비타민", "건강기능식품", "프로바이오틱스", "유산균", "제약", "살균제", "pharmaceutical", "vitamin", "supplement", "medicine"]
+    },
+    {
+      "nice_class": 9,
+      "title_ko": "소프트웨어·전자기기·AI·모바일앱",
+      "title_en": "Downloadable software, AI apps, electronics, computers",
+      "similar_groups": ["G0901", "G0902"],
+      "keywords": ["소프트웨어", "모바일앱", "어플리케이션", "인공지능", "AI", "반도체", "센서", "컴퓨터", "스마트폰", "전자기기", "소프트웨어 다운로드", "software", "app", "electronics", "semiconductor"]
+    },
+    {
+      "nice_class": 10,
+      "title_ko": "의료기기·광학안경·선글라스 (NCL 13-2026 개정 반영)",
+      "title_en": "Medical apparatus, optical eyewear, spectacles, sunglasses (NCL 13-2026)",
+      "similar_groups": ["G1001", "G1002"],
+      "keywords": ["의료기기", "진단기기", "안경", "선글라스", "콘택트렌즈", "광학안경", "보청기", "마사지기", "medical device", "sunglasses", "eyeglasses", "spectacles", "contact lens"]
+    },
+    {
+      "nice_class": 12,
+      "title_ko": "자동차·운송기기·긴급구조차량 (NCL 13-2026 개정 반영)",
+      "title_en": "Vehicles, automobiles, bicycles, drones, emergency/rescue vehicles (NCL 13-2026)",
+      "similar_groups": ["G1201"],
+      "keywords": ["자동차", "전기차", "자전거", "킥보드", "드론", "구급차", "소방차", "긴급차량", "구조차량", "모빌리티", "vehicle", "car", "ev", "bicycle", "emergency vehicle", "ambulance"]
+    },
+    {
+      "nice_class": 14,
+      "title_ko": "귀금속·주얼리·시계",
+      "title_en": "Jewelry, precious metals, watches",
+      "similar_groups": ["G1401"],
+      "keywords": ["주얼리", "반지", "목걸이", "귀걸이", "팔찌", "시계", "귀금속", "jewelry", "watch", "ring", "necklace"]
+    },
+    {
+      "nice_class": 18,
+      "title_ko": "가방·지갑·가죽제품·우산",
+      "title_en": "Bags, handbags, backpacks, wallets, leather goods",
+      "similar_groups": ["G1801"],
+      "keywords": ["가방", "백팩", "핸드백", "지갑", "캐리어", "가죽", "에코백", "반려동물 의류", "bag", "backpack", "wallet", "leather", "luggage"]
+    },
+    {
+      "nice_class": 21,
+      "title_ko": "주방용기·텀블러·개인위생도구 (NCL 13-2026 혀클리너 포함)",
+      "title_en": "Household utensils, containers, bottles, toothbrushes, tongue scrapers (NCL 13-2026)",
+      "similar_groups": ["G2101"],
+      "keywords": ["텀블러", "머그컵", "주방용품", "밀폐용기", "칫솔", "혀클리너", "화장품 브러시", "tumbler", "mug", "kitchenware", "tongue scraper", "bottle"]
+    },
+    {
+      "nice_class": 25,
+      "title_ko": "의류·신발·모자·패션",
+      "title_en": "Clothing, footwear, headwear, sportswear",
+      "similar_groups": ["G2501", "G2502"],
+      "keywords": ["의류", "옷", "티셔츠", "운동복", "신발", "운동화", "모자", "양말", "패션", "아웃도어", "clothing", "apparel", "shoes", "sneakers", "hat", "fashion"]
+    },
+    {
+      "nice_class": 29,
+      "title_ko": "육류·유제품·가공식품·밀키트",
+      "title_en": "Meat, dairy, processed foods, kimchi, meal kits",
+      "similar_groups": ["G2901"],
+      "keywords": ["김치", "닭가슴살", "우유", "치즈", "요거트", "밀키트", "반찬", "가공식품", "견과류", "kimchi", "dairy", "meat", "meal kit", "processed food"]
+    },
+    {
+      "nice_class": 30,
+      "title_ko": "커피·차·베이커리·디저트·소스",
+      "title_en": "Coffee, tea, bakery, bread, confectionery, sauces",
+      "similar_groups": ["G3001", "G3002"],
+      "keywords": ["커피", "원두", "디저트", "케이크", "빵", "베이커리", "쿠키", "초콜릿", "라면", "소스", "차", "coffee", "tea", "bakery", "bread", "dessert", "chocolate"]
+    },
+    {
+      "nice_class": 31,
+      "title_ko": "반려동물 사료·간식·농산물·식물",
+      "title_en": "Pet food, pet treats, fresh fruits, agricultural products",
+      "similar_groups": ["G3101"],
+      "keywords": ["반려동물", "강아지", "고양이", "사료", "수제 간식", "애견간식", "과일", "채소", "농산물", "pet food", "pet treats", "dog snacks", "cat food", "fresh fruit"]
+    },
+    {
+      "nice_class": 35,
+      "title_ko": "온라인 쇼핑몰·유통·광고·마케팅",
+      "title_en": "Online retail, e-commerce, advertising, marketing, wholesale",
+      "similar_groups": ["S3501", "S3502"],
+      "keywords": ["쇼핑몰", "온라인 판매", "이커머스", "소매업", "도매업", "유통", "광고", "마케팅", "프랜차이즈", "플랫폼 중개", "e-commerce", "online store", "retail", "marketing", "advertising"]
+    },
+    {
+      "nice_class": 36,
+      "title_ko": "금융·핀테크·결제·보험·부동산",
+      "title_en": "Finance, fintech, electronic payment, insurance, real estate",
+      "similar_groups": ["S3601"],
+      "keywords": ["금융", "핀테크", "간편결제", "송금", "보험", "투자", "자산관리", "부동산", "fintech", "payment", "banking", "insurance", "finance"]
+    },
+    {
+      "nice_class": 41,
+      "title_ko": "교육·강의·엔터테인먼트·게임서비스",
+      "title_en": "Education, online courses, entertainment, publishing, gaming",
+      "similar_groups": ["S4101"],
+      "keywords": ["교육", "학원", "온라인 강의", "컨텐츠", "유튜브", "엔터테인먼트", "출판", "피트니스", "education", "academy", "course", "entertainment", "publishing"]
+    },
+    {
+      "nice_class": 42,
+      "title_ko": "IT·클라우드·SaaS·AI개발·디자인설계",
+      "title_en": "SaaS, cloud computing, software development, AI platform, industrial design",
+      "similar_groups": ["S4201", "S4202"],
+      "keywords": ["SaaS", "클라우드", "소프트웨어 개발", "AI 서비스", "웹개발", "보안솔루션", "데이터 분석", "제품 디자인", "플랫폼 개발", "saas", "cloud", "software development", "ai platform", "design"]
+    },
+    {
+      "nice_class": 43,
+      "title_ko": "카페·음식점·요식업·숙박",
+      "title_en": "Cafe, restaurant, food and beverage services, hotel",
+      "similar_groups": ["S4301"],
+      "keywords": ["카페", "커피전문점", "음식점", "식당", "레스토랑", "베이커리 카페", "주점", "숙박", "호텔", "배달음식점", "cafe", "restaurant", "hotel", "f&b"]
+    },
+    {
+      "nice_class": 44,
+      "title_ko": "병원·의료서비스·피부관리·반려동물미용",
+      "title_en": "Medical clinics, healthcare, beauty salons, veterinary & pet grooming",
+      "similar_groups": ["S4401"],
+      "keywords": ["병원", "의원", "치과", "피부과", "미용실", "에스테틱", "동물병원", "애견미용", "clinic", "hospital", "beauty salon", "veterinary"]
+    },
+    {
+      "nice_class": 45,
+      "title_ko": "법률·특허·상표·지식재산 서비스",
+      "title_en": "Legal services, patent & trademark attorney, IP monitoring, licensing",
+      "similar_groups": ["S4501"],
+      "keywords": ["법률", "특허", "상표", "변리사", "지식재산", "IP 모니터링", "라이선싱", "분쟁대응", "법무", "legal", "patent", "trademark", "intellectual property"]
+    }
+  ]
+}

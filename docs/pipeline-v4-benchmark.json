@@ -1,0 +1,43 @@
+{
+  "input_auto_router": {
+    "correct": 26,
+    "total": 26,
+    "accuracy_pct": 100.0
+  },
+  "real_photo_logo_gate": {
+    "model": "IDEA-Research/grounding-dino-tiny (Apache-2.0)",
+    "detected_count": 8,
+    "total_scenes": 8,
+    "raw_scene_sim_mean": 0.3413,
+    "gated_logo_sim_mean": 0.7828,
+    "similarity_gain": 0.4415,
+    "idama_edge_sim_mean": 0.7539
+  },
+  "ncl_13_2026_goods_recommender": {
+    "edition": "NCL 13-2026",
+    "top1_hits": 8,
+    "top3_hits": 8,
+    "total": 8,
+    "top1_pct": 100.0
+  },
+  "distinctiveness_precheck": {
+    "passed": 6,
+    "total": 6
+  },
+  "active_learning_lora_loop": {
+    "promoted": true,
+    "regressed": false,
+    "n_pairs": 2,
+    "before_pair_scores": [
+      -0.0877,
+      0.1851
+    ],
+    "after_pair_scores": [
+      -0.187,
+      0.3738
+    ],
+    "pre_val_r1": 0.9693,
+    "post_val_r1": 0.9749
+  },
+  "total_elapsed_sec": 85.71
+}

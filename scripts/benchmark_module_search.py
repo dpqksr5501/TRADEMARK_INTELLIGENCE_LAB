@@ -7,8 +7,8 @@ from time import perf_counter
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-from read_api.vision import DinoEncoder, unit_rows
-from read_api.wordmarks import WordmarkReader, name_match, word_key, wordmark_score
+from ml.retrieval.vision import DinoEncoder, unit_rows
+from ml.retrieval.wordmarks import WordmarkReader, name_match, word_key, wordmark_score
 from scripts.benchmark_mono_shapes import ICONS
 from scripts.report_revision_eval import json_file
 

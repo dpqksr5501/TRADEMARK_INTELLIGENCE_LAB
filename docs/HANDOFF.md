@@ -1,61 +1,35 @@
-# Trademark Intelligence Lab 인계
+# 모델 인계 (v4 아키텍처)
 
-2026-12-04 KST · [한국어 README](../README.md) · [English README](../README.en.md) · [v2 모델 벤치마크 보고서](MODEL_BENCHMARK_REPORT.md) · [라이선스 가이드](LICENSES_AND_COMPLIANCE.md)
+2026-12-08 KST · [README](../README.md) · [모델 벤치마크 보고서](MODEL_BENCHMARK_REPORT.md) · [v4 아키텍처 심층 감사](V4_ARCHITECTURE_AUDIT.md) · [라이선스 가이드](LICENSES_AND_COMPLIANCE.md)
 
-[프로젝트 맥락과 학습 목표](PROJECT_CONTEXT.md)에서 공부할 시스템과 구현 상태를 확인한다. 모델이나 기능을 바꾸기 전에는 [실험과 기술 선택 기록](ENGINEERING_LOG.md)에서 기존 실패, 적용 근거와 비교 조건을 확인한다.
+웹/UI/PHP 계층을 분리한 순수 ML·모델 저장소 기준의 인계 문서입니다. 체크포인트는 `.lab/models/`에, 원본 베이스 모델 캐시는 `.lab/hf-cache/`에 보관합니다. 신규 학습은 `--output-dir`로 새 경로를 지정해 기존 기준선 체크포인트를 보존하세요.
 
-## 실행 구조와 확인 결과
+## 현재 현역 모델 및 핵심 진입점
 
-```text
-브라우저 → Nginx → PHP 배포 및 세션 확인 → MongoDB
-                 ↘ FastAPI 읽기·검색·검토 → MongoDB
-승인된 로컬 공보 파일 → 반입 워커 → 색인 → 감시 비교 → 앱 내 검토
-```
-
-| 작업 경로 | 가져갈 구현 | 검증 |
+| 구성 요소 | 현역 모델 / 모듈 | 비고 |
 |---|---|---|
-| PHP 사이트 이전 | 두 로컬 실행 환경을 Nginx의 한 주소에서 전환하고 PHP 세션과 MongoDB를 공유 | 같은 URL에서 전환·롤백, 로그인, 등록·조회 |
-| FastAPI 읽기 전환 | `GET /api/trademarks`만 전환하고 PHP에서 내부 세션 검증 | 응답 본문·헤더, 권한 유지, FastAPI 중단 뒤 PHP 복구 |
-| 검색과 검토 | 이름·이형·5개국 호칭, 해시, 동적 차원 벡터(`DINOv2`/`SigLIP 2`/`LoRA`), 2단계 Dense Patch 재정렬, 니스 분류 필터, `Faiss HNSW/IVF-SQ8`, 편집 revision, 공동 검토 | 누수 0% 봉인 브랜드 평가, 100K/500K ANN 벤치마크, 브라우저 조작, 편집 충돌 |
-| 다중 객체 분석 | WIPO 비엔나 16종 NMS-free `RT-DETR v2 R50vd` + 오프라인 `Qwen2.5-VL-7B` Grounder + 기존 실사진 RF-DETR/단색 도형 | 교차 패밀리(Tabler) F1·겹침 쌍·미지원 오탐 검증, `read_api` E2E 로드 |
-| 공보 반입과 감시 | 관할국·출원번호로 식별하고 공보 호수와 URL을 기록. 재현형 실제 브랜드 시드(`data/`) 및 모델 버전별 저장 벡터로 감시 비교 | 동일 번호를 가진 두 관할, 작업 재시도, 경보 중복 제거, 비교 불가 표시 |
+| **시각 브랜드 검색 (주력)** | `.lab/models/trademark-lora-v4` ([ml/retrieval/train.py](../ml/retrieval/train.py) · [encoders.py](../ml/retrieval/encoders.py)) | `DINOv2-Base-reg` + LoRA(`512d`) + `HR→LR Self-Distillation`, Sealed Stage-1 R@1 `93.83%`, 20° 회전 `82.5%`, 보정 미등록 오탐 `0.00%` |
+| **가림 강인 2단계 재정렬** | `dense_patch_maxsim` ([ml/retrieval/reranker.py](../ml/retrieval/reranker.py)) | `Top-K Truncated MaxSim` (`top_match_ratio=0.60`), 45% 가림 R@1 `87.0%` / R@5 `94.4%` |
+| **입력 라우터 & 실사 로고 게이트** | [router.py](../ml/pipeline/router.py) · [photo_gate.py](../ml/pipeline/photo_gate.py) | 무가중치 3-클래스 라우터(`clean_logo`/`design_drawing`/`real_photo`) + `GroundingDINO-tiny` (`Apache-2.0`, `trust_remote_code=False`) + `IDAMA` 엣지 정렬 + `enhance_low_res_query` |
+| **비엔나 16종 다중·겹침 탐지** | `.lab/models/vienna-detr-v2-r50` ([ml/detection/detector.py](../ml/detection/detector.py)) | `RT-DETR v2 R50vd` (`Apache-2.0`), Cross-Family `thr=0.70` F1 `0.5853` (`20.5ms/장`), 오프라인 `Qwen2.5/3-VL` 자동 라벨링 지원 |
+| **호칭 · 관념 · 지정상품 · 식별력** | [names.py](../ml/retrieval/names.py) · [scorer.py](../ml/monitoring/scorer.py) · [goods_recommender.py](../ml/monitoring/goods_recommender.py) | 한글↔영문 교차 호칭 + 요부(`F1 0.929`, P `1.000`) + `SigLIP 2`(이미지↔텍스트) + `E5-Small` **NCL 13-2026** 지정상품 추천(`100%`) + 제33조 식별력 경고(`100%`) + 유사군/D-Day/화이트리스트 4축 스코어러 |
+| **통합 파이프라인 & 피드백 학습** | [orchestrator.py](../ml/pipeline/orchestrator.py) · [feedback_loop.py](../ml/retrieval/feedback_loop.py) | `HotwideTrademarkPipeline` 단일 진입점 + 검토자 `[유사]`/`[오탐]` 피드백 기반 회귀 방지 LoRA 증분 학습 |
+| **런타임 & 하드웨어 계층 선택** | [ml/runtime.py](../ml/runtime.py) | AMD ROCm / NVIDIA CUDA(TF32·4bit 자동 감지) / CPU 무수정 호환 + `recommend_model_tier()` |
 
-로컬 검증의 실행 명령은 README에 있다. 새 서버의 DNS·TLS·DB 접근 정책과 승인된 공보 소스의 실제 연결은 운영 환경에서 따로 검증한다. [통합 검증 기록](VERIFICATION.md)
+## 오프라인 재검증 & 운영 시 먼저 확인할 항목
 
-## 품질 수치와 적용 기준
+1. **오프라인 전체 점검** (`HF_HUB_OFFLINE=1`, `TRANSFORMERS_OFFLINE=1`):
+   - `python -m tests.test_architecture` (단위 테스트)
+   - `python -m ml.retrieval.evaluate --models trademark-lora --lora-dir .lab/models/trademark-lora-v4 --output .lab/retrieval-v4.json`
+   - `python -m ml.pipeline.benchmark_comprehensive --lora-dir .lab/models/trademark-lora-v4 --output .lab/comprehensive-v4.json`
+2. **단건 vs 배치 일관성 및 메모리 예산**:
+   - `DualStatPool`의 단건 vs 배치 차이는 `ml.retrieval.verify_batch_consistency`로 점검합니다([기록](MONITORING_VERIFICATION.md#v4-단건배치-일관성)).
+   - 5개 모델을 한 프로세스에 상주시키면 피크 VRAM이 `~4.9 GB`(CPU RSS `~4.1 GB`)까지 올라가므로, 8GB 이하 GPU나 저메모리 서버에서는 `scripts.profile_v4_models`로 프로파일링한 뒤 LRU 언로드 또는 작업 큐 분리를 적용하세요([상세](V4_ARCHITECTURE_AUDIT.md#다섯-모델의-cpu-rocm-피크-메모리-및-지연)).
+3. **실무 데이터 투입 후 필수 과제**:
+   - 실제 특허청 공보 도안 + 비엔나 코드 데이터로 `vienna-detr` 재학습(합성 아이콘 갭 해소) 및 실제 위조품/간판 촬영 사진 200~500장으로 `OpenLogoGate` + `LoRA v4` 임계값 재보정.
+   - `data/ncl_13_2026_taxonomy.json` 및 `ml/monitoring/scorer.py`의 유사군 테이블을 특허청 최신 고시 기준으로 주기적 동기화.
 
-- **v2 실제 브랜드 로고 검색 (`Trademark LoRA` + 2단계 패치 재정렬).** 357개 실제 브랜드(1,905장)의 100% 누수 없는 봉인 테스트(71개 미지 브랜드, 340 갤러리)에서 **Top-1 `92.9%`**, **Top-5 `97.8%`**, **AUROC `0.9375`**, 미등록 브랜드 `0.90` 오탐 `0.0%` · 보정 임계값(`0.6801`) 오탐 `1.03%`(1/97건), 20° 회전 `77.5%`를 기록했다(기존 Frozen DINOv2-S는 Top-1 `26.9%`, 오탐 `22.7%`). [v2 벤치마크 보고서](MODEL_BENCHMARK_REPORT.md)
-- **다국어 관념 검색 (`SigLIP 2 Base`).** 글자 없는 순수 심벌 357개 갤러리에서 영어·한국어·베트남어 텍스트 질의만으로 **Top-1 `78.6%` (11/14), Top-5 `85.7%` (12/14), Top-10 `92.9%` (13/14)**를 기록했다. [관념 검색 원자료](conceptual-siglip2-benchmark.json)
-- **대규모 벡터 검색 (`Faiss` MIT).** 50만 건 × 512차원 기준 **`HNSW32 (L2→Cosine)` `p95 0.337 ms` (NumPy 대비 59.2× 가속, `Recall@10 100.0%`)**, **`IVF-SQ8` RAM 4배 압축(`244.1 MiB`, `p95 2.108 ms`)**을 확인했다. [ANN 벤치마크 원자료](ann-scale-benchmark.json)
-- **비엔나 16종 다중·겹침 객체 탐지 (`RT-DETR v2 R50vd`, Apache-2.0).** 다중 스타일(Lucide+Bootstrap) + 55% 미지원 방해 도형 학습으로 **Val `F1 0.847`**(겹침 쌍 `63.9%`), **봉인 Cross-Family(Tabler) `F1 0.585`**(`thr=0.70`, `19.4 ms/장`, 미지원 오탐 `22/24`)를 기록했다. 실제 출원 일러스트는 회사 데이터 확보 후 `Qwen2.5-VL-7B` 자동 라벨링 + 추가 파인튜닝이 필요하다. [탐지 벤치마크 원자료](vienna-detector-v2-benchmark.json)
-- **기존 CPU 기준선 (전체·심벌 감시 / 단색 도형 / 실사진).** CPU 전용 환경에서의 CNCF 24건 `whole-symbol`, 단색 도형 6종, Open Images 실사진 수치는 [검색·수집 연구](SEARCH_RESEARCH.md) · [도형 평가](MODULE_COMPARISON.md) · [실사진 검증](STAR_AND_CAR_EVALUATION.md)에 보존했다.
+## 선택 실험 및 과거 기록
 
-## 선택 모델 준비
-
-DINOv2-S와 RF-DETR의 CPU 설치 및 고정 모델 다운로드는 [한국어 README](../README.md#선택-cpu-모델-준비)에 있다. 문자·심벌 검색과 `whole-symbol` 감시에는 DINOv2-S에 더해 PP-OCRv5가 필요하다. 모델 파일은 `.lab/models/`에 두며, 실행 시 고정된 SHA-256을 확인한다.
-
-1. `& $python -m pip install -r requirements-wordmarks.txt`로 OCR 패키지를 준비한다. `$python`은 README 예제의 `.lab\read-venv\Scripts\python.exe`다.
-2. [PP-OCRv5 한국어 인식기 고정본](https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_safetensors/tree/6ef525a357645ce46495c7ed1fef622c4e009e7a)의 `config.json`, `preprocessor_config.json`, `model.safetensors`를 `.lab/models/ocr/`에 둔다.
-3. [PP-OCRv5 탐지기 고정본](https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_safetensors/tree/c5041d225cf951ff06900ab81a3c7d543c45e2ad)의 같은 세 파일을 `.lab/models/ocrdet/`에 둔다.
-4. 기존 이미지에 OCR·심벌 색인이 필요하면 백필 결과의 `pending`을 확인한다. 서버 실행과 워커에서 같은 모델 경로를 사용한다.
-
-```powershell
-$model = '.\.lab\models\dinov2-small'
-& $python .\scripts\lab.py run --with-lab --model-dir $model --wordmark-model-dir .lab\models
-```
-
-다른 터미널에서 같은 가상환경을 사용한다.
-
-```powershell
-$python = '.\.lab\read-venv\Scripts\python.exe'
-$model = '.\.lab\models\dinov2-small'
-& $python -m read_api.jobs --model-dir $model --wordmark-model-dir .lab\models backfill-wordmarks
-```
-
-## 운영 환경에서 확인할 항목
-
-- 공식 소스별 자동 접근·보관 범위와 정정·철회 공보의 적용 규칙을 문서화한다. 원문 공보와 파서 버전, 마지막으로 성공한 호수, 누락 건수를 보존한다.
-- 운영 자료로 감시 임계값과 처리량을 측정한다. 후보 색인을 바꿀 경우 기존 exact 검색을 기준으로 상위 후보 재현율, 갱신 지연, RAM을 함께 확인한다.
-- 복잡한 상표는 도형 종류와 면적뿐 아니라 겹침, 문자 뒤 가림, 미지원 범주도 포함한다. 모델별 CPU 지연과 검토자가 정정해야 한 비율을 기록한다.
-
-[검색·수집 연구](SEARCH_RESEARCH.md) · [모델 평가](MODULE_COMPARISON.md) · [외부 자산 고지](THIRD_PARTY_NOTICES.md)
+- **PP-OCRv5 실험**: `requirements-wordmarks.txt`를 별도 환경에 설치하고 `ocr/`·`ocrdet/` 가중치를 준비합니다(`ml.retrieval.wordmarks.check_weights` 검증).
+- **과거 웹 실습 기록**: 제거된 웹·MongoDB·경보 워커의 과거 검증 기록은 [웹 검증 기록](VERIFICATION.md)과 [모니터링 검증 기록](MONITORING_VERIFICATION.md)에 보존되어 있습니다. 정리 시점의 웹 스택 압축 백업은 로컬 `.lab/archive/web-stack-before-model-only.zip`에 남아 있습니다.

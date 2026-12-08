@@ -11,6 +11,7 @@ from PIL import Image
 import torch
 
 from ..datasets.vienna import BY_SLUG
+from ..licenses import require_commercial_safe
 from ..runtime import amp_context, select_device
 
 
@@ -79,20 +80,23 @@ class ViennaObjectDetector:
 
 
 class QwenVLMGrounder:
-    """Optional offline Teacher / Auto-Labeler using Qwen2.5-VL-7B-Instruct (Apache-2.0).
+    """Optional offline Teacher / Auto-Labeler / Curved-Text OCR using Qwen2.5-VL-7B or Qwen3-VL-8B (Apache-2.0).
 
-    Designed for batch gazette indexing and difficult composite marks on >=12-16GB VRAM GPUs
-    (NVIDIA CUDA or AMD ROCm). Parses structured JSON bounding boxes + Vienna labels + OCR text.
+    Runs in bf16 on >=14GB VRAM GPUs (NVIDIA CUDA or AMD ROCm RX 9070 XT).
+    On company NVIDIA 8-12GB GPUs, automatically uses optional 4-bit bitsandbytes quantization if installed.
     """
 
     PROMPT = (
         "Analyze this trademark/logo image. Identify every distinct visual object, geometric shape, "
-        "animal/plant/emblem symbol, and text block, even when overlapping. Return strict JSON array: "
-        '[{"label": "short english name", "vienna_hint": "e.g. star/shield/crown/circle/text", '
-        '"box_2d": [ymin, xmin, ymax, xmax]}]. Coordinates are normalized 0..1000.'
+        "animal/plant/emblem symbol, and curved/stylized text block, even when overlapping. Return strict JSON array: "
+        '[{"label": "short english name", "vienna_hint": "star|sun_moon|flame_drop|heart|bird_wing|fish_animal|leaf_plant|'
+        'shield|crown|cross|arrow|circle_ring|triangle|diamond_square|stripes_wave|text_block", '
+        '"ocr_text": "exact text if text_block else empty", "box_2d": [ymin, xmin, ymax, xmax]}]. '
+        "Coordinates are normalized 0..1000."
     )
 
     def __init__(self, model_id: str = "Qwen/Qwen2.5-VL-7B-Instruct", *, cache_dir: Path | None = None, device: str = "auto"):
+        require_commercial_safe(model_id)
         self.model_id = model_id
         self.cache_dir = str(cache_dir) if cache_dir else None
         self.runtime = select_device(device)
@@ -102,14 +106,64 @@ class QwenVLMGrounder:
     def _load(self) -> None:
         if self._model is not None:
             return
-        from transformers import AutoProcessor, Qwen2_5_VLForConditionalGeneration
+        from transformers import AutoModelForImageTextToText, AutoProcessor
+        from ..runtime import detect_optional_accelerators
 
-        kwargs = {"cache_dir": self.cache_dir} if self.cache_dir else {}
-        dtype = torch.bfloat16 if self.runtime.device.startswith("cuda") else torch.float32
+        kwargs = {"cache_dir": self.cache_dir, "trust_remote_code": False}
+        acc = detect_optional_accelerators(self.runtime)
+        use_4bit = acc["cuda_bitsandbytes_4bit"] and 7.0 <= self.runtime.vram_gb < 14.0
         self._processor = AutoProcessor.from_pretrained(self.model_id, **kwargs)
-        self._model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
-            self.model_id, torch_dtype=dtype, **kwargs
-        ).to(self.runtime.device).eval()
+        if use_4bit:
+            from transformers import BitsAndBytesConfig
+
+            qcfg = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.bfloat16, bnb_4bit_quant_type="nf4")
+            self._model = AutoModelForImageTextToText.from_pretrained(
+                self.model_id, quantization_config=qcfg, device_map="auto", use_safetensors=True, **kwargs
+            ).eval()
+        else:
+            dtype = torch.bfloat16 if self.runtime.device.startswith("cuda") else torch.float32
+            self._model = AutoModelForImageTextToText.from_pretrained(
+                self.model_id, torch_dtype=dtype, use_safetensors=True, **kwargs
+            ).to(self.runtime.device).eval()
+
+    def auto_label_to_coco(self, image_paths: list[Path], out_coco_json: Path) -> dict:
+        """Teacher->Student pipeline: convert VLM detections on real gazette logos into COCO JSON for D-FINE fine-tuning."""
+        from ..datasets.vienna import VIENNA_CATEGORIES
+
+        images_meta = []
+        annotations = []
+        ann_id = 1
+        for img_id, path in enumerate(image_paths, start=1):
+            with Image.open(path) as im:
+                rgb = im.convert("RGB")
+                w, h = rgb.size
+                items = self.ground(rgb)
+            images_meta.append({"id": img_id, "file_name": path.name, "width": w, "height": h, "overlap_pairs": []})
+            for item in items:
+                slug = str(item.get("vienna_hint", "")).strip().lower()
+                cat = BY_SLUG.get(slug)
+                if cat is None:
+                    continue
+                x0, y0, x1, y1 = item["box"]
+                bw, bh = max(1, x1 - x0), max(1, y1 - y0)
+                annotations.append({
+                    "id": ann_id,
+                    "image_id": img_id,
+                    "category_id": cat.id,
+                    "bbox": [x0, y0, bw, bh],
+                    "area": bw * bh,
+                    "iscrowd": 0,
+                    "ocr_text": item.get("ocr_text", ""),
+                })
+                ann_id += 1
+        payload = {
+            "images": images_meta,
+            "annotations": annotations,
+            "categories": [{"id": c.id, "name": c.slug, "vienna_code": c.vienna_code} for c in VIENNA_CATEGORIES],
+        }
+        out_coco_json.parent.mkdir(parents=True, exist_ok=True)
+        out_coco_json.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        return {"images": len(images_meta), "annotations": len(annotations), "output": str(out_coco_json)}
 
     def ground(self, image: Image.Image, max_new_tokens: int = 512) -> list[dict]:
         self._load()

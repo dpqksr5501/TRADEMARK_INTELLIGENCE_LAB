@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from scripts.benchmark_mono_shapes import hits
 from scripts.benchmark_revision_objects import WEIGHT_SHA
-from read_api.vision import CAR_CONTEXT_GAIN, CAR_RETRY_SCORE
+from ml.retrieval.vision import CAR_CONTEXT_GAIN, CAR_RETRY_SCORE
 
 
 def json_file(path):

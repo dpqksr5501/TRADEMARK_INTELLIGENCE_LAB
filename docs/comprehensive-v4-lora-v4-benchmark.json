@@ -1,0 +1,250 @@
+{
+  "leakage_audit": {
+    "leakage_free": true,
+    "brand_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "device": "rocm:AMD Radeon RX 9070 XT",
+  "total_test_cases": 796,
+  "suite_a_deformations": {
+    "gallery_size": 340,
+    "unseen_brands_tested": 54,
+    "total_queries": 486,
+    "deformations": {
+      "subtle_hue_shift_90deg": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 100.0,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 1.0,
+          "pos_sim_mean": 0.9624
+        }
+      },
+      "ultra_tiny_32px": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 51.9,
+          "recall@5_pct": 75.9,
+          "recall@10_pct": 81.5,
+          "mrr": 0.6142,
+          "pos_sim_mean": 0.4097
+        },
+        "sharpen_tta": {
+          "n": 54,
+          "recall@1_pct": 53.7,
+          "recall@5_pct": 75.9,
+          "recall@10_pct": 79.6,
+          "mrr": 0.6233,
+          "pos_sim_mean": 0.3865
+        }
+      },
+      "tiny_scale_48px": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 77.8,
+          "recall@5_pct": 88.9,
+          "recall@10_pct": 94.4,
+          "mrr": 0.834,
+          "pos_sim_mean": 0.5807
+        },
+        "sharpen_tta": {
+          "n": 54,
+          "recall@1_pct": 75.9,
+          "recall@5_pct": 90.7,
+          "recall@10_pct": 92.6,
+          "mrr": 0.8248,
+          "pos_sim_mean": 0.5623
+        }
+      },
+      "aspect_stretch_1.45x": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 100.0,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 1.0,
+          "pos_sim_mean": 0.9067
+        }
+      },
+      "mirror_flip": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 100.0,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 1.0,
+          "pos_sim_mean": 0.9393
+        },
+        "dual_view_mirror_defense": {
+          "n": 54,
+          "recall@1_pct": 100.0,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 1.0,
+          "pos_sim_mean": 0.9802
+        }
+      },
+      "rotation_25deg": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 100.0,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 1.0,
+          "pos_sim_mean": 0.8281
+        }
+      },
+      "occlusion_30pct": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 98.1,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 0.9852,
+          "pos_sim_mean": 0.8982
+        },
+        "topk_maxsim_rerank": {
+          "n": 54,
+          "recall@1_pct": 98.1,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 0.9852,
+          "pos_sim_mean": 0.9113
+        }
+      },
+      "heavy_occlusion_45pct": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 85.2,
+          "recall@5_pct": 94.4,
+          "recall@10_pct": 96.3,
+          "mrr": 0.8954,
+          "pos_sim_mean": 0.7826
+        },
+        "topk_maxsim_rerank": {
+          "n": 54,
+          "recall@1_pct": 87.0,
+          "recall@5_pct": 94.4,
+          "recall@10_pct": 98.1,
+          "mrr": 0.9029,
+          "pos_sim_mean": 0.8118
+        }
+      },
+      "bw_design_line_drawing": {
+        "single_view": {
+          "n": 54,
+          "recall@1_pct": 88.9,
+          "recall@5_pct": 94.4,
+          "recall@10_pct": 98.1,
+          "mrr": 0.9158,
+          "pos_sim_mean": 0.6732
+        },
+        "idama_edge_aligned": {
+          "n": 54,
+          "recall@1_pct": 100.0,
+          "recall@5_pct": 100.0,
+          "recall@10_pct": 100.0,
+          "mrr": 1.0,
+          "pos_sim_mean": 1.0
+        }
+      }
+    }
+  },
+  "suite_b_real_photos_and_overlap": {
+    "b1_single_real_photo": {
+      "n_scenes": 30,
+      "logo_box_detected_iou40": 29,
+      "logo_box_detected_pct": 96.7,
+      "raw_photo_r1_pct": 0.0,
+      "raw_photo_r5_pct": 10.0,
+      "gated_logo_r1_pct": 80.0,
+      "gated_logo_r5_pct": 96.7
+    },
+    "b2_overlapping_multi_logo_real_photo": {
+      "n_scenes": 20,
+      "total_brand_instances": 40,
+      "both_boxes_separated": 19,
+      "both_boxes_separated_pct": 95.0,
+      "instance_r1_pct": 97.5,
+      "instance_r5_pct": 100.0,
+      "both_brands_r1_pct": 95.0,
+      "both_brands_r5_pct": 100.0
+    }
+  },
+  "suite_c_input_router": {
+    "total": 144,
+    "correct": 122,
+    "accuracy_pct": 84.7,
+    "confusion_matrix": {
+      "clean_logo": {
+        "clean_logo": 45,
+        "design_drawing": 8,
+        "real_photo": 1
+      },
+      "design_drawing": {
+        "clean_logo": 2,
+        "design_drawing": 38,
+        "real_photo": 0
+      },
+      "real_photo": {
+        "clean_logo": 11,
+        "design_drawing": 0,
+        "real_photo": 39
+      }
+    }
+  },
+  "suite_d_text_goods_distinctiveness": {
+    "phonetic_dominant": {
+      "n_pos": 30,
+      "n_neg": 30,
+      "tp": 26,
+      "fp": 0,
+      "fn": 4,
+      "tn": 30,
+      "precision": 1.0,
+      "recall": 0.8667,
+      "f1": 0.9286,
+      "missed_positives_sample": [
+        [
+          "NAVER",
+          "네이버 주식회사"
+        ],
+        [
+          "HYUNDAI",
+          "현대 그룹"
+        ],
+        [
+          "PHOENIX",
+          "피닉스"
+        ],
+        [
+          "CYBER",
+          "사이버"
+        ]
+      ],
+      "false_positives": []
+    },
+    "ncl_13_2026_goods": {
+      "total": 20,
+      "top1": 20,
+      "top3": 20,
+      "top1_pct": 100.0,
+      "top3_pct": 100.0
+    },
+    "distinctiveness_art33": {
+      "total": 16,
+      "correct": 16,
+      "accuracy_pct": 100.0
+    }
+  },
+  "elapsed_sec": 34.4
+}

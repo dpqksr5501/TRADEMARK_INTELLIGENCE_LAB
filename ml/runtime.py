@@ -69,6 +69,10 @@ def select_device(preferred: str = "auto") -> RuntimeInfo:
             if 0 <= idx < count and _probe_gpu_device(idx):
                 props = torch.cuda.get_device_properties(idx)
                 torch.cuda.set_device(idx)
+                if backend == "cuda":
+                    # Enable NVIDIA TensorFloat-32 matmul/cudnn acceleration on Ampere+ GPUs (RTX 30/40/50, L4, A10, A100).
+                    torch.backends.cuda.matmul.allow_tf32 = True
+                    torch.backends.cudnn.allow_tf32 = True
                 vram_gb = round(props.total_memory / (1024 ** 3), 2)
                 dtype = "bfloat16" if torch.cuda.is_bf16_supported() else "float16"
                 return RuntimeInfo(
@@ -122,3 +126,59 @@ def clear_device_cache() -> None:
             torch.cuda.empty_cache()
     except ImportError:
         pass
+
+
+def detect_optional_accelerators(runtime: RuntimeInfo) -> dict[str, bool]:
+    """Probe optional CUDA/ROCm ecosystem packages without ever making them hard dependencies."""
+    import importlib.util
+
+    def has(mod: str) -> bool:
+        return importlib.util.find_spec(mod) is not None
+
+    is_cuda = runtime.backend == "cuda"
+    return {
+        "torch_sdpa": True,
+        "cuda_tf32": is_cuda,
+        "cuda_flash_attn": is_cuda and has("flash_attn"),
+        "cuda_bitsandbytes_4bit": is_cuda and has("bitsandbytes"),
+        "cuda_tensorrt": is_cuda and has("tensorrt"),
+        "vllm": has("vllm"),
+        "onnxruntime": has("onnxruntime"),
+    }
+
+
+def recommend_model_tier(runtime: RuntimeInfo) -> dict:
+    """Select the optimal commercial-safe model profile for unknown company hardware (CPU / 8GB / 16GB+ CUDA or ROCm)."""
+    acc = detect_optional_accelerators(runtime)
+    if runtime.device.startswith("cuda") and runtime.vram_gb >= 14.0:
+        return {
+            "tier": "enterprise-gpu-16gb+",
+            "visual_encoder": "trademark-lora (DINOv2-B-reg, 512d)",
+            "detector": "D-FINE-Medium (Vienna 16, Apache-2.0)",
+            "conceptual_text": "BAAI/bge-m3 (MIT) or intfloat/multilingual-e5-small (MIT)",
+            "conceptual_vision": "google/siglip2-base-patch16-224 (Apache-2.0)",
+            "vlm_teacher_ocr": "Qwen/Qwen3-VL-8B-Instruct (Apache-2.0, bf16)",
+            "ann_index": "Faiss HNSW32",
+            "accelerators": acc,
+        }
+    if runtime.device.startswith("cuda") and runtime.vram_gb >= 7.5:
+        return {
+            "tier": "mid-gpu-8gb",
+            "visual_encoder": "trademark-lora (DINOv2-B-reg, 512d)",
+            "detector": "D-FINE-Medium (Vienna 16, Apache-2.0)",
+            "conceptual_text": "intfloat/multilingual-e5-small (MIT)",
+            "conceptual_vision": "google/siglip2-base-patch16-224 (Apache-2.0)",
+            "vlm_teacher_ocr": "Qwen/Qwen3-VL-8B-Instruct (4-bit CUDA bitsandbytes) or batch CPU/off-peak",
+            "ann_index": "Faiss HNSW32",
+            "accelerators": acc,
+        }
+    return {
+        "tier": "cpu-or-low-vram",
+        "visual_encoder": "trademark-lora (DINOv2-B-reg, 512d)",
+        "detector": "D-FINE-Medium (Vienna 16, Apache-2.0)",
+        "conceptual_text": "intfloat/multilingual-e5-small (MIT)",
+        "conceptual_vision": "google/siglip2-base-patch16-224 (on-demand)",
+        "vlm_teacher_ocr": "disabled (use PP-OCRv5 mobile)",
+        "ann_index": "Faiss IVF-SQ8 (4x RAM compression)",
+        "accelerators": acc,
+    }

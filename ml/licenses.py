@@ -59,10 +59,10 @@ LICENSE_REGISTRY: dict[str, AssetLicense] = {
     "Qwen/Qwen2.5-VL-3B-Instruct": AssetLicense(
         asset_id="Qwen/Qwen2.5-VL-3B-Instruct",
         kind="model",
-        license_name="Qwen Research / Apache-2.0 (check 7B Apache-2.0)",
-        commercial_safe=True,
-        source_url="https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
-        notes="For commercial deployment, prefer Qwen2.5-VL-7B-Instruct (Apache-2.0) over 3B (Qwen Research License).",
+        license_name="Qwen Research License",
+        commercial_safe=False,
+        source_url="https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/main/LICENSE",
+        notes="Excluded by the Apache-2.0 or MIT model policy.",
     ),
     "Qwen/Qwen2.5-VL-7B-Instruct": AssetLicense(
         asset_id="Qwen/Qwen2.5-VL-7B-Instruct",
@@ -87,6 +87,70 @@ LICENSE_REGISTRY: dict[str, AssetLicense] = {
         commercial_safe=True,
         source_url="https://github.com/facebookresearch/faiss",
         notes="High-speed SIMD/HNSW/IVF-SQ8 vector similarity search engine for 100K-10M+ trademark registries.",
+    ),
+    "intfloat/multilingual-e5-small": AssetLicense(
+        asset_id="intfloat/multilingual-e5-small",
+        kind="model",
+        license_name="MIT",
+        commercial_safe=True,
+        source_url="https://huggingface.co/intfloat/multilingual-e5-small",
+        notes="Lightweight 118M multilingual text encoder (384d, 100+ languages) for cross-lingual wordmark conceptual similarity (e.g., APPLE <-> 사과).",
+    ),
+    "BAAI/bge-m3": AssetLicense(
+        asset_id="BAAI/bge-m3",
+        kind="model",
+        license_name="MIT",
+        commercial_safe=True,
+        source_url="https://huggingface.co/BAAI/bge-m3",
+        notes="High-accuracy 568M multilingual dense+sparse text encoder for enterprise GPU servers.",
+    ),
+    "PekingU/rtdetr_v2_r50vd": AssetLicense(
+        asset_id="PekingU/rtdetr_v2_r50vd",
+        kind="model",
+        license_name="Apache-2.0",
+        commercial_safe=True,
+        source_url="https://huggingface.co/PekingU/rtdetr_v2_r50vd",
+        notes="NMS-free RT-DETR v2 ResNet-50vd detector (v2 Vienna baseline).",
+    ),
+    "ustc-community/dfine-medium-obj2coco": AssetLicense(
+        asset_id="ustc-community/dfine-medium-obj2coco",
+        kind="model",
+        license_name="Apache-2.0",
+        commercial_safe=True,
+        source_url="https://huggingface.co/ustc-community/dfine-medium-obj2coco",
+        notes="Next-gen NMS-free D-FINE detector with Fine-grained Distribution Refinement (FDR) for overlapping trademark components.",
+    ),
+    "Qwen/Qwen3-VL-8B-Instruct": AssetLicense(
+        asset_id="Qwen/Qwen3-VL-8B-Instruct",
+        kind="model",
+        license_name="Apache-2.0",
+        commercial_safe=True,
+        source_url="https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+        notes="Commercial-safe 32-language curved-text OCR, 2D grounding auto-labeler, and examiner draft VLM.",
+    ),
+    "IDEA-Research/grounding-dino-tiny": AssetLicense(
+        asset_id="IDEA-Research/grounding-dino-tiny",
+        kind="model",
+        license_name="Apache-2.0",
+        commercial_safe=True,
+        source_url="https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+        notes="Native Transformers (trust_remote_code=False) open-vocabulary zero-shot logo/emblem/signboard detector for real photos.",
+    ),
+    "google/owlv2-base-patch16-ensemble": AssetLicense(
+        asset_id="google/owlv2-base-patch16-ensemble",
+        kind="model",
+        license_name="Apache-2.0",
+        commercial_safe=True,
+        source_url="https://huggingface.co/google/owlv2-base-patch16-ensemble",
+        notes="Native Transformers open-vocabulary object/logo detector (Google DeepMind, Apache-2.0).",
+    ),
+    "ZhengPeng7/BiRefNet": AssetLicense(
+        asset_id="ZhengPeng7/BiRefNet",
+        kind="model",
+        license_name="MIT",
+        commercial_safe=True,
+        source_url="https://github.com/ZhengPeng7/BiRefNet",
+        notes="Commercial-safe high-precision background removal / salient matting for real product design photos.",
     ),
     "cncf/artwork": AssetLicense(
         asset_id="cncf/artwork",
@@ -137,4 +201,6 @@ def require_commercial_safe(asset_id: str) -> AssetLicense:
         raise KeyError(f"Unregistered asset license: {asset_id}. Register it in ml/licenses.py first.")
     if not entry.commercial_safe:
         raise PermissionError(f"Asset {asset_id} ({entry.license_name}) is not marked commercial-safe.")
+    if entry.kind == "model" and entry.license_name not in {"Apache-2.0", "MIT"}:
+        raise PermissionError(f"Asset {asset_id} ({entry.license_name}) must use Apache-2.0 or MIT.")
     return entry

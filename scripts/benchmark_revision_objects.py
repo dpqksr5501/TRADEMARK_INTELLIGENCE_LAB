@@ -77,10 +77,10 @@ def make_predictor(args):
     if args.model == 'florence':
         return florence(args.work/'models/florence-2-base-ft')
     if args.model == 'rf':
-        from read_api.photo_detection import PhotoDetector, SCENE_LIMIT
+        from ml.detection.photo_detection import PhotoDetector, SCENE_LIMIT
         rf = PhotoDetector(args.work/'models/rf-detr-small')
         return lambda image: [dict(box=b, label=n) for b,n,_ in rf.boxes(image,limit=SCENE_LIMIT)]
-    from read_api.mono_shapes import fit_shapes
+    from ml.detection.mono_shapes import fit_shapes
     if args.model == 'before':
         return lambda image: fit_shapes(image, recover_stars=False, recover_outlines=False)
     return lambda image: fit_shapes(image, recover_outlines=False)

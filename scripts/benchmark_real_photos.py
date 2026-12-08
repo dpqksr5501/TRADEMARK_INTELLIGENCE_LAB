@@ -7,8 +7,8 @@ from time import perf_counter
 
 import numpy as np
 
-from read_api.photo_detection import DETECTOR_SCORE, MAX_BOXES, RTDETR_SHA, PhotoDetector
-from read_api.vision import DinoEncoder, PROPOSAL_METHOD, WEIGHTS_SHA, decode_image, pixel_hash, propose_regions
+from ml.detection.photo_detection import DETECTOR_SCORE, MAX_BOXES, RTDETR_SHA, PhotoDetector
+from ml.retrieval.vision import DinoEncoder, PROPOSAL_METHOD, WEIGHTS_SHA, decode_image, pixel_hash, propose_regions
 from scripts.benchmark_object_regions import RESNET_SHA, ResnetEncoder, iou
 from scripts.prepare_openimages_eval import CLASSES, CC_BY
 

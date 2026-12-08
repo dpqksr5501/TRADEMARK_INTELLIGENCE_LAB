@@ -10,9 +10,8 @@ from ml.licenses import LICENSE_REGISTRY, require_commercial_safe
 from ml.retrieval.evaluate import audit_leakage
 from ml.retrieval.losses import PlattCalibrator
 from ml.retrieval.reranker import dense_patch_maxsim, grid_box_to_pixels
-from read_api.image_index import matrix
-from read_api.names import latin_fold, match_name, normalize_name, phonetic_key
-from read_api.vision import unit_rows
+from ml.retrieval.names import latin_fold, match_name, normalize_name, phonetic_key
+from ml.retrieval.vision import unit_rows
 
 
 def test_dynamic_embedding_dimensions():
@@ -21,9 +20,12 @@ def test_dynamic_embedding_dimensions():
         normed = unit_rows(raw, expected_dim=dim)
         assert normed.shape == (4, dim)
         assert np.allclose(np.linalg.norm(normed, axis=1), 1.0, atol=1e-5)
-        blk = matrix(normed)
-        assert blk.shape == (4, dim)
-        assert not blk.flags.writeable
+        try:
+            unit_rows(raw, expected_dim=dim + 1)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Expected ValueError for mismatched embedding dimension.")
 
 
 def test_multilingual_and_phonetic_name_matching():
@@ -90,6 +92,14 @@ def test_vienna_taxonomy_and_licenses():
     for asset_id in ("facebook/dinov2-with-registers-base", "google/siglip2-base-patch16-224", "Roboflow/rf-detr-small", "facebookresearch/faiss"):
         entry = require_commercial_safe(asset_id)
         assert entry.commercial_safe
+    from ml.detection.detector import QwenVLMGrounder
+
+    try:
+        QwenVLMGrounder("Qwen/Qwen2.5-VL-3B-Instruct", device="cpu")
+    except PermissionError:
+        pass
+    else:
+        raise AssertionError("Research-license model was accepted by the grounder.")
     assert len(LICENSE_REGISTRY) >= 11
 
 
@@ -117,6 +127,114 @@ def test_faiss_ann_index_and_persistence():
         assert hits[0][1] == "TM-0017" and hits[0][0] > 0.99
 
 
+def test_v3_monitoring_and_runtime_tiers():
+    from datetime import date
+    from ml.monitoring.scorer import (
+        TrademarkMonitorScorer,
+        TrademarkProfile,
+        opposition_urgency,
+        rrf_fuse,
+        similar_group_overlap,
+    )
+    from ml.runtime import RuntimeInfo, recommend_model_tier
+    from ml.retrieval.names import extract_dominant_part
+
+    # Dominant-part (요부) extraction
+    assert extract_dominant_part("주식회사 핫와이드 코리아") == "핫와이드"
+    assert extract_dominant_part("STARBUCKS COFFEE CO., LTD.") == "starbucks"
+
+    # Korean <-> English cross-script phonetic matching
+    for a, b in (("HOTWIDE", "주식회사 핫와이드 코리아"), ("STARBUCKS", "스타벅스 커피"), ("삼성", "SAMSUNG"), ("신라", "실라")):
+        q = normalize_name(a)
+        m = match_name(q, latin_fold(q), b)
+        assert m is not None and m[1] >= 0.85, f"Expected match for {a} vs {b}, got {m}"
+
+    # Similar group & cross-class conflict rules
+    g_same, _ = similar_group_overlap((9,), ("G0901",), (9,), ("G0901",))
+    g_cross, _ = similar_group_overlap((9,), ("G0901",), (42,), ("S4201",))
+    g_diff, _ = similar_group_overlap((9,), ("G0901",), (31,), ("G3101",))
+    assert g_same == 1.0 and g_cross == 0.85 and g_diff == 0.15
+
+    # Opposition D-Day urgency
+    assert opposition_urgency("2026-10-15", as_of=date(2026, 12, 8))["urgency"] == "CRITICAL"
+    assert opposition_urgency("2026-11-20", as_of=date(2026, 12, 8))["urgency"] == "NORMAL"
+
+    # RRF fusion
+    fused = rrf_fuse([["A", "B", "C"], ["B", "A", "D"]])
+    assert fused[0][0] in ("A", "B")
+
+    # Self-affiliate suppression & high-risk conflict
+    scorer = TrademarkMonitorScorer(applicant_whitelist=["핫와이드 주식회사"])
+    watched = TrademarkProfile("REG-1", "HOTWIDE", "핫와이드 주식회사", nice_classes=(9,), similar_groups=("G0901",))
+    own = TrademarkProfile("PUB-OWN", "HOTWIDE LABS", "핫와이드 주식회사", nice_classes=(9,), similar_groups=("G0901",))
+    rival = TrademarkProfile("PUB-RIVAL", "주식회사 핫와이드 코리아", "타사", nice_classes=(42,), similar_groups=("S4201",))
+    assert scorer.score_pair(watched, own, visual_score=0.95).risk_tier == "SUPPRESSED"
+    assert scorer.score_pair(watched, rival, visual_score=0.78).risk_tier == "HIGH"
+
+    # Adaptive hardware tier advisor (works identically for unknown company NVIDIA CUDA / AMD ROCm / CPU)
+    assert recommend_model_tier(RuntimeInfo("cuda:0", "cuda", "NVIDIA L4", 24.0, 6, "bfloat16"))["tier"] == "enterprise-gpu-16gb+"
+    assert recommend_model_tier(RuntimeInfo("cuda:0", "cuda", "NVIDIA RTX 4060", 8.0, 6, "bfloat16"))["tier"] == "mid-gpu-8gb"
+    assert recommend_model_tier(RuntimeInfo("cpu", "cpu", "CPU", 0.0, 4, "float32"))["tier"] == "cpu-or-low-vram"
+
+
+def test_v4_router_idama_distinctiveness_and_feedback():
+    import tempfile
+    from pathlib import Path
+    from PIL import Image, ImageDraw
+    from ml.monitoring.goods_recommender import check_distinctiveness
+    from ml.pipeline.photo_gate import crop_salient_foreground, to_design_edge_image
+    from ml.pipeline.router import route_input_image
+    from ml.retrieval.feedback_loop import FeedbackStore
+
+    # 1. Clean digital logo route
+    logo = Image.new("RGB", (256, 256), (255, 255, 255))
+    ImageDraw.Draw(logo).ellipse([60, 60, 196, 196], fill=(220, 40, 40))
+    assert route_input_image(logo).route == "clean_logo"
+
+    # 2. Design patent B&W line drawing route
+    drawing = Image.new("RGB", (256, 256), (255, 255, 255))
+    ImageDraw.Draw(drawing).rectangle([70, 50, 186, 206], outline=(10, 10, 10), width=3)
+    assert route_input_image(drawing).route == "design_drawing"
+
+    # 3. Cluttered photographic scene route
+    rng = np.random.default_rng(1)
+    photo_arr = rng.integers(30, 225, size=(256, 256, 3), dtype=np.uint8)
+    photo = Image.fromarray(photo_arr, mode="RGB")
+    assert route_input_image(photo).route == "real_photo"
+
+    # 4. IDAMA edge & foreground crop
+    edge = to_design_edge_image(logo)
+    assert edge.mode == "RGB" and edge.size == logo.size
+    fg, box = crop_salient_foreground(logo)
+    assert fg.width > 32 and box[2] > box[0]
+
+    # 5. Article 33 distinctiveness check
+    assert check_distinctiveness("맛있는 김치").status == "HIGH_REFUSAL_RISK"
+    assert check_distinctiveness("핫와이드").status == "DISTINCTIVE"
+
+    # 6. Feedback store persistence
+    with tempfile.TemporaryDirectory() as tmp:
+        store = FeedbackStore(Path(tmp) / "fb.jsonl")
+        store.add("a.png", "b.png", "false_positive", reviewer="attorney")
+        rows = store.load_all()
+        assert len(rows) == 1 and rows[0].label == "false_positive"
+
+
+def test_projective_badge_seed_and_coverage():
+    from PIL import Image
+    from ml.pipeline.photo_challenge import project_badge
+
+    background = Image.new("RGB", (640, 480), (20, 20, 20))
+    logo = Image.new("RGB", (177, 96), (170, 50, 30))
+    for area in (0.03, 0.05, 0.08):
+        scene, box = project_badge(background, logo, np.random.default_rng(23), area)
+        repeat, repeat_box = project_badge(background, logo, np.random.default_rng(23), area)
+        assert scene.tobytes() == repeat.tobytes() and box == repeat_box
+        assert 0 < box[0] < box[2] < scene.width and 0 < box[1] < box[3] < scene.height
+        coverage = (np.asarray(scene) != np.asarray(background)).any(axis=-1).mean()
+        assert abs(coverage - area) < 0.001
+
+
 if __name__ == "__main__":
     test_dynamic_embedding_dimensions()
     test_multilingual_and_phonetic_name_matching()
@@ -125,4 +243,7 @@ if __name__ == "__main__":
     test_brand_disjoint_leakage_audit()
     test_vienna_taxonomy_and_licenses()
     test_faiss_ann_index_and_persistence()
+    test_v3_monitoring_and_runtime_tiers()
+    test_v4_router_idama_distinctiveness_and_feedback()
+    test_projective_badge_seed_and_coverage()
     print("All architecture unit tests PASSED!")

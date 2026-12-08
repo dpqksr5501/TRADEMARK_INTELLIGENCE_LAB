@@ -5,10 +5,10 @@ import json
 from pathlib import Path
 
 from PIL import Image
-from read_api.fixtures import SHAPES
-from read_api.mono_shapes import fit_shapes
-from read_api.vision import DinoEncoder, decode_image, perceptual_hash, pixel_hash, validate_regions
-from read_api.wordmarks import WordmarkReader, check_weights, compare_wordmarks, describe_wordmark
+from ml.datasets.fixtures import SHAPES
+from ml.detection.mono_shapes import fit_shapes
+from ml.retrieval.vision import DinoEncoder, decode_image, perceptual_hash, pixel_hash, validate_regions
+from ml.retrieval.wordmarks import WordmarkReader, check_weights, compare_wordmarks, describe_wordmark
 from scripts.audit_module_release import lower
 from scripts.benchmark_mono_shapes import hits
 

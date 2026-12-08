@@ -11,8 +11,8 @@ import time
 
 import numpy as np
 
-from read_api.fixtures import SHAPES, example
-from read_api.vision import DIMENSION, DinoEncoder, MODEL_REVISION, propose_regions
+from ml.datasets.fixtures import SHAPES, example
+from ml.retrieval.vision import DIMENSION, DinoEncoder, MODEL_REVISION, propose_regions
 
 
 def sample_time(function, *args):

@@ -28,10 +28,11 @@ class GeMPooling(nn.Module):
 class DualStatPool(nn.Module):
     """Combine CLS token + spatial patch mean/max statistics into a normalized retrieval vector."""
 
-    def __init__(self, in_dim: int, out_dim: int = 512, dropout: float = 0.15):
+    def __init__(self, in_dim: int, out_dim: int = 512, dropout: float = 0.15, *, single_item_batchnorm: bool = False):
         super().__init__()
         self.in_dim = in_dim
         self.out_dim = out_dim
+        self.single_item_batchnorm = single_item_batchnorm
         self.norm = nn.LayerNorm(in_dim * 2)
         self.drop = nn.Dropout(dropout)
         self.proj = nn.Linear(in_dim * 2, out_dim, bias=False)
@@ -45,7 +46,7 @@ class DualStatPool(nn.Module):
         patch_pool = (patch_tokens * weights).sum(dim=1)
         fused = torch.cat([cls_token, patch_pool], dim=-1)
         x = self.proj(self.drop(self.norm(fused)))
-        if x.shape[0] > 1:
+        if x.shape[0] > 1 or (self.single_item_batchnorm and not self.training):
             x = self.bn(x)
         return F.normalize(x, p=2, dim=-1)
 

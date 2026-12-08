@@ -9,8 +9,8 @@ from time import perf_counter
 import numpy as np
 from PIL import Image, ImageDraw
 
-from read_api.fixtures import SHAPES, mark
-from read_api.vision import DinoEncoder, WEIGHTS_SHA, model_canvas, propose_regions
+from ml.datasets.fixtures import SHAPES, mark
+from ml.retrieval.vision import DinoEncoder, WEIGHTS_SHA, model_canvas, propose_regions
 
 
 RESNET_SHA = '1cf00ee468998c23d084361b02cffadabacb5074105564c596b8079f77ecb126'

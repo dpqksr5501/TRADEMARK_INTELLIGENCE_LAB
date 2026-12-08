@@ -11,7 +11,7 @@ from urllib.error import URLError
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 
-from read_api.vision import MAX_IMAGE_BYTES, decode_image, pixel_hash
+from ml.retrieval.vision import MAX_IMAGE_BYTES, decode_image, pixel_hash
 
 
 CLASSES = ('Person', 'Car', 'Truck', 'Bus', 'Bicycle', 'Motorcycle')

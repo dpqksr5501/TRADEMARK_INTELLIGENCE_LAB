@@ -5,8 +5,8 @@ from pathlib import Path
 from time import perf_counter
 
 import numpy as np
-from read_api.photo_detection import PhotoDetector, SCENE_LIMIT
-from read_api.vision import DinoEncoder, car_search_box
+from ml.detection.photo_detection import PhotoDetector, SCENE_LIMIT
+from ml.retrieval.vision import DinoEncoder, car_search_box
 from scripts.benchmark_object_regions import iou
 from scripts.benchmark_real_photos import load_photo
 from scripts.compare_photo_detectors import scene_annotations

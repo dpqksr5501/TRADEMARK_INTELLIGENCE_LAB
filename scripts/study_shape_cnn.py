@@ -12,7 +12,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 from PIL import Image
-from read_api.fixtures import SHAPES
+from ml.datasets.fixtures import SHAPES
 from scripts.benchmark_mono_shapes import ICONS, independent, negatives
 from scripts.benchmark_module_shapes import FRESH, scenes
 from scripts.benchmark_object_regions import shape_mask, iou
@@ -141,7 +141,7 @@ def detect(net,image):
     return proposals
 
 def evaluate(work,checkpoint,output):
-    from read_api.mono_shapes import fit_shapes
+    from ml.detection.mono_shapes import fit_shapes
     from scripts.benchmark_revision_objects import peak_mib
     import psutil
     process = psutil.Process()

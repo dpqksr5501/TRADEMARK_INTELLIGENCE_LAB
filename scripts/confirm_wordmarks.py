@@ -6,8 +6,8 @@ from pathlib import Path
 from time import perf_counter
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-from read_api.vision import DinoEncoder
-from read_api.wordmarks import WordmarkReader, wordmark_score
+from ml.retrieval.vision import DinoEncoder
+from ml.retrieval.wordmarks import WordmarkReader, wordmark_score
 from scripts.benchmark_module_search import real
 
 def case_group(work):

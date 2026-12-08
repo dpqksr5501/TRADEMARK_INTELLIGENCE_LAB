@@ -13,7 +13,7 @@ from unittest.mock import patch
 
 import numpy as np
 from PIL import Image
-from read_api.fixtures import SHAPES
+from ml.datasets.fixtures import SHAPES
 from scripts import benchmark_object_regions as old
 
 PACKAGE_SHA = '5ec2a52a7de279ac2f26d193dd5748343ec00ba613413bd5ab9202b36d06a8e2'
@@ -174,8 +174,8 @@ def main():
     if not args.output or (not args.by_shape and not args.encoder):
         parser.error('Provide --output and either --encoder or --by-shape.')
     import psutil
-    from read_api.mono_shapes import fit_shapes
-    from read_api.vision import DinoEncoder
+    from ml.detection.mono_shapes import fit_shapes
+    from ml.retrieval.vision import DinoEncoder
     digest = (args.icons / 'source.sha256').read_text()
     if digest not in (TABLER_SHA, PACKAGE_SHA):
         parser.error('The icon set does not match a pinned evaluation package.')

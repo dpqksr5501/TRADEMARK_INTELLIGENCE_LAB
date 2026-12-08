@@ -4,7 +4,7 @@ The [project MIT license](../LICENSE) covers the project code. The following bun
 
 | File | Credit and license | Changes |
 |---|---|---|
-| [`public/bikepolo.jpg`](../public/bikepolo.jpg) | *bikepolo* by Radek Kołakowski. [Original](https://www.flickr.com/photos/radekkolakowski/9121544854) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | Uses the 1024×576 Open Images copy. The workspace displays detection marks as a separate overlay. |
+| [`data/benchmark_backgrounds/bikepolo.jpg`](../data/benchmark_backgrounds/bikepolo.jpg) | *bikepolo* by Radek Kołakowski. [Original](https://www.flickr.com/photos/radekkolakowski/9121544854) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | The bundled 1024×576 Open Images copy serves as a benchmark background. |
 | [`docs/star-car-examples.png`](star-car-examples.png), lower panel | Photograph by Autoviva. [Original](https://www.flickr.com/photos/autovivacom/6143753505) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | Resized and annotated with detection and search boxes. |
 | [`docs/star-car-examples.png`](star-car-examples.png), upper panel | Icons from [`@phosphor-icons/core` 2.1.1](https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1), under the MIT license reproduced below. | Rasterized, transformed, composed into a synthetic scene, and annotated. |
 

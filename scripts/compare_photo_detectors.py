@@ -10,7 +10,7 @@ from collections import Counter
 
 import numpy as np
 
-from read_api.photo_detection import DETECTOR_SCORE, MAX_BOXES, SCENE_LIMIT, PhotoDetector
+from ml.detection.photo_detection import DETECTOR_SCORE, MAX_BOXES, SCENE_LIMIT, PhotoDetector
 from scripts.benchmark_real_photos import IOU_THRESHOLD, load_photo
 from scripts.benchmark_object_regions import iou
 from scripts.prepare_openimages_eval import CLASSES

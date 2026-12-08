@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy.optimize import linear_sum_assignment
-from read_api.mono_shapes import fit_shapes
+from ml.detection.mono_shapes import fit_shapes
 from scripts.benchmark_module_shapes import FRESH
 from scripts.benchmark_mono_shapes import independent, negatives
 from scripts.benchmark_object_regions import iou

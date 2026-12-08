@@ -6,8 +6,8 @@ from pathlib import Path
 from time import perf_counter
 import numpy as np
 from PIL import Image
-from read_api.vision import DinoEncoder
-from read_api.wordmarks import WordmarkReader, emblem_box, paired_words, name_match, compare_wordmarks, select_emblem
+from ml.retrieval.vision import DinoEncoder
+from ml.retrieval.wordmarks import WordmarkReader, emblem_box, paired_words, name_match, compare_wordmarks, select_emblem
 from scripts.benchmark_module_search import real,composites
 from scripts.confirm_wordmarks import korean
 

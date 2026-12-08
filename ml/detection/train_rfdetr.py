@@ -21,11 +21,12 @@ import torch
 from torch.utils.data import DataLoader, Dataset
 
 from ..datasets.vienna import VIENNA_CATEGORIES
+from ..licenses import require_commercial_safe
 from ..runtime import amp_context, clear_device_cache, seed_everything, select_device
 
 
 DEFAULT_DETECTOR_HF = "PekingU/rtdetr_v2_r50vd"
-FALLBACK_DETECTOR_HF = "PekingU/rtdetr_r18vd"
+FALLBACK_DETECTOR_HF = "ustc-community/dfine-medium-obj2coco"
 
 
 class ViennaCocoDataset(Dataset):
@@ -170,13 +171,15 @@ def evaluate_detector(model, processor, dataset: ViennaCocoDataset, runtime, thr
 def load_detector_model(model_id: str, id2label: dict[int, str], label2id: dict[str, int], cache_dir: Path | None):
     from transformers import AutoImageProcessor, AutoModelForObjectDetection
 
-    kwargs = {"cache_dir": str(cache_dir)} if cache_dir else {}
+    require_commercial_safe(model_id)
+    kwargs = {"cache_dir": str(cache_dir) if cache_dir else None, "trust_remote_code": False}
     processor = AutoImageProcessor.from_pretrained(model_id, **kwargs)
     model = AutoModelForObjectDetection.from_pretrained(
         model_id,
         id2label=id2label,
         label2id=label2id,
         ignore_mismatched_sizes=True,
+        use_safetensors=True,
         **kwargs,
     )
     return processor, model
@@ -195,6 +198,7 @@ def train_detector(args) -> dict:
     test_ds = ViennaCocoDataset(args.data_dir / "annotations_test_cross_family.json", args.data_dir / "images/test_cross_family")
 
     model_id = args.base_model
+    require_commercial_safe(model_id)
     try:
         processor, model = load_detector_model(model_id, id2label, label2id, args.hf_cache)
     except Exception as err:
@@ -281,10 +285,17 @@ def train_detector(args) -> dict:
     best_proc = AutoImageProcessor.from_pretrained(str(args.output_dir))
     best_model = AutoModelForObjectDetection.from_pretrained(str(args.output_dir)).to(runtime.device)
     test_metrics = evaluate_detector(best_model, best_proc, test_ds, runtime, threshold=0.40, batch_size=args.batch_size)
+    test_metrics_prod = evaluate_detector(best_model, best_proc, test_ds, runtime, threshold=0.70, batch_size=args.batch_size)
     print(
-        f"[det] Cross-Family Holdout Test (Tabler): F1={test_metrics['f1']:.3f} "
+        f"[det] Cross-Family Holdout (Tabler, thr=0.40): F1={test_metrics['f1']:.3f} "
         f"(P={test_metrics['precision']:.3f}, R={test_metrics['recall']:.3f}) | "
         f"overlap={test_metrics['overlap_pairs_both_hit']} | neg_FP={test_metrics['negative_scenes_fp']}/{test_metrics['negative_scenes_count']}",
+        flush=True,
+    )
+    print(
+        f"[det] Cross-Family Holdout (Tabler, thr=0.70): F1={test_metrics_prod['f1']:.3f} "
+        f"(P={test_metrics_prod['precision']:.3f}, R={test_metrics_prod['recall']:.3f}) | "
+        f"overlap={test_metrics_prod['overlap_pairs_both_hit']} | neg_FP={test_metrics_prod['negative_scenes_fp']}/{test_metrics_prod['negative_scenes_count']}",
         flush=True,
     )
 
@@ -296,6 +307,7 @@ def train_detector(args) -> dict:
         "history": history,
         "best_val_f1": round(best_f1, 4),
         "cross_family_test": test_metrics,
+        "cross_family_test_thr070": test_metrics_prod,
     }
     (args.output_dir / "vienna_detector_meta.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     if args.report_out:
@@ -308,7 +320,7 @@ def train_detector(args) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fine-tune NMS-free DETR on Vienna trademark objects.")
     parser.add_argument("--data-dir", type=Path, default=Path(".lab/datasets/vienna_objects"))
-    parser.add_argument("--output-dir", type=Path, default=Path(".lab/models/vienna-detr-v2"))
+    parser.add_argument("--output-dir", type=Path, default=Path(".lab/models/vienna-detr-v2-r50"))
     parser.add_argument("--hf-cache", type=Path, default=Path(".lab/hf-cache"))
     parser.add_argument("--report-out", type=Path, default=Path("docs/vienna-detector-benchmark.json"))
     parser.add_argument("--base-model", default=DEFAULT_DETECTOR_HF)

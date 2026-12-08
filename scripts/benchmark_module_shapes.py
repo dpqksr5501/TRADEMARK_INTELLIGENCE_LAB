@@ -8,7 +8,7 @@ from time import perf_counter
 import numpy as np
 import psutil
 from PIL import Image
-from read_api.fixtures import SHAPES
+from ml.datasets.fixtures import SHAPES
 from scripts.benchmark_mono_shapes import ICONS, TABLER, independent, negatives, originals
 from scripts.benchmark_object_regions import iou
 from scripts.prepare_revision_eval import PHOSPHOR
@@ -107,7 +107,7 @@ def main():
     if args.method in ('omdet','owl'):
         detector=neural(args.method,work,args.size)
     else:
-        from read_api.mono_shapes import fit_shapes
+        from ml.detection.mono_shapes import fit_shapes
         detector=(lambda image:fit_shapes(image,recover_outlines=False,contour_aware=False)) if args.method=='before' else fit_shapes
     with args.output.open('w',encoding='utf8') as stream:
         seen={}

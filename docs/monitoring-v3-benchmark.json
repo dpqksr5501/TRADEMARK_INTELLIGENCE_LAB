@@ -1,0 +1,101 @@
+{
+  "device": "rocm:AMD Radeon RX 9070 XT",
+  "phonetic_dominant": {
+    "precision": 1.0,
+    "recall": 0.9091,
+    "f1": 0.9524,
+    "tp": 10,
+    "fp": 0,
+    "fn": 1,
+    "tn": 8
+  },
+  "multilingual_e5_small": {
+    "top1_hits": 5,
+    "total": 5,
+    "top1_pct": 100.0,
+    "pos_cos_mean": 0.7915,
+    "neg_cos_mean": 0.7645,
+    "elapsed_ms": 6916.8
+  },
+  "risk_scenarios": {
+    "passed": 4,
+    "total": 4,
+    "details": [
+      {
+        "scenario": "HIGH_conflict_cross_script",
+        "expected_tier": "HIGH",
+        "actual_tier": "HIGH",
+        "combined_score": 0.8836,
+        "phonetic_score": 0.94,
+        "conceptual_score": 0.5524,
+        "goods_factor": 1.0,
+        "urgency": {
+          "days_remaining": 11,
+          "urgency": "CRITICAL",
+          "deadline": "2026-12-19"
+        },
+        "reasons_ko": [
+          "외관 유사도 높음 (0.76)",
+          "호칭·요부 일치 (phonetic, 0.94)",
+          "비엔나 도형 구성 겹침 (50%)",
+          "지정상품: 유사군 일치 (S4201)",
+          "이의신청 마감 임박 (D-11)"
+        ]
+      },
+      {
+        "scenario": "SUPPRESSED_self_affiliate",
+        "expected_tier": "SUPPRESSED",
+        "actual_tier": "SUPPRESSED",
+        "combined_score": 0.0,
+        "phonetic_score": 0.0,
+        "conceptual_score": 0.0,
+        "goods_factor": 0.0,
+        "urgency": {
+          "days_remaining": 47,
+          "urgency": "NORMAL",
+          "deadline": "2027-01-24"
+        },
+        "reasons_ko": [
+          "출원인(핫와이드 주식회사)이 자사/계열사 화이트리스트에 포함되어 경보를 제외했습니다."
+        ]
+      },
+      {
+        "scenario": "LOW_different_goods",
+        "expected_tier": "LOW",
+        "actual_tier": "LOW",
+        "combined_score": 0.3762,
+        "phonetic_score": 1.0,
+        "conceptual_score": 1.0,
+        "goods_factor": 0.15,
+        "urgency": {
+          "days_remaining": 47,
+          "urgency": "NORMAL",
+          "deadline": "2027-01-24"
+        },
+        "reasons_ko": [
+          "호칭·요부 일치 (exact, 1.00)",
+          "다국어 관념 유사 (1.00)",
+          "지정상품: 비유사 지정상품 류"
+        ]
+      },
+      {
+        "scenario": "LOW_unrelated_mark",
+        "expected_tier": "LOW",
+        "actual_tier": "LOW",
+        "combined_score": 0.1044,
+        "phonetic_score": 0.0,
+        "conceptual_score": 0.1217,
+        "goods_factor": 1.0,
+        "urgency": {
+          "days_remaining": 47,
+          "urgency": "NORMAL",
+          "deadline": "2027-01-24"
+        },
+        "reasons_ko": [
+          "지정상품: 유사군 일치 (G0901)"
+        ]
+      }
+    ]
+  },
+  "total_elapsed_sec": 7.31
+}

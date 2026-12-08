@@ -10,7 +10,7 @@ from unittest.mock import patch
 import numpy as np
 from PIL import Image
 
-from read_api.mono_shapes import fit_shapes
+from ml.detection.mono_shapes import fit_shapes
 from scripts.audit_shape_masks import fit
 from scripts.benchmark_module_shapes import FRESH
 from scripts.benchmark_mono_shapes import independent, negatives, originals
@@ -25,7 +25,7 @@ def evaluate(scenes, *, ring_comparison=False):
         for _, image, truth in scenes:
             start = perf_counter()
             if method in ('legacy', 'contour', 'before-ring'):
-                with patch('read_api.mono_shapes.isolated_ring', return_value=None):
+                with patch('ml.detection.mono_shapes.isolated_ring', return_value=None):
                     proposed = fit_shapes(image, contour_aware=method != 'legacy')
             else:
                 proposed = fit_shapes(image)

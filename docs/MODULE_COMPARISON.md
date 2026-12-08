@@ -139,11 +139,7 @@ python -m scripts.evaluate_company_holdout private/manifest.json private/results
 
 ## 실행과 재현
 
-검색 화면에서 **이미지 → 비교 방법 → 문자와 도형 함께**를 선택한다. 로컬 서버는 기존 실행 인수에 `--wordmark-model-dir`과 모델 폴더를 추가한다. 자식 폴더 이름은 `ocr`와 `ocrdet`이다. 웹과 동일한 CPU용 PyTorch/torchvision 환경에서 `requirements-lab.txt`와 `requirements-wordmarks.txt`를 사용한다. 이전 심벌 색인이 있는 도안은 조회할 수 있고, 아래 명령으로 개선된 심벌 영역을 순차 반영한다. `pending`이 남으면 다시 실행한다. 일괄 등록 워커에도 두 모델 경로를 전달한다.
-
-```text
-python -m read_api.jobs --model-dir models/dinov2-small --wordmark-model-dir models/wordmarks backfill-wordmarks
-```
+이 평가의 문자·도형 비교는 로컬 Python 모듈 `ml.retrieval.wordmarks`에서 실행할 수 있다. 모델 준비는 [모델 인계](HANDOFF.md#선택-실험)를 참고한다.
 
 같은 아이콘 원화를 준비한 환경에서는 `python -m scripts.benchmark_shape_selection <아이콘 폴더> --seed 689303`으로 Lucide의 두 선택 방식을 비교한다. MDI의 고정 시드는 `872111`이다. 심벌 비교는 `python -m scripts.study_emblems <작업 폴더> <결과 JSON> --catalog cncf-emblem-new`에 `--revised`를 붙인 실행과 기본 실행을 대조한다.
 

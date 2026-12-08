@@ -9,7 +9,7 @@ import tarfile
 
 from PIL import Image
 from scripts import prepare_openimages_eval as oi
-from read_api.vision import pixel_hash
+from ml.retrieval.vision import pixel_hash
 
 SEED = 'til-region-review-v2-blind'
 PHOSPHOR = dict(triangle='fill/triangle-fill', ring='regular/circle', cross='bold/plus-bold',

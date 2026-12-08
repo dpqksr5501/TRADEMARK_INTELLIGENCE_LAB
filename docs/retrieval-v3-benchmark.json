@@ -1,0 +1,101 @@
+{
+  "leakage_audit": {
+    "leakage_free": true,
+    "brand_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "models": [
+    {
+      "name": "trademark-lora",
+      "version": "trademark-lora:dinov2-base-reg:20261208-065944:d512",
+      "embed_dim": 512,
+      "device": "rocm:AMD Radeon RX 9070 XT",
+      "gallery_size": 340,
+      "test_queries": 227,
+      "absent_queries": 97,
+      "stage1": {
+        "n_queries": 227,
+        "recall@1": 0.9295,
+        "recall@5": 0.978,
+        "recall@10": 0.9868,
+        "mrr": 0.9497,
+        "pos_mean": 0.7771,
+        "hard_neg_mean": 0.4688,
+        "by_variant": {
+          "horizontal_black": {
+            "top1": 14,
+            "top5": 15,
+            "n": 15,
+            "top1_pct": 93.3
+          },
+          "icon_black": {
+            "top1": 48,
+            "top5": 51,
+            "n": 53,
+            "top1_pct": 90.6
+          },
+          "icon_color": {
+            "top1": 49,
+            "top5": 52,
+            "n": 54,
+            "top1_pct": 90.7
+          },
+          "icon_inverted": {
+            "top1": 36,
+            "top5": 37,
+            "n": 38,
+            "top1_pct": 94.7
+          },
+          "stacked_black": {
+            "top1": 12,
+            "top5": 14,
+            "n": 14,
+            "top1_pct": 85.7
+          },
+          "stacked_color": {
+            "top1": 52,
+            "top5": 53,
+            "n": 53,
+            "top1_pct": 98.1
+          }
+        }
+      },
+      "stage2_patch_rerank": {
+        "recall@1": 0.9295,
+        "recall@5": 0.9692,
+        "recall@10": 0.9824,
+        "mrr": 0.9498,
+        "rerank_ms_per_query": 9.83
+      },
+      "stress_tests": {
+        "rotated_20deg_recall@1": 0.775,
+        "rotated_20deg_recall@5": 1.0,
+        "inverted_color_recall@1": 0.85,
+        "inverted_color_recall@5": 0.975,
+        "n_stress": 40
+      },
+      "calibration_and_fpr": {
+        "auroc_pos_vs_hard_and_absent": 0.9344,
+        "absent_max_mean": 0.422,
+        "absent_fpr_at_raw_0.90": 0.0,
+        "calibrated_threshold_fpr05": 0.6851,
+        "absent_fpr_at_calibrated": 0.0,
+        "true_positive_rate_at_calibrated": 0.8282,
+        "tpr_at_empirical_5pct_absent_fpr": 0.9163,
+        "empirical_5pct_threshold": 0.5724
+      },
+      "latency": {
+        "gallery_embed_sec": 5.98,
+        "ms_per_query_embed": 4.32
+      }
+    }
+  ]
+}

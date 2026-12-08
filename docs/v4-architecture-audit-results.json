@@ -1,0 +1,1457 @@
+{
+  "date_asia_seoul": "2026-12-08",
+  "manifest_sha256": "2ff804816ab3acf23349b6c1e2928bd829dc110ed4a043e5adf9ab107994fded",
+  "manifest_local_images_verified": 1905,
+  "baseline_sources": [
+    "retrieval-v4-benchmark.json",
+    "comprehensive-v4-lora-v4-benchmark.json",
+    "monitoring-v3-benchmark.json"
+  ],
+  "active_weights_sha256": {
+    "trademark_meta.json": "61fe699e0141df499138ef8ee46dd6da7566275bed45f4c4a9ee6fa13c61dbd2",
+    "pool_head.safetensors": "dcf7a6d7aacaf06bf00f8acec43eca8f0eff63a943d4798909eaaaeb485aa985",
+    "lora_adapter/adapter_model.safetensors": "fdc19dfe5d627de61e0acfaf90a93ef59585b7093102ead04edc9cdcea90ba5f"
+  },
+  "active_retrieval": {
+    "leakage_audit": {
+      "leakage_free": true,
+      "brand_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "pixel_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "models": [
+      {
+        "name": "trademark-lora",
+        "version": "trademark-lora:dinov2-base-reg:20261208-080006:d512",
+        "embed_dim": 512,
+        "device": "rocm:AMD Radeon RX 9070 XT",
+        "gallery_size": 340,
+        "test_queries": 227,
+        "absent_queries": 97,
+        "stage1": {
+          "n_queries": 227,
+          "recall@1": 0.9383,
+          "recall@5": 0.9692,
+          "recall@10": 0.9868,
+          "mrr": 0.956,
+          "pos_mean": 0.7809,
+          "hard_neg_mean": 0.5011,
+          "by_variant": {
+            "horizontal_black": {
+              "top1": 14,
+              "top5": 15,
+              "n": 15,
+              "top1_pct": 93.3
+            },
+            "icon_black": {
+              "top1": 49,
+              "top5": 50,
+              "n": 53,
+              "top1_pct": 92.5
+            },
+            "icon_color": {
+              "top1": 50,
+              "top5": 51,
+              "n": 54,
+              "top1_pct": 92.6
+            },
+            "icon_inverted": {
+              "top1": 37,
+              "top5": 37,
+              "n": 38,
+              "top1_pct": 97.4
+            },
+            "stacked_black": {
+              "top1": 12,
+              "top5": 14,
+              "n": 14,
+              "top1_pct": 85.7
+            },
+            "stacked_color": {
+              "top1": 51,
+              "top5": 53,
+              "n": 53,
+              "top1_pct": 96.2
+            }
+          }
+        },
+        "stage2_patch_rerank": {
+          "recall@1": 0.9251,
+          "recall@5": 0.978,
+          "recall@10": 0.9912,
+          "mrr": 0.9489,
+          "rerank_ms_per_query": 3.77
+        },
+        "stress_tests": {
+          "rotated_20deg_recall@1": 0.825,
+          "rotated_20deg_recall@5": 0.925,
+          "inverted_color_recall@1": 0.85,
+          "inverted_color_recall@5": 0.925,
+          "n_stress": 40
+        },
+        "calibration_and_fpr": {
+          "auroc_pos_vs_hard_and_absent": 0.9321,
+          "absent_max_mean": 0.4519,
+          "absent_fpr_at_raw_0.90": 0.0,
+          "calibrated_threshold_fpr05": 0.7258,
+          "absent_fpr_at_calibrated": 0.0,
+          "true_positive_rate_at_calibrated": 0.7797,
+          "correct_top1_accept_rate_at_calibrated": 0.7665,
+          "tpr_at_empirical_5pct_absent_fpr": 0.8855,
+          "empirical_5pct_threshold": 0.6096
+        },
+        "latency": {
+          "gallery_embed_sec": 5.4,
+          "ms_per_query_embed": 4.31
+        }
+      }
+    ]
+  },
+  "active_comprehensive": {
+    "leakage_audit": {
+      "leakage_free": true,
+      "brand_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "pixel_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "checkpoint_version": "trademark-lora:dinov2-base-reg:20261208-080006:d512",
+    "device": "rocm:AMD Radeon RX 9070 XT",
+    "total_test_cases": 796,
+    "suite_a_deformations": {
+      "gallery_size": 340,
+      "unseen_brands_tested": 54,
+      "total_queries": 486,
+      "deformations": {
+        "subtle_hue_shift_90deg": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 100.0,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 1.0,
+            "pos_sim_mean": 0.9624
+          }
+        },
+        "ultra_tiny_32px": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 51.9,
+            "recall@5_pct": 75.9,
+            "recall@10_pct": 81.5,
+            "mrr": 0.6142,
+            "pos_sim_mean": 0.4097
+          },
+          "sharpen_tta": {
+            "n": 54,
+            "recall@1_pct": 53.7,
+            "recall@5_pct": 75.9,
+            "recall@10_pct": 79.6,
+            "mrr": 0.6233,
+            "pos_sim_mean": 0.3865
+          }
+        },
+        "tiny_scale_48px": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 77.8,
+            "recall@5_pct": 88.9,
+            "recall@10_pct": 94.4,
+            "mrr": 0.834,
+            "pos_sim_mean": 0.5807
+          },
+          "sharpen_tta": {
+            "n": 54,
+            "recall@1_pct": 75.9,
+            "recall@5_pct": 90.7,
+            "recall@10_pct": 92.6,
+            "mrr": 0.8248,
+            "pos_sim_mean": 0.5623
+          }
+        },
+        "aspect_stretch_1.45x": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 100.0,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 1.0,
+            "pos_sim_mean": 0.9067
+          }
+        },
+        "mirror_flip": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 100.0,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 1.0,
+            "pos_sim_mean": 0.9393
+          },
+          "dual_view_mirror_defense": {
+            "n": 54,
+            "recall@1_pct": 100.0,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 1.0,
+            "pos_sim_mean": 0.9802
+          }
+        },
+        "rotation_25deg": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 100.0,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 1.0,
+            "pos_sim_mean": 0.8281
+          }
+        },
+        "occlusion_30pct": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 98.1,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 0.9852,
+            "pos_sim_mean": 0.8982
+          },
+          "topk_maxsim_rerank": {
+            "n": 54,
+            "recall@1_pct": 98.1,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 0.9852,
+            "pos_sim_mean": 0.9113
+          }
+        },
+        "heavy_occlusion_45pct": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 85.2,
+            "recall@5_pct": 94.4,
+            "recall@10_pct": 96.3,
+            "mrr": 0.8954,
+            "pos_sim_mean": 0.7826
+          },
+          "topk_maxsim_rerank": {
+            "n": 54,
+            "recall@1_pct": 87.0,
+            "recall@5_pct": 94.4,
+            "recall@10_pct": 98.1,
+            "mrr": 0.9029,
+            "pos_sim_mean": 0.8118
+          }
+        },
+        "bw_design_line_drawing": {
+          "single_view": {
+            "n": 54,
+            "recall@1_pct": 88.9,
+            "recall@5_pct": 94.4,
+            "recall@10_pct": 98.1,
+            "mrr": 0.9158,
+            "pos_sim_mean": 0.6732
+          },
+          "idama_edge_aligned": {
+            "n": 54,
+            "recall@1_pct": 100.0,
+            "recall@5_pct": 100.0,
+            "recall@10_pct": 100.0,
+            "mrr": 1.0,
+            "pos_sim_mean": 1.0
+          }
+        }
+      }
+    },
+    "suite_b_real_photos_and_overlap": {
+      "b1_single_real_photo": {
+        "n_scenes": 30,
+        "logo_box_detected_iou40": 29,
+        "logo_box_detected_pct": 96.7,
+        "raw_photo_r1_pct": 0.0,
+        "raw_photo_r5_pct": 10.0,
+        "gated_logo_r1_pct": 80.0,
+        "gated_logo_r5_pct": 96.7
+      },
+      "b2_overlapping_multi_logo_real_photo": {
+        "n_scenes": 20,
+        "total_brand_instances": 40,
+        "both_boxes_separated": 19,
+        "both_boxes_separated_pct": 95.0,
+        "instance_r1_pct": 97.5,
+        "instance_r5_pct": 100.0,
+        "both_brands_r1_pct": 95.0,
+        "both_brands_r5_pct": 100.0,
+        "distinct_box_match_scenes": 19,
+        "gallery_top2_correct_instances": 35,
+        "gallery_top2_both_correct_scenes": 15
+      }
+    },
+    "suite_c_input_router": {
+      "total": 144,
+      "correct": 122,
+      "accuracy_pct": 84.7,
+      "confusion_matrix": {
+        "clean_logo": {
+          "clean_logo": 45,
+          "design_drawing": 8,
+          "real_photo": 1
+        },
+        "design_drawing": {
+          "clean_logo": 2,
+          "design_drawing": 38,
+          "real_photo": 0
+        },
+        "real_photo": {
+          "clean_logo": 11,
+          "design_drawing": 0,
+          "real_photo": 39
+        }
+      }
+    },
+    "suite_d_text_goods_distinctiveness": {
+      "phonetic_dominant": {
+        "n_pos": 30,
+        "n_neg": 30,
+        "tp": 26,
+        "fp": 0,
+        "fn": 4,
+        "tn": 30,
+        "precision": 1.0,
+        "recall": 0.8667,
+        "f1": 0.9286,
+        "missed_positives_sample": [
+          [
+            "NAVER",
+            "네이버 주식회사"
+          ],
+          [
+            "HYUNDAI",
+            "현대 그룹"
+          ],
+          [
+            "PHOENIX",
+            "피닉스"
+          ],
+          [
+            "CYBER",
+            "사이버"
+          ]
+        ],
+        "false_positives": []
+      },
+      "ncl_13_2026_goods": {
+        "total": 20,
+        "top1": 20,
+        "top3": 20,
+        "top1_pct": 100.0,
+        "top3_pct": 100.0
+      },
+      "distinctiveness_art33": {
+        "total": 16,
+        "correct": 16,
+        "accuracy_pct": 100.0
+      }
+    },
+    "elapsed_sec": 27.8,
+    "projective_photo": {
+      "threshold": 0.725784,
+      "bins": {
+        "area_3pct": {
+          "known": 8,
+          "absent": 4,
+          "modes": {
+            "raw": {
+              "box_hits": 0,
+              "correct_r1": 0,
+              "correct_accepted": 0,
+              "absent_accepted": 0,
+              "routed_to_gate": 0
+            },
+            "always_gated": {
+              "box_hits": 8,
+              "correct_r1": 5,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 12
+            },
+            "routed": {
+              "box_hits": 8,
+              "correct_r1": 5,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 10
+            },
+            "dual_low_confidence": {
+              "box_hits": 8,
+              "correct_r1": 5,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 10
+            },
+            "full_frame_and_tiles": {
+              "box_hits": 8,
+              "correct_r1": 7,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 12
+            }
+          }
+        },
+        "area_5pct": {
+          "known": 8,
+          "absent": 4,
+          "modes": {
+            "raw": {
+              "box_hits": 0,
+              "correct_r1": 0,
+              "correct_accepted": 0,
+              "absent_accepted": 0,
+              "routed_to_gate": 0
+            },
+            "always_gated": {
+              "box_hits": 6,
+              "correct_r1": 6,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 12
+            },
+            "routed": {
+              "box_hits": 5,
+              "correct_r1": 5,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 10
+            },
+            "dual_low_confidence": {
+              "box_hits": 5,
+              "correct_r1": 5,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 10
+            },
+            "full_frame_and_tiles": {
+              "box_hits": 7,
+              "correct_r1": 6,
+              "correct_accepted": 2,
+              "absent_accepted": 0,
+              "routed_to_gate": 12
+            }
+          }
+        },
+        "area_8pct": {
+          "known": 8,
+          "absent": 4,
+          "modes": {
+            "raw": {
+              "box_hits": 0,
+              "correct_r1": 0,
+              "correct_accepted": 0,
+              "absent_accepted": 0,
+              "routed_to_gate": 0
+            },
+            "always_gated": {
+              "box_hits": 7,
+              "correct_r1": 7,
+              "correct_accepted": 5,
+              "absent_accepted": 0,
+              "routed_to_gate": 12
+            },
+            "routed": {
+              "box_hits": 6,
+              "correct_r1": 7,
+              "correct_accepted": 5,
+              "absent_accepted": 0,
+              "routed_to_gate": 11
+            },
+            "dual_low_confidence": {
+              "box_hits": 6,
+              "correct_r1": 7,
+              "correct_accepted": 5,
+              "absent_accepted": 0,
+              "routed_to_gate": 11
+            },
+            "full_frame_and_tiles": {
+              "box_hits": 8,
+              "correct_r1": 7,
+              "correct_accepted": 5,
+              "absent_accepted": 0,
+              "routed_to_gate": 12
+            }
+          }
+        }
+      },
+      "median_ms": {
+        "full_frame_gate_ms": 181.73,
+        "additional_tile_pass_ms": 624.68
+      }
+    },
+    "measured_raster_occlusion": {
+      "area_30pct": {
+        "n": 54,
+        "recall@1_pct": 74.1,
+        "recall@5_pct": 87.0,
+        "recall@10_pct": 92.6,
+        "mrr": 0.8068,
+        "pos_sim_mean": 0.5868,
+        "raster_area_covered_range": [
+          0.2962,
+          0.3015
+        ]
+      },
+      "area_45pct": {
+        "n": 54,
+        "recall@1_pct": 35.2,
+        "recall@5_pct": 59.3,
+        "recall@10_pct": 66.7,
+        "mrr": 0.4672,
+        "pos_sim_mean": 0.4051,
+        "raster_area_covered_range": [
+          0.4466,
+          0.4523
+        ]
+      }
+    }
+  },
+  "quality_gate": {
+    "archived_v4_quality_reproduced": true,
+    "contrastive_candidate_promoted": false
+  },
+  "contrastive_candidate": {
+    "weights_sha256": {
+      "trademark_meta.json": "fa0d75770e7378a87c73ae87c7e7fec900e4f66e6ca5e5b9dcc007cea591a610",
+      "pool_head.safetensors": "4466df610bcb7551180d6f63cc6fb8e681c3cc8d17e01af940534687e7f5a660",
+      "lora_adapter/adapter_model.safetensors": "d6679876f0df65ece796307152126d9233a6b76cbb3849693fce18131f7f2b91"
+    },
+    "train_configuration": {
+      "temperature": 0.1,
+      "loss_weight": 0.3,
+      "seed": 20261204,
+      "p_brands": 8,
+      "k_per_brand": 3,
+      "batches_per_epoch": 32
+    },
+    "train": {
+      "run_id": "20261208-101345",
+      "base_model_key": "dinov2-base-reg",
+      "base_hf_id": "facebook/dinov2-with-registers-base",
+      "license": "Apache-2.0 (base weights + LoRA adapter)",
+      "embed_dim": 512,
+      "lora_r": 16,
+      "losses": "SubCenterArcFace(K=3, m=0.30, s=28) + 0.5*MultiSimilarityLoss + 0.30*HR2LRInfoNCE(t=0.10)",
+      "trained_device": "rocm:AMD Radeon RX 9070 XT",
+      "train_brands": 204,
+      "val_brands": 82,
+      "best_val": {
+        "epoch": 12,
+        "train_loss": 2.4836,
+        "n_queries": 358,
+        "recall@1": 0.9469,
+        "recall@5": 0.9888,
+        "pos_mean": 0.7816,
+        "hard_neg_mean": 0.4369,
+        "hard_neg_p95": 0.6819,
+        "separation_margin": 0.0997,
+        "selection_score": 0.79,
+        "elapsed_sec": 172.8
+      },
+      "calibrator": {
+        "coef": 12.891921,
+        "intercept": -7.908562,
+        "threshold_fpr05": 0.681922
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 13.3721,
+          "n_queries": 358,
+          "recall@1": 0.5978,
+          "recall@5": 0.8687,
+          "pos_mean": 0.3865,
+          "hard_neg_mean": 0.3396,
+          "hard_neg_p95": 0.745,
+          "separation_margin": -0.3585,
+          "selection_score": 0.4878,
+          "elapsed_sec": 17.2
+        },
+        {
+          "epoch": 2,
+          "train_loss": 10.6348,
+          "n_queries": 358,
+          "recall@1": 0.8603,
+          "recall@5": 0.9553,
+          "pos_mean": 0.672,
+          "hard_neg_mean": 0.4681,
+          "hard_neg_p95": 0.7341,
+          "separation_margin": -0.0621,
+          "selection_score": 0.7043,
+          "elapsed_sec": 32.0
+        },
+        {
+          "epoch": 3,
+          "train_loss": 8.7752,
+          "n_queries": 358,
+          "recall@1": 0.9162,
+          "recall@5": 0.9832,
+          "pos_mean": 0.7422,
+          "hard_neg_mean": 0.4893,
+          "hard_neg_p95": 0.7486,
+          "separation_margin": -0.0064,
+          "selection_score": 0.7518,
+          "elapsed_sec": 46.6
+        },
+        {
+          "epoch": 4,
+          "train_loss": 6.2424,
+          "n_queries": 358,
+          "recall@1": 0.9274,
+          "recall@5": 0.9749,
+          "pos_mean": 0.7624,
+          "hard_neg_mean": 0.4843,
+          "hard_neg_p95": 0.7323,
+          "separation_margin": 0.0302,
+          "selection_score": 0.7622,
+          "elapsed_sec": 60.4
+        },
+        {
+          "epoch": 5,
+          "train_loss": 5.4825,
+          "n_queries": 358,
+          "recall@1": 0.933,
+          "recall@5": 0.9944,
+          "pos_mean": 0.7704,
+          "hard_neg_mean": 0.4691,
+          "hard_neg_p95": 0.7164,
+          "separation_margin": 0.054,
+          "selection_score": 0.7756,
+          "elapsed_sec": 74.5
+        },
+        {
+          "epoch": 6,
+          "train_loss": 4.3615,
+          "n_queries": 358,
+          "recall@1": 0.9413,
+          "recall@5": 0.986,
+          "pos_mean": 0.7739,
+          "hard_neg_mean": 0.4575,
+          "hard_neg_p95": 0.7388,
+          "separation_margin": 0.0351,
+          "selection_score": 0.7735,
+          "elapsed_sec": 88.6
+        },
+        {
+          "epoch": 7,
+          "train_loss": 3.6924,
+          "n_queries": 358,
+          "recall@1": 0.9497,
+          "recall@5": 0.9777,
+          "pos_mean": 0.7805,
+          "hard_neg_mean": 0.4576,
+          "hard_neg_p95": 0.7034,
+          "separation_margin": 0.0771,
+          "selection_score": 0.7836,
+          "elapsed_sec": 102.6
+        },
+        {
+          "epoch": 8,
+          "train_loss": 2.9729,
+          "n_queries": 358,
+          "recall@1": 0.9469,
+          "recall@5": 0.986,
+          "pos_mean": 0.7806,
+          "hard_neg_mean": 0.449,
+          "hard_neg_p95": 0.6978,
+          "separation_margin": 0.0828,
+          "selection_score": 0.7858,
+          "elapsed_sec": 116.6
+        },
+        {
+          "epoch": 9,
+          "train_loss": 2.7025,
+          "n_queries": 358,
+          "recall@1": 0.9469,
+          "recall@5": 0.9832,
+          "pos_mean": 0.7795,
+          "hard_neg_mean": 0.437,
+          "hard_neg_p95": 0.6962,
+          "separation_margin": 0.0833,
+          "selection_score": 0.7851,
+          "elapsed_sec": 130.4
+        },
+        {
+          "epoch": 10,
+          "train_loss": 2.2877,
+          "n_queries": 358,
+          "recall@1": 0.9469,
+          "recall@5": 0.9888,
+          "pos_mean": 0.7817,
+          "hard_neg_mean": 0.4347,
+          "hard_neg_p95": 0.6978,
+          "separation_margin": 0.0839,
+          "selection_score": 0.7869,
+          "elapsed_sec": 144.4
+        },
+        {
+          "epoch": 11,
+          "train_loss": 2.197,
+          "n_queries": 358,
+          "recall@1": 0.9441,
+          "recall@5": 0.9804,
+          "pos_mean": 0.7805,
+          "hard_neg_mean": 0.4367,
+          "hard_neg_p95": 0.6962,
+          "separation_margin": 0.0843,
+          "selection_score": 0.783,
+          "elapsed_sec": 158.5
+        },
+        {
+          "epoch": 12,
+          "train_loss": 2.4836,
+          "n_queries": 358,
+          "recall@1": 0.9469,
+          "recall@5": 0.9888,
+          "pos_mean": 0.7816,
+          "hard_neg_mean": 0.4369,
+          "hard_neg_p95": 0.6819,
+          "separation_margin": 0.0997,
+          "selection_score": 0.79,
+          "elapsed_sec": 172.8
+        }
+      ]
+    },
+    "retrieval": {
+      "leakage_audit": {
+        "leakage_free": true,
+        "brand_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "pixel_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        }
+      },
+      "models": [
+        {
+          "name": "trademark-lora",
+          "version": "trademark-lora:dinov2-base-reg:20261208-101345:d512",
+          "embed_dim": 512,
+          "device": "rocm:AMD Radeon RX 9070 XT",
+          "gallery_size": 340,
+          "test_queries": 227,
+          "absent_queries": 97,
+          "stage1": {
+            "n_queries": 227,
+            "recall@1": 0.9251,
+            "recall@5": 0.9648,
+            "recall@10": 0.9912,
+            "mrr": 0.9451,
+            "pos_mean": 0.7707,
+            "hard_neg_mean": 0.4934,
+            "by_variant": {
+              "horizontal_black": {
+                "top1": 14,
+                "top5": 15,
+                "n": 15,
+                "top1_pct": 93.3
+              },
+              "icon_black": {
+                "top1": 48,
+                "top5": 50,
+                "n": 53,
+                "top1_pct": 90.6
+              },
+              "icon_color": {
+                "top1": 49,
+                "top5": 50,
+                "n": 54,
+                "top1_pct": 90.7
+              },
+              "icon_inverted": {
+                "top1": 36,
+                "top5": 37,
+                "n": 38,
+                "top1_pct": 94.7
+              },
+              "stacked_black": {
+                "top1": 12,
+                "top5": 14,
+                "n": 14,
+                "top1_pct": 85.7
+              },
+              "stacked_color": {
+                "top1": 51,
+                "top5": 53,
+                "n": 53,
+                "top1_pct": 96.2
+              }
+            }
+          },
+          "stage2_patch_rerank": {
+            "recall@1": 0.9251,
+            "recall@5": 0.9604,
+            "recall@10": 0.9824,
+            "mrr": 0.9453,
+            "rerank_ms_per_query": 3.66
+          },
+          "stress_tests": {
+            "rotated_20deg_recall@1": 0.8,
+            "rotated_20deg_recall@5": 0.975,
+            "inverted_color_recall@1": 0.825,
+            "inverted_color_recall@5": 0.925,
+            "n_stress": 40
+          },
+          "calibration_and_fpr": {
+            "auroc_pos_vs_hard_and_absent": 0.9184,
+            "absent_max_mean": 0.4436,
+            "absent_fpr_at_raw_0.90": 0.0,
+            "calibrated_threshold_fpr05": 0.6819,
+            "absent_fpr_at_calibrated": 0.0309,
+            "true_positive_rate_at_calibrated": 0.793,
+            "correct_top1_accept_rate_at_calibrated": 0.7753,
+            "tpr_at_empirical_5pct_absent_fpr": 0.8943,
+            "empirical_5pct_threshold": 0.5855
+          },
+          "latency": {
+            "gallery_embed_sec": 5.32,
+            "ms_per_query_embed": 3.86
+          }
+        }
+      ]
+    },
+    "comprehensive": {
+      "leakage_audit": {
+        "leakage_free": true,
+        "brand_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "pixel_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        }
+      },
+      "checkpoint_version": "trademark-lora:dinov2-base-reg:20261208-101345:d512",
+      "device": "rocm:AMD Radeon RX 9070 XT",
+      "total_test_cases": 796,
+      "suite_a_deformations": {
+        "gallery_size": 340,
+        "unseen_brands_tested": 54,
+        "total_queries": 486,
+        "deformations": {
+          "subtle_hue_shift_90deg": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 100.0,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 1.0,
+              "pos_sim_mean": 0.9608
+            }
+          },
+          "ultra_tiny_32px": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 48.1,
+              "recall@5_pct": 72.2,
+              "recall@10_pct": 79.6,
+              "mrr": 0.5969,
+              "pos_sim_mean": 0.406
+            },
+            "sharpen_tta": {
+              "n": 54,
+              "recall@1_pct": 50.0,
+              "recall@5_pct": 75.9,
+              "recall@10_pct": 81.5,
+              "mrr": 0.6069,
+              "pos_sim_mean": 0.3781
+            }
+          },
+          "tiny_scale_48px": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 77.8,
+              "recall@5_pct": 87.0,
+              "recall@10_pct": 90.7,
+              "mrr": 0.824,
+              "pos_sim_mean": 0.5726
+            },
+            "sharpen_tta": {
+              "n": 54,
+              "recall@1_pct": 74.1,
+              "recall@5_pct": 85.2,
+              "recall@10_pct": 92.6,
+              "mrr": 0.8027,
+              "pos_sim_mean": 0.5525
+            }
+          },
+          "aspect_stretch_1.45x": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 100.0,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 1.0,
+              "pos_sim_mean": 0.903
+            }
+          },
+          "mirror_flip": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 100.0,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 1.0,
+              "pos_sim_mean": 0.9421
+            },
+            "dual_view_mirror_defense": {
+              "n": 54,
+              "recall@1_pct": 100.0,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 1.0,
+              "pos_sim_mean": 0.9803
+            }
+          },
+          "rotation_25deg": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 100.0,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 1.0,
+              "pos_sim_mean": 0.8236
+            }
+          },
+          "occlusion_30pct": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 98.1,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 0.9852,
+              "pos_sim_mean": 0.8972
+            },
+            "topk_maxsim_rerank": {
+              "n": 54,
+              "recall@1_pct": 98.1,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 0.9861,
+              "pos_sim_mean": 0.9098
+            }
+          },
+          "heavy_occlusion_45pct": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 85.2,
+              "recall@5_pct": 94.4,
+              "recall@10_pct": 96.3,
+              "mrr": 0.8914,
+              "pos_sim_mean": 0.7759
+            },
+            "topk_maxsim_rerank": {
+              "n": 54,
+              "recall@1_pct": 87.0,
+              "recall@5_pct": 94.4,
+              "recall@10_pct": 96.3,
+              "mrr": 0.9041,
+              "pos_sim_mean": 0.7997
+            }
+          },
+          "bw_design_line_drawing": {
+            "single_view": {
+              "n": 54,
+              "recall@1_pct": 88.9,
+              "recall@5_pct": 98.1,
+              "recall@10_pct": 100.0,
+              "mrr": 0.9239,
+              "pos_sim_mean": 0.668
+            },
+            "idama_edge_aligned": {
+              "n": 54,
+              "recall@1_pct": 100.0,
+              "recall@5_pct": 100.0,
+              "recall@10_pct": 100.0,
+              "mrr": 1.0,
+              "pos_sim_mean": 0.9999
+            }
+          }
+        }
+      },
+      "suite_b_real_photos_and_overlap": {
+        "b1_single_real_photo": {
+          "n_scenes": 30,
+          "logo_box_detected_iou40": 29,
+          "logo_box_detected_pct": 96.7,
+          "raw_photo_r1_pct": 0.0,
+          "raw_photo_r5_pct": 6.7,
+          "gated_logo_r1_pct": 83.3,
+          "gated_logo_r5_pct": 93.3
+        },
+        "b2_overlapping_multi_logo_real_photo": {
+          "n_scenes": 20,
+          "total_brand_instances": 40,
+          "both_boxes_separated": 19,
+          "both_boxes_separated_pct": 95.0,
+          "instance_r1_pct": 97.5,
+          "instance_r5_pct": 100.0,
+          "both_brands_r1_pct": 95.0,
+          "both_brands_r5_pct": 100.0,
+          "distinct_box_match_scenes": 19,
+          "gallery_top2_correct_instances": 34,
+          "gallery_top2_both_correct_scenes": 14
+        }
+      },
+      "suite_c_input_router": {
+        "total": 144,
+        "correct": 122,
+        "accuracy_pct": 84.7,
+        "confusion_matrix": {
+          "clean_logo": {
+            "clean_logo": 45,
+            "design_drawing": 8,
+            "real_photo": 1
+          },
+          "design_drawing": {
+            "clean_logo": 2,
+            "design_drawing": 38,
+            "real_photo": 0
+          },
+          "real_photo": {
+            "clean_logo": 11,
+            "design_drawing": 0,
+            "real_photo": 39
+          }
+        }
+      },
+      "suite_d_text_goods_distinctiveness": {
+        "phonetic_dominant": {
+          "n_pos": 30,
+          "n_neg": 30,
+          "tp": 26,
+          "fp": 0,
+          "fn": 4,
+          "tn": 30,
+          "precision": 1.0,
+          "recall": 0.8667,
+          "f1": 0.9286,
+          "missed_positives_sample": [
+            [
+              "NAVER",
+              "네이버 주식회사"
+            ],
+            [
+              "HYUNDAI",
+              "현대 그룹"
+            ],
+            [
+              "PHOENIX",
+              "피닉스"
+            ],
+            [
+              "CYBER",
+              "사이버"
+            ]
+          ],
+          "false_positives": []
+        },
+        "ncl_13_2026_goods": {
+          "total": 20,
+          "top1": 20,
+          "top3": 20,
+          "top1_pct": 100.0,
+          "top3_pct": 100.0
+        },
+        "distinctiveness_art33": {
+          "total": 16,
+          "correct": 16,
+          "accuracy_pct": 100.0
+        }
+      },
+      "elapsed_sec": 27.4,
+      "projective_photo": {
+        "threshold": 0.681922,
+        "bins": {
+          "area_3pct": {
+            "known": 8,
+            "absent": 4,
+            "modes": {
+              "raw": {
+                "box_hits": 0,
+                "correct_r1": 0,
+                "correct_accepted": 0,
+                "absent_accepted": 0,
+                "routed_to_gate": 0
+              },
+              "always_gated": {
+                "box_hits": 8,
+                "correct_r1": 5,
+                "correct_accepted": 2,
+                "absent_accepted": 0,
+                "routed_to_gate": 12
+              },
+              "routed": {
+                "box_hits": 8,
+                "correct_r1": 5,
+                "correct_accepted": 2,
+                "absent_accepted": 0,
+                "routed_to_gate": 10
+              },
+              "dual_low_confidence": {
+                "box_hits": 8,
+                "correct_r1": 5,
+                "correct_accepted": 2,
+                "absent_accepted": 0,
+                "routed_to_gate": 10
+              }
+            }
+          },
+          "area_5pct": {
+            "known": 8,
+            "absent": 4,
+            "modes": {
+              "raw": {
+                "box_hits": 0,
+                "correct_r1": 0,
+                "correct_accepted": 0,
+                "absent_accepted": 0,
+                "routed_to_gate": 0
+              },
+              "always_gated": {
+                "box_hits": 6,
+                "correct_r1": 7,
+                "correct_accepted": 3,
+                "absent_accepted": 0,
+                "routed_to_gate": 12
+              },
+              "routed": {
+                "box_hits": 5,
+                "correct_r1": 6,
+                "correct_accepted": 3,
+                "absent_accepted": 0,
+                "routed_to_gate": 10
+              },
+              "dual_low_confidence": {
+                "box_hits": 5,
+                "correct_r1": 6,
+                "correct_accepted": 3,
+                "absent_accepted": 0,
+                "routed_to_gate": 10
+              }
+            }
+          },
+          "area_8pct": {
+            "known": 8,
+            "absent": 4,
+            "modes": {
+              "raw": {
+                "box_hits": 0,
+                "correct_r1": 0,
+                "correct_accepted": 0,
+                "absent_accepted": 0,
+                "routed_to_gate": 0
+              },
+              "always_gated": {
+                "box_hits": 7,
+                "correct_r1": 7,
+                "correct_accepted": 6,
+                "absent_accepted": 1,
+                "routed_to_gate": 12
+              },
+              "routed": {
+                "box_hits": 6,
+                "correct_r1": 7,
+                "correct_accepted": 6,
+                "absent_accepted": 1,
+                "routed_to_gate": 11
+              },
+              "dual_low_confidence": {
+                "box_hits": 6,
+                "correct_r1": 7,
+                "correct_accepted": 6,
+                "absent_accepted": 1,
+                "routed_to_gate": 11
+              }
+            }
+          }
+        },
+        "median_ms": {
+          "full_frame_gate_ms": 175.09
+        }
+      },
+      "measured_raster_occlusion": {
+        "area_30pct": {
+          "n": 54,
+          "recall@1_pct": 68.5,
+          "recall@5_pct": 88.9,
+          "recall@10_pct": 94.4,
+          "mrr": 0.7754,
+          "pos_sim_mean": 0.5849,
+          "raster_area_covered_range": [
+            0.2962,
+            0.3015
+          ]
+        },
+        "area_45pct": {
+          "n": 54,
+          "recall@1_pct": 35.2,
+          "recall@5_pct": 63.0,
+          "recall@10_pct": 68.5,
+          "mrr": 0.4818,
+          "pos_sim_mean": 0.4048,
+          "raster_area_covered_range": [
+            0.4466,
+            0.4523
+          ]
+        }
+      }
+    }
+  },
+  "profiles": {
+    "cpu": {
+      "resident": {
+        "device": "CPU (6/16 threads)",
+        "backend": "cpu",
+        "dtype": "float32",
+        "cache_size": 5,
+        "peak_process_rss_mib": 4081.22,
+        "after_round_rss_mib": [
+          3873.55,
+          3961.05
+        ],
+        "peak_torch_allocated_mib": null,
+        "peak_torch_reserved_mib": null,
+        "stage_ms": {
+          "lora": [
+            9111.93,
+            1972.52
+          ],
+          "grounding_dino": [
+            37277.2,
+            31445.76
+          ],
+          "e5": [
+            1142.82,
+            349.65
+          ],
+          "vienna": [
+            1404.26,
+            824.89
+          ],
+          "siglip2": [
+            5900.71,
+            3336.72
+          ]
+        },
+        "round_ms": [
+          54836.92,
+          37929.54
+        ],
+        "checksums": {
+          "lora": "1dc9ac9c4c6757c7c0583190c40ca4938154aee9ccb182728908414fced3f702",
+          "grounding_dino": "303d5f6023f85642489c635eb68a7bc8117abae3f2d7a90399152ab9484db0f0",
+          "e5": "9ad20fbd72f96a8f1f17a63ab9fdd67898cba0a225a3254af39091661a3d5555",
+          "vienna": "caa1129d6f8e14a2670b72f864ef3eb7621e8870b4374d0ddce1703f4bf38f89",
+          "siglip2": "d4ddcad75a3e0e86ffb8fb3ca92a4606a6a6699881649fd3b4cda6410b88727d"
+        },
+        "after_release_rss_mib": 2297.97
+      },
+      "lru_1": {
+        "device": "CPU (6/16 threads)",
+        "backend": "cpu",
+        "dtype": "float32",
+        "cache_size": 1,
+        "peak_process_rss_mib": 2982.64,
+        "after_round_rss_mib": [
+          2633.17,
+          2958.38
+        ],
+        "peak_torch_allocated_mib": null,
+        "peak_torch_reserved_mib": null,
+        "stage_ms": {
+          "lora": [
+            9070.92,
+            2359.49
+          ],
+          "grounding_dino": [
+            33702.25,
+            32885.51
+          ],
+          "e5": [
+            1078.29,
+            1066.49
+          ],
+          "vienna": [
+            1087.85,
+            1014.76
+          ],
+          "siglip2": [
+            5461.84,
+            5163.17
+          ]
+        },
+        "round_ms": [
+          50401.15,
+          42489.42
+        ],
+        "checksums": {
+          "lora": "1dc9ac9c4c6757c7c0583190c40ca4938154aee9ccb182728908414fced3f702",
+          "grounding_dino": "303d5f6023f85642489c635eb68a7bc8117abae3f2d7a90399152ab9484db0f0",
+          "e5": "9ad20fbd72f96a8f1f17a63ab9fdd67898cba0a225a3254af39091661a3d5555",
+          "vienna": "caa1129d6f8e14a2670b72f864ef3eb7621e8870b4374d0ddce1703f4bf38f89",
+          "siglip2": "d4ddcad75a3e0e86ffb8fb3ca92a4606a6a6699881649fd3b4cda6410b88727d"
+        },
+        "after_release_rss_mib": 2527.64
+      }
+    },
+    "rocm": {
+      "resident": {
+        "device": "AMD Radeon RX 9070 XT",
+        "backend": "rocm",
+        "dtype": "bfloat16",
+        "cache_size": 5,
+        "peak_process_rss_mib": 3482.31,
+        "after_round_rss_mib": [
+          2059.47,
+          2061.55,
+          2061.56
+        ],
+        "peak_torch_allocated_mib": 4701.98,
+        "peak_torch_reserved_mib": 4908.0,
+        "stage_ms": {
+          "lora": [
+            5312.04,
+            23.03,
+            23.11
+          ],
+          "grounding_dino": [
+            3213.18,
+            202.38,
+            181.81
+          ],
+          "e5": [
+            1131.69,
+            7.23,
+            7.22
+          ],
+          "vienna": [
+            4761.46,
+            45.83,
+            44.63
+          ],
+          "siglip2": [
+            4184.27,
+            21.8,
+            22.21
+          ]
+        },
+        "round_ms": [
+          18602.64,
+          300.27,
+          278.98
+        ],
+        "checksums": {
+          "lora": "19038fc07a34523b09841a7fb54418d3e6734c3c13f72c003e25b66c3faaf8df",
+          "grounding_dino": "4fffe233830ec13b981d44a14e8d53a47a9688a08e0206a6bf7d6ef22040cb59",
+          "e5": "a1ca0ad3915492ea6411f7453bc6645313502fcb366ce35ac9dfbeef7b29e7a4",
+          "vienna": "dca21b0b2346ea252a267eb36de60e4497b9b3e2303df2b4ca48ca61151f7968",
+          "siglip2": "bcbd95d8a37a0e8865b96f10ca74e13bbab7ca6386cf1f1da438e1cb3c81c1e1"
+        },
+        "after_release_rss_mib": 1767.9
+      },
+      "lru_1": {
+        "device": "AMD Radeon RX 9070 XT",
+        "backend": "rocm",
+        "dtype": "bfloat16",
+        "cache_size": 1,
+        "peak_process_rss_mib": 3254.84,
+        "after_round_rss_mib": [
+          1758.75,
+          1715.42,
+          1828.12
+        ],
+        "peak_torch_allocated_mib": 2603.17,
+        "peak_torch_reserved_mib": 3130.0,
+        "stage_ms": {
+          "lora": [
+            5338.22,
+            315.2,
+            295.97
+          ],
+          "grounding_dino": [
+            2810.65,
+            867.41,
+            759.94
+          ],
+          "e5": [
+            1157.36,
+            1071.03,
+            1013.41
+          ],
+          "vienna": [
+            904.37,
+            439.81,
+            425.28
+          ],
+          "siglip2": [
+            3209.63,
+            2736.91,
+            2665.88
+          ]
+        },
+        "round_ms": [
+          13420.23,
+          5430.36,
+          5160.48
+        ],
+        "checksums": {
+          "lora": "19038fc07a34523b09841a7fb54418d3e6734c3c13f72c003e25b66c3faaf8df",
+          "grounding_dino": "4fffe233830ec13b981d44a14e8d53a47a9688a08e0206a6bf7d6ef22040cb59",
+          "e5": "a1ca0ad3915492ea6411f7453bc6645313502fcb366ce35ac9dfbeef7b29e7a4",
+          "vienna": "dca21b0b2346ea252a267eb36de60e4497b9b3e2303df2b4ca48ca61151f7968",
+          "siglip2": "bcbd95d8a37a0e8865b96f10ca74e13bbab7ca6386cf1f1da438e1cb3c81c1e1"
+        },
+        "after_release_rss_mib": 1778.04
+      }
+    }
+  },
+  "goods_worker": {
+    "cycles": 2,
+    "outputs_match_direct": true,
+    "idle_seconds": 2,
+    "request_ms": [
+      [
+        10767.13,
+        282.61,
+        289.36
+      ],
+      [
+        18386.8,
+        2727.75,
+        2563.77
+      ]
+    ],
+    "worker_peak_working_set_mib": [
+      922.61,
+      923.95
+    ]
+  }
+}

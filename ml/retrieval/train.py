@@ -55,40 +55,64 @@ class TrademarkAugment:
             img = ImageEnhance.Color(img).enhance(random.uniform(0.3, 1.6))
             img = ImageEnhance.Contrast(img).enhance(random.uniform(0.75, 1.35))
 
-        # 2. Rotation / scale / padding jitter.
-        if random.random() < 0.45:
-            angle = random.uniform(-22.0, 22.0)
+        # 2. Rotation / scale / mirror-theft / padding jitter (v3: ±35° rotation + horizontal flip).
+        if random.random() < 0.60:
+            angle = random.uniform(-35.0, 35.0)
             arr = np.asarray(img, dtype=np.uint8)
             border = np.concatenate([arr[0], arr[-1], arr[:, 0], arr[:, -1]], axis=0)
             bg = tuple(int(v) for v in np.median(border, axis=0))
             img = img.rotate(angle, resample=Image.Resampling.BICUBIC, fillcolor=bg)
 
-        # 3. Random crop/zoom (simulates tight vs padded scans or emblem-only crop).
-        if random.random() < 0.40:
+        if random.random() < 0.22:
+            img = ImageOps.mirror(img)
+
+        # 3. Random crop/zoom (simulates tight vs padded scans or partial-theft emblem crop).
+        if random.random() < 0.45:
             w, h = img.size
-            margin_x = int(w * random.uniform(0.0, 0.12))
-            margin_y = int(h * random.uniform(0.0, 0.12))
+            margin_x = int(w * random.uniform(0.0, 0.16))
+            margin_y = int(h * random.uniform(0.0, 0.16))
             if w - 2 * margin_x > 32 and h - 2 * margin_y > 32:
                 img = img.crop((margin_x, margin_y, w - margin_x, h - margin_y))
 
-        # 4. Mild occlusion patch (simulates overlapping stamp or text interference).
-        if random.random() < 0.25:
+        # 4. Occlusion patch(es) (simulates overlapping stamp, finger, price tag, or text interference).
+        if random.random() < 0.35:
             arr = np.asarray(img, dtype=np.uint8).copy()
             h, w, _ = arr.shape
-            eh = random.randint(max(8, h // 12), max(12, h // 5))
-            ew = random.randint(max(8, w // 12), max(12, w // 5))
-            ey = random.randint(0, max(0, h - eh))
-            ex = random.randint(0, max(0, w - ew))
-            arr[ey : ey + eh, ex : ex + ew] = random.choice([255, 240, 30])
+            n_blocks = 2 if random.random() < 0.35 else 1
+            for _ in range(n_blocks):
+                eh = random.randint(max(10, h // 10), max(16, int(h * 0.32)))
+                ew = random.randint(max(10, w // 10), max(16, int(w * 0.32)))
+                ey = random.randint(0, max(0, h - eh))
+                ex = random.randint(0, max(0, w - ew))
+                arr[ey : ey + eh, ex : ex + ew] = random.choice([255, 240, 128, 30])
             img = Image.fromarray(arr)
 
-        # 5. Downscale blur (simulates low-resolution gazette thumbnails).
-        if random.random() < 0.25:
-            low = random.randint(64, 140)
+        # 5. Ultra-low-resolution downscale blur (32px..110px for tiny logos / gazette thumbnails).
+        if random.random() < 0.38:
+            low = random.randint(32, 110)
             orig = img.size
             img = img.resize((low, low), Image.Resampling.BILINEAR).resize(orig, Image.Resampling.BICUBIC)
 
         return pad_to_square(img, max_side=384)
+
+
+def make_degraded_student_view(image: Image.Image) -> Image.Image:
+    """Create a paired ultra-low-res (32-56px) or occluded student view for HR->LR Self-Distillation."""
+    img = pad_to_square(image, max_side=384)
+    if random.random() < 0.65:
+        low = random.randint(32, 56)
+        orig = img.size
+        img = img.resize((low, low), Image.Resampling.BILINEAR).resize(orig, Image.Resampling.BICUBIC)
+    else:
+        arr = np.asarray(img, dtype=np.uint8).copy()
+        h, w, _ = arr.shape
+        eh = random.randint(int(h * 0.22), int(h * 0.36))
+        ew = random.randint(int(w * 0.22), int(w * 0.36))
+        ey = random.randint(h // 8, max(h // 8 + 1, h - eh - h // 8))
+        ex = random.randint(w // 8, max(w // 8 + 1, w - ew - w // 8))
+        arr[ey : ey + eh, ex : ex + ew] = random.choice([245, 128, 30])
+        img = Image.fromarray(arr)
+    return img
 
 
 class BrandDataset(Dataset):
@@ -105,7 +129,7 @@ class BrandDataset(Dataset):
         row = self.records[idx]
         with Image.open(self.image_root / row["rel_path"]) as im:
             rgb = im.convert("RGB")
-        return self.aug(rgb), self.brand_to_idx[row["brand_id"]]
+        return self.aug(rgb), pad_to_square(rgb, max_side=384), self.brand_to_idx[row["brand_id"]]
 
 
 class PKBrandSampler(Sampler[list[int]]):
@@ -274,8 +298,8 @@ def train(args) -> dict:
                              batches_per_epoch=args.batches_per_epoch, seed=args.seed)
 
     def collate_pil(batch):
-        imgs, labels = zip(*batch)
-        return list(imgs), torch.tensor(labels, dtype=torch.long)
+        imgs, clean_hrs, labels = zip(*batch)
+        return list(imgs), list(clean_hrs), torch.tensor(labels, dtype=torch.long)
 
     # num_workers=0 keeps host RAM low and safe alongside concurrent workstation builds.
     loader = DataLoader(dataset, batch_sampler=sampler, num_workers=0, collate_fn=collate_pil)
@@ -296,10 +320,16 @@ def train(args) -> dict:
         running_loss = 0.0
         n_batches = 0
 
-        for imgs, labels in loader:
+        for imgs, clean_hrs, labels in loader:
             inputs = processor(images=imgs, return_tensors="pt")
             pixel_values = inputs["pixel_values"].to(runtime.device)
             labels = labels.to(runtime.device)
+
+            n_distill = max(2, len(clean_hrs) // 2)
+            hr_imgs = clean_hrs[:n_distill]
+            lr_imgs = [make_degraded_student_view(im) for im in hr_imgs]
+            hr_pv = processor(images=hr_imgs, return_tensors="pt")["pixel_values"].to(runtime.device)
+            lr_pv = processor(images=lr_imgs, return_tensors="pt")["pixel_values"].to(runtime.device)
 
             optimizer.zero_grad(set_to_none=True)
             with amp_context(runtime):
@@ -309,7 +339,15 @@ def train(args) -> dict:
                 emb = pool_head(tokens[:, 0, :].float(), tokens[:, 1 + n_reg :, :].float())
                 loss_arc = arcface(emb, labels)
                 loss_ms = ms_loss(emb, labels)
-                loss = loss_arc + 0.5 * loss_ms
+
+                with torch.no_grad():
+                    hr_tok = model(pixel_values=hr_pv).last_hidden_state
+                    emb_hr = pool_head(hr_tok[:, 0, :].float(), hr_tok[:, 1 + n_reg :, :].float()).detach()
+                lr_tok = model(pixel_values=lr_pv).last_hidden_state
+                emb_lr = pool_head(lr_tok[:, 0, :].float(), lr_tok[:, 1 + n_reg :, :].float())
+                loss_distill = (1.0 - (emb_lr * emb_hr).sum(dim=-1)).mean()
+
+                loss = loss_arc + 0.5 * loss_ms + 0.30 * loss_distill
 
             loss.backward()
             torch.nn.utils.clip_grad_norm_(
@@ -366,7 +404,7 @@ def train(args) -> dict:
         "license": "Apache-2.0 (base weights + LoRA adapter)",
         "embed_dim": args.embed_dim,
         "lora_r": args.lora_r,
-        "losses": "SubCenterArcFace(K=3, m=0.30, s=28) + 0.5*MultiSimilarityLoss",
+        "losses": "SubCenterArcFace(K=3, m=0.30, s=28) + 0.5*MultiSimilarityLoss + 0.30*HR2LRDistill",
         "trained_device": f"{runtime.backend}:{runtime.device_name}",
         "train_brands": len(train_brands),
         "val_brands": len(val_brands),
@@ -383,7 +421,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Train LoRA + Metric Learning trademark retrieval model.")
     parser.add_argument("--manifest", type=Path, default=Path("data/brand_catalog_manifest.json"))
     parser.add_argument("--image-root", type=Path, default=Path(".lab/datasets/brands/images"))
-    parser.add_argument("--output-dir", type=Path, default=Path(".lab/models/trademark-lora-v2"))
+    parser.add_argument("--output-dir", type=Path, default=Path(".lab/models/trademark-lora-v4"))
     parser.add_argument("--hf-cache", type=Path, default=Path(".lab/hf-cache"))
     parser.add_argument("--base-model", default="dinov2-base-reg", choices=list(ENCODER_SPECS))
     parser.add_argument("--embed-dim", type=int, default=512)

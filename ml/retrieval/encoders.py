@@ -100,11 +100,13 @@ class PluggableVisualEncoder:
         checkpoint_dir: Path | None = None,
         cache_dir: Path | None = None,
         device: str = "auto",
+        single_item_batchnorm: bool = False,
     ):
         self.runtime: RuntimeInfo = select_device(device)
         self.checkpoint_dir = Path(checkpoint_dir) if checkpoint_dir else None
         self.cache_dir = str(cache_dir) if cache_dir else None
         self.calibrator = PlattCalibrator()
+        self.single_item_batchnorm = single_item_batchnorm
         self.is_lora = model_key == "trademark-lora" or (
             self.checkpoint_dir is not None and (self.checkpoint_dir / "trademark_meta.json").exists()
         )
@@ -119,6 +121,8 @@ class PluggableVisualEncoder:
             require_commercial_safe(self.spec.license_id)
             self.embed_dim = int(meta["embed_dim"])
             self.version = f"trademark-lora:{base_key}:{meta.get('run_id', 'v1')}:d{self.embed_dim}"
+            if single_item_batchnorm:
+                self.version += ":eval-bn-v1"
             if "calibrator" in meta:
                 self.calibrator = PlattCalibrator.from_dict(meta["calibrator"])
         else:
@@ -156,7 +160,8 @@ class PluggableVisualEncoder:
             adapter_dir = self.checkpoint_dir / "lora_adapter"
             self._model = PeftModel.from_pretrained(self._model, str(adapter_dir))
             hidden = int(self._model.config.hidden_size)
-            self._pool_head = DualStatPool(hidden, self.embed_dim, dropout=0.0)
+            self._pool_head = DualStatPool(hidden, self.embed_dim, dropout=0.0,
+                                           single_item_batchnorm=self.single_item_batchnorm)
             head_state = load_file(str(self.checkpoint_dir / "pool_head.safetensors"))
             self._pool_head.load_state_dict(head_state)
             self._pool_head.to(self.runtime.device).eval()

@@ -12,7 +12,7 @@ from zipfile import ZipFile
 import numpy as np
 from PIL import Image, ImageDraw
 
-from read_api.photo_detection import PhotoDetector
+from ml.detection.photo_detection import PhotoDetector
 from scripts.benchmark_real_photos import load_photo
 from scripts.prepare_openimages_eval import CLASSES
 
